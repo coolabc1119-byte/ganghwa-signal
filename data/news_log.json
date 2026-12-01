@@ -171,14 +171,6 @@
  ],
  "upcoming": [
   {
-   "air": "2026-11-29",
-   "pub": "2026-11-27",
-   "program": "1박 2일",
-   "title": "리센느, '1박 2일' 깜짝 출연…딘딘, 멤버들 뒤로 숨으며 당황",
-   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603294",
-   "ours": false
-  },
-  {
    "air": null,
    "pub": "2026-11-27",
    "program": "생방송 투데이",
@@ -201,15 +193,7 @@
    "title": "'생방송 투데이' 추억의 분식·겨울철 맛집",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288039",
    "ours": false
-  },
-  {
-   "air": null,
-   "pub": "2026-11-27",
-   "program": "1박 2일",
-   "title": "리센느, ‘1박 2일’ 오프닝 예고 없이 등장…멤버들 깜짝",
-   "link": "https://enter.etoday.co.kr/news/view/305845",
-   "ours": false
   }
  ],
- "upcoming_checked": "2026-11-30 12:39"
+ "upcoming_checked": "2026-12-01 20:07"
 }

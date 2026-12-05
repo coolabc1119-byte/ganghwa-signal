@@ -2,62 +2,62 @@
  "rows": [
   {
    "keyword": "강화도맛집",
-   "pc": 9260,
-   "mobile": 44900,
-   "total": 54160,
+   "pc": 9330,
+   "mobile": 44800,
+   "total": 54130,
    "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "석모도미네랄온천",
-   "pc": 4370,
-   "mobile": 34600,
-   "total": 38970,
+   "pc": 4450,
+   "mobile": 35100,
+   "total": 39550,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도갈만한곳",
-   "pc": 3250,
-   "mobile": 27800,
-   "total": 31050,
+   "pc": 3200,
+   "mobile": 27700,
+   "total": 30900,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도",
-   "pc": 6330,
-   "mobile": 21600,
-   "total": 27930,
+   "pc": 6270,
+   "mobile": 21500,
+   "total": 27770,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도펜션",
-   "pc": 4480,
-   "mobile": 16500,
-   "total": 20980,
+   "pc": 4410,
+   "mobile": 16600,
+   "total": 21010,
    "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화가볼만한곳",
-   "pc": 920,
-   "mobile": 17200,
-   "total": 18120,
+   "pc": 930,
+   "mobile": 17100,
+   "total": 18030,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "석모도",
-   "pc": 2010,
-   "mobile": 9610,
+   "pc": 2000,
+   "mobile": 9620,
    "total": 11620,
    "comp": "높음",
    "tracked": false,
@@ -65,8 +65,8 @@
   },
   {
    "keyword": "강화도카페",
-   "pc": 1360,
-   "mobile": 9820,
+   "pc": 1350,
+   "mobile": 9830,
    "total": 11180,
    "comp": "높음",
    "tracked": true,
@@ -74,36 +74,36 @@
   },
   {
    "keyword": "강화화개정원",
-   "pc": 430,
-   "mobile": 8670,
-   "total": 9100,
+   "pc": 420,
+   "mobile": 8510,
+   "total": 8930,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도숙소",
-   "pc": 4690,
-   "mobile": 4140,
-   "total": 8830,
+   "keyword": "석모도온천",
+   "pc": 1240,
+   "mobile": 7690,
+   "total": 8930,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "석모도온천",
-   "pc": 1220,
-   "mobile": 7510,
-   "total": 8730,
+   "keyword": "강화도숙소",
+   "pc": 4750,
+   "mobile": 4140,
+   "total": 8890,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화맛집",
-   "pc": 770,
-   "mobile": 7720,
-   "total": 8490,
+   "pc": 760,
+   "mobile": 7740,
+   "total": 8500,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -120,35 +120,35 @@
   {
    "keyword": "강화순무김치",
    "pc": 430,
-   "mobile": 6710,
-   "total": 7140,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도루지",
-   "pc": 1250,
-   "mobile": 5760,
-   "total": 7010,
+   "mobile": 6680,
+   "total": 7110,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도온천",
-   "pc": 1130,
+   "pc": 1140,
+   "mobile": 5690,
+   "total": 6830,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도루지",
+   "pc": 1210,
    "mobile": 5610,
-   "total": 6740,
+   "total": 6820,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도글램핑",
-   "pc": 1030,
-   "mobile": 4130,
-   "total": 5160,
+   "pc": 1020,
+   "mobile": 4100,
+   "total": 5120,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -156,17 +156,17 @@
   {
    "keyword": "강화카페",
    "pc": 270,
-   "mobile": 4560,
-   "total": 4830,
+   "mobile": 4580,
+   "total": 4850,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "석모도가볼만한곳",
-   "pc": 510,
-   "mobile": 4030,
-   "total": 4540,
+   "pc": 520,
+   "mobile": 4000,
+   "total": 4520,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -174,26 +174,26 @@
   {
    "keyword": "강화도가볼만한곳",
    "pc": 1020,
-   "mobile": 3350,
-   "total": 4370,
+   "mobile": 3320,
+   "total": 4340,
    "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화펜션",
-   "pc": 640,
-   "mobile": 3290,
-   "total": 3930,
+   "pc": 620,
+   "mobile": 3260,
+   "total": 3880,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도키즈펜션",
-   "pc": 550,
-   "mobile": 3210,
-   "total": 3760,
+   "pc": 540,
+   "mobile": 3200,
+   "total": 3740,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -201,35 +201,35 @@
   {
    "keyword": "강화보문사",
    "pc": 430,
-   "mobile": 3250,
-   "total": 3680,
+   "mobile": 3240,
+   "total": 3670,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도캠핑장",
-   "pc": 760,
-   "mobile": 2490,
-   "total": 3250,
+   "keyword": "석모도펜션",
+   "pc": 560,
+   "mobile": 2610,
+   "total": 3170,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "석모도펜션",
-   "pc": 570,
-   "mobile": 2560,
-   "total": 3130,
+   "keyword": "강화도캠핑장",
+   "pc": 740,
+   "mobile": 2410,
+   "total": 3150,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도호텔",
-   "pc": 630,
-   "mobile": 2490,
-   "total": 3120,
+   "pc": 610,
+   "mobile": 2500,
+   "total": 3110,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -237,8 +237,8 @@
   {
    "keyword": "강화도석모도온천",
    "pc": 360,
-   "mobile": 2670,
-   "total": 3030,
+   "mobile": 2710,
+   "total": 3070,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -246,8 +246,8 @@
   {
    "keyword": "강화읍맛집",
    "pc": 390,
-   "mobile": 2630,
-   "total": 3020,
+   "mobile": 2650,
+   "total": 3040,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -255,26 +255,26 @@
   {
    "keyword": "강화도여행",
    "pc": 960,
-   "mobile": 1900,
-   "total": 2860,
+   "mobile": 1890,
+   "total": 2850,
    "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화도독채펜션",
-   "pc": 620,
-   "mobile": 1920,
-   "total": 2540,
+   "pc": 630,
+   "mobile": 1940,
+   "total": 2570,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도마니산",
-   "pc": 410,
-   "mobile": 2060,
-   "total": 2470,
+   "pc": 390,
+   "mobile": 2040,
+   "total": 2430,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -282,16 +282,16 @@
   {
    "keyword": "강화도꽃게탕",
    "pc": 200,
-   "mobile": 2110,
-   "total": 2310,
+   "mobile": 2090,
+   "total": 2290,
    "comp": "중간",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화교동시장",
-   "pc": 170,
-   "mobile": 2120,
+   "pc": 160,
+   "mobile": 2130,
    "total": 2290,
    "comp": "높음",
    "tracked": false,
@@ -299,9 +299,9 @@
   },
   {
    "keyword": "강화도풀빌라",
-   "pc": 410,
+   "pc": 400,
    "mobile": 1870,
-   "total": 2280,
+   "total": 2270,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -317,45 +317,45 @@
   },
   {
    "keyword": "전등사맛집",
-   "pc": 150,
-   "mobile": 2050,
-   "total": 2200,
+   "pc": 140,
+   "mobile": 2010,
+   "total": 2150,
    "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화도젓국갈비",
-   "pc": 190,
-   "mobile": 1940,
-   "total": 2130,
+   "pc": 180,
+   "mobile": 1960,
+   "total": 2140,
    "comp": "중간",
+   "tracked": true,
+   "under10": false
+  },
+  {
+   "keyword": "강화도순무",
+   "pc": 220,
+   "mobile": 1820,
+   "total": 2040,
+   "comp": "높음",
    "tracked": true,
    "under10": false
   },
   {
    "keyword": "강화풍물시장맛집",
    "pc": 150,
-   "mobile": 1740,
-   "total": 1890,
+   "mobile": 1730,
+   "total": 1880,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도순무",
-   "pc": 220,
-   "mobile": 1670,
-   "total": 1890,
-   "comp": "높음",
-   "tracked": true,
-   "under10": false
-  },
-  {
    "keyword": "강화글램핑",
    "pc": 310,
-   "mobile": 1560,
-   "total": 1870,
+   "mobile": 1530,
+   "total": 1840,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -363,8 +363,8 @@
   {
    "keyword": "강화도칼국수",
    "pc": 110,
-   "mobile": 1660,
-   "total": 1770,
+   "mobile": 1670,
+   "total": 1780,
    "comp": "중간",
    "tracked": true,
    "under10": false
@@ -372,26 +372,26 @@
   {
    "keyword": "강화스페인마을",
    "pc": 170,
-   "mobile": 1590,
-   "total": 1760,
+   "mobile": 1580,
+   "total": 1750,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도횟집",
-   "pc": 240,
-   "mobile": 1450,
-   "total": 1690,
+   "pc": 250,
+   "mobile": 1480,
+   "total": 1730,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도전등사맛집",
-   "pc": 150,
-   "mobile": 1530,
-   "total": 1680,
+   "pc": 140,
+   "mobile": 1510,
+   "total": 1650,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -399,44 +399,26 @@
   {
    "keyword": "강화도순무김치",
    "pc": 130,
-   "mobile": 1500,
-   "total": 1630,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도애견동반펜션",
-   "pc": 270,
-   "mobile": 1290,
-   "total": 1560,
+   "mobile": 1520,
+   "total": 1650,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화해수탕",
-   "pc": 100,
-   "mobile": 1450,
-   "total": 1550,
+   "pc": 110,
+   "mobile": 1470,
+   "total": 1580,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화캠핑장",
-   "pc": 280,
-   "mobile": 1260,
-   "total": 1540,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도리조트",
-   "pc": 350,
-   "mobile": 1180,
-   "total": 1530,
+   "keyword": "강화도애견동반펜션",
+   "pc": 270,
+   "mobile": 1300,
+   "total": 1570,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -444,17 +426,26 @@
   {
    "keyword": "강화도장어맛집",
    "pc": 140,
-   "mobile": 1380,
-   "total": 1520,
+   "mobile": 1400,
+   "total": 1540,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도팬션",
-   "pc": 380,
-   "mobile": 1070,
-   "total": 1450,
+   "keyword": "강화도리조트",
+   "pc": 340,
+   "mobile": 1160,
+   "total": 1500,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화캠핑장",
+   "pc": 270,
+   "mobile": 1220,
+   "total": 1490,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -462,35 +453,26 @@
   {
    "keyword": "강화도교동시장",
    "pc": 160,
-   "mobile": 1270,
-   "total": 1430,
+   "mobile": 1280,
+   "total": 1440,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
+   "keyword": "강화도팬션",
+   "pc": 370,
+   "mobile": 1050,
+   "total": 1420,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화석모도",
-   "pc": 160,
-   "mobile": 1250,
-   "total": 1410,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도펜션추천",
-   "pc": 240,
-   "mobile": 1080,
-   "total": 1320,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도카라반",
-   "pc": 230,
-   "mobile": 1080,
-   "total": 1310,
+   "pc": 150,
+   "mobile": 1230,
+   "total": 1380,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -498,26 +480,44 @@
   {
    "keyword": "강화손칼국수",
    "pc": 50,
-   "mobile": 1250,
-   "total": 1300,
+   "mobile": 1260,
+   "total": 1310,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도단체펜션",
-   "pc": 300,
-   "mobile": 990,
+   "keyword": "강화도카라반",
+   "pc": 230,
+   "mobile": 1070,
+   "total": 1300,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도펜션추천",
+   "pc": 240,
+   "mobile": 1050,
    "total": 1290,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
+   "keyword": "강화도단체펜션",
+   "pc": 300,
+   "mobile": 980,
+   "total": 1280,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화도애견동반식당",
-   "pc": 140,
-   "mobile": 1120,
-   "total": 1260,
+   "pc": 130,
+   "mobile": 1110,
+   "total": 1240,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -532,6 +532,15 @@
    "under10": false
   },
   {
+   "keyword": "강화도대형카페",
+   "pc": 150,
+   "mobile": 1040,
+   "total": 1190,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화석모도맛집",
    "pc": 100,
    "mobile": 1050,
@@ -542,27 +551,18 @@
   },
   {
    "keyword": "석모도카페",
-   "pc": 120,
+   "pc": 110,
    "mobile": 1030,
-   "total": 1150,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도대형카페",
-   "pc": 150,
-   "mobile": 1000,
-   "total": 1150,
+   "total": 1140,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도장어",
-   "pc": 150,
+   "pc": 140,
    "mobile": 930,
-   "total": 1080,
+   "total": 1070,
    "comp": "높음",
    "tracked": true,
    "under10": false
@@ -570,17 +570,8 @@
   {
    "keyword": "강화키즈펜션",
    "pc": 100,
-   "mobile": 950,
-   "total": 1050,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도동막해변",
-   "pc": 150,
-   "mobile": 880,
-   "total": 1030,
+   "mobile": 940,
+   "total": 1040,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -604,37 +595,19 @@
    "under10": false
   },
   {
+   "keyword": "강화도동막해변",
+   "pc": 140,
+   "mobile": 870,
+   "total": 1010,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화도미네랄온천",
    "pc": 120,
-   "mobile": 820,
-   "total": 940,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도키즈풀빌라",
-   "pc": 160,
-   "mobile": 780,
-   "total": 940,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도숙소추천",
-   "pc": 180,
-   "mobile": 760,
-   "total": 940,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도글램핑장",
-   "pc": 180,
-   "mobile": 750,
-   "total": 930,
+   "mobile": 840,
+   "total": 960,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -642,8 +615,8 @@
   {
    "keyword": "석모도숙소",
    "pc": 180,
-   "mobile": 750,
-   "total": 930,
+   "mobile": 760,
+   "total": 940,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -651,43 +624,61 @@
   {
    "keyword": "강화교동",
    "pc": 110,
-   "mobile": 800,
-   "total": 910,
+   "mobile": 820,
+   "total": 930,
    "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도키즈풀빌라",
+   "pc": 150,
+   "mobile": 780,
+   "total": 930,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도숙소추천",
+   "pc": 170,
+   "mobile": 750,
+   "total": 920,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도글램핑장",
+   "pc": 170,
+   "mobile": 740,
+   "total": 910,
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화마니산",
    "pc": 100,
-   "mobile": 800,
-   "total": 900,
+   "mobile": 790,
+   "total": 890,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도한정식",
-   "pc": 100,
+   "pc": 90,
    "mobile": 770,
-   "total": 870,
+   "total": 860,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도외포항",
-   "pc": 90,
-   "mobile": 750,
-   "total": 840,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도꽃게탕맛집",
-   "pc": 80,
-   "mobile": 760,
+   "keyword": "강화도한식",
+   "pc": 10,
+   "mobile": 830,
    "total": 840,
    "comp": "중간",
    "tracked": false,
@@ -696,8 +687,17 @@
   {
    "keyword": "강화도석모도",
    "pc": 160,
-   "mobile": 670,
-   "total": 830,
+   "mobile": 680,
+   "total": 840,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도해수온천",
+   "pc": 110,
+   "mobile": 730,
+   "total": 840,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -705,17 +705,17 @@
   {
    "keyword": "강화애견동반펜션",
    "pc": 110,
-   "mobile": 720,
-   "total": 830,
+   "mobile": 730,
+   "total": 840,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도해수온천",
-   "pc": 100,
-   "mobile": 710,
-   "total": 810,
+   "keyword": "강화도꽃게탕맛집",
+   "pc": 80,
+   "mobile": 740,
+   "total": 820,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -730,10 +730,10 @@
    "under10": false
   },
   {
-   "keyword": "강화도한식",
-   "pc": 10,
-   "mobile": 780,
-   "total": 790,
+   "keyword": "강화도외포항",
+   "pc": 90,
+   "mobile": 710,
+   "total": 800,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -741,27 +741,9 @@
   {
    "keyword": "강화풀빌라",
    "pc": 110,
-   "mobile": 680,
-   "total": 790,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화리조트",
-   "pc": 120,
    "mobile": 670,
-   "total": 790,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화대형카페",
-   "pc": 60,
-   "mobile": 720,
    "total": 780,
-   "comp": "중간",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -775,10 +757,28 @@
    "under10": false
   },
   {
+   "keyword": "강화리조트",
+   "pc": 120,
+   "mobile": 660,
+   "total": 780,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화대형카페",
+   "pc": 60,
+   "mobile": 710,
+   "total": 770,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화숙소",
    "pc": 110,
-   "mobile": 660,
-   "total": 770,
+   "mobile": 640,
+   "total": 750,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -786,8 +786,8 @@
   {
    "keyword": "인천강화도가볼만한곳",
    "pc": 110,
-   "mobile": 650,
-   "total": 760,
+   "mobile": 630,
+   "total": 740,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -795,8 +795,8 @@
   {
    "keyword": "강화여행",
    "pc": 90,
-   "mobile": 640,
-   "total": 730,
+   "mobile": 630,
+   "total": 720,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -804,8 +804,8 @@
   {
    "keyword": "강화도여행코스",
    "pc": 160,
-   "mobile": 560,
-   "total": 720,
+   "mobile": 540,
+   "total": 700,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -813,8 +813,8 @@
   {
    "keyword": "강화한정식",
    "pc": 50,
-   "mobile": 650,
-   "total": 700,
+   "mobile": 640,
+   "total": 690,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -831,9 +831,18 @@
   {
    "keyword": "강화도밴댕이맛집",
    "pc": 50,
-   "mobile": 630,
-   "total": 680,
+   "mobile": 620,
+   "total": 670,
    "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도가족펜션",
+   "pc": 160,
+   "mobile": 510,
+   "total": 670,
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -847,55 +856,37 @@
    "under10": false
   },
   {
-   "keyword": "강화도가족펜션",
-   "pc": 160,
-   "mobile": 500,
-   "total": 660,
+   "keyword": "강화독채펜션",
+   "pc": 110,
+   "mobile": 540,
+   "total": 650,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도식당",
-   "pc": 80,
+   "pc": 70,
    "mobile": 560,
-   "total": 640,
+   "total": 630,
    "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화독채펜션",
-   "pc": 110,
-   "mobile": 530,
-   "total": 640,
-   "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도해수욕장",
    "pc": 70,
-   "mobile": 570,
-   "total": 640,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도장날",
-   "pc": 30,
    "mobile": 560,
-   "total": 590,
-   "comp": "중간",
+   "total": 630,
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도현지인맛집",
    "pc": 60,
-   "mobile": 520,
-   "total": 580,
+   "mobile": 530,
+   "total": 590,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -928,10 +919,10 @@
    "under10": false
   },
   {
-   "keyword": "강화고인돌",
-   "pc": 130,
-   "mobile": 430,
-   "total": 560,
+   "keyword": "강화도장날",
+   "pc": 30,
+   "mobile": 540,
+   "total": 570,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -939,34 +930,7 @@
   {
    "keyword": "강화글램핑장",
    "pc": 70,
-   "mobile": 490,
-   "total": 560,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화카페추천",
-   "pc": 20,
-   "mobile": 530,
-   "total": 550,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도애견동반",
-   "pc": 90,
-   "mobile": 460,
-   "total": 550,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화카라반",
-   "pc": 110,
-   "mobile": 440,
+   "mobile": 480,
    "total": 550,
    "comp": "높음",
    "tracked": false,
@@ -982,19 +946,73 @@
    "under10": false
   },
   {
-   "keyword": "강화도체험",
-   "pc": 150,
-   "mobile": 390,
+   "keyword": "강화고인돌",
+   "pc": 120,
+   "mobile": 420,
+   "total": 540,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화카페추천",
+   "pc": 20,
+   "mobile": 520,
+   "total": 540,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도애견동반",
+   "pc": 90,
+   "mobile": 450,
+   "total": 540,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화카라반",
+   "pc": 110,
+   "mobile": 430,
    "total": 540,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도볼거리",
-   "pc": 130,
-   "mobile": 400,
+   "keyword": "강화도밴댕이",
+   "pc": 90,
+   "mobile": 440,
    "total": 530,
+   "comp": "중간",
+   "tracked": true,
+   "under10": false
+  },
+  {
+   "keyword": "강화도볼거리",
+   "pc": 120,
+   "mobile": 400,
+   "total": 520,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도체험",
+   "pc": 140,
+   "mobile": 380,
+   "total": 520,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도옥토끼우주센터",
+   "pc": 130,
+   "mobile": 390,
+   "total": 520,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -1002,45 +1020,27 @@
   {
    "keyword": "강화애견동반식당",
    "pc": 30,
-   "mobile": 490,
-   "total": 520,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도밴댕이",
-   "pc": 90,
-   "mobile": 430,
-   "total": 520,
-   "comp": "중간",
-   "tracked": true,
-   "under10": false
-  },
-  {
-   "keyword": "강화도옥토끼우주센터",
-   "pc": 130,
-   "mobile": 380,
-   "total": 510,
+   "mobile": 470,
+   "total": 500,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "인천강화도펜션",
-   "pc": 70,
+   "pc": 60,
    "mobile": 440,
-   "total": 510,
+   "total": 500,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도교동맛집",
-   "pc": 60,
-   "mobile": 430,
+   "keyword": "강화도스파",
+   "pc": 90,
+   "mobile": 400,
    "total": 490,
-   "comp": "중간",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1063,20 +1063,11 @@
    "under10": false
   },
   {
-   "keyword": "강화도한정식맛집",
-   "pc": 30,
-   "mobile": 450,
+   "keyword": "강화도교동맛집",
+   "pc": 60,
+   "mobile": 420,
    "total": 480,
    "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도스파",
-   "pc": 90,
-   "mobile": 390,
-   "total": 480,
-   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1101,14 +1092,14 @@
   {
    "keyword": "전등사근처맛집",
    "pc": 30,
-   "mobile": 440,
-   "total": 470,
+   "mobile": 430,
+   "total": 460,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도까페",
+   "keyword": "강화도한정식맛집",
    "pc": 30,
    "mobile": 430,
    "total": 460,
@@ -1117,20 +1108,11 @@
    "under10": false
   },
   {
-   "keyword": "강화도새우",
-   "pc": 70,
-   "mobile": 390,
-   "total": 460,
+   "keyword": "강화도까페",
+   "pc": 20,
+   "mobile": 430,
+   "total": 450,
    "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도숙박",
-   "pc": 110,
-   "mobile": 350,
-   "total": 460,
-   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1144,19 +1126,28 @@
    "under10": false
   },
   {
-   "keyword": "석모도횟집",
-   "pc": 20,
-   "mobile": 420,
+   "keyword": "강화도숙박",
+   "pc": 100,
+   "mobile": 350,
+   "total": 450,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도새우",
+   "pc": 70,
+   "mobile": 370,
    "total": 440,
-   "comp": "낮음",
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도애견동반숙소",
-   "pc": 90,
+   "pc": 80,
    "mobile": 350,
-   "total": 440,
+   "total": 430,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -1167,6 +1158,15 @@
    "mobile": 340,
    "total": 420,
    "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "석모도횟집",
+   "pc": 20,
+   "mobile": 390,
+   "total": 410,
+   "comp": "낮음",
    "tracked": false,
    "under10": false
   },
@@ -1182,8 +1182,8 @@
   {
    "keyword": "강화스파펜션",
    "pc": 50,
-   "mobile": 340,
-   "total": 390,
+   "mobile": 350,
+   "total": 400,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -1191,27 +1191,9 @@
   {
    "keyword": "강화도수제버거",
    "pc": 100,
-   "mobile": 290,
-   "total": 390,
+   "mobile": 300,
+   "total": 400,
    "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도당일치기",
-   "pc": 150,
-   "mobile": 240,
-   "total": 390,
-   "comp": "중간",
-   "tracked": true,
-   "under10": false
-  },
-  {
-   "keyword": "강화도온천펜션",
-   "pc": 70,
-   "mobile": 310,
-   "total": 380,
-   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1220,6 +1202,24 @@
    "pc": 50,
    "mobile": 320,
    "total": 370,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도온천펜션",
+   "pc": 60,
+   "mobile": 310,
+   "total": 370,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도데이트",
+   "pc": 80,
+   "mobile": 280,
+   "total": 360,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -1243,21 +1243,12 @@
    "under10": false
   },
   {
-   "keyword": "강화도데이트",
-   "pc": 80,
-   "mobile": 270,
-   "total": 350,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화초지대교맛집",
-   "pc": 10,
-   "mobile": 330,
-   "total": 340,
+   "keyword": "강화도당일치기",
+   "pc": 130,
+   "mobile": 230,
+   "total": 360,
    "comp": "중간",
-   "tracked": false,
+   "tracked": true,
    "under10": false
   },
   {
@@ -1270,37 +1261,28 @@
    "under10": false
   },
   {
-   "keyword": "강화도1박2일여행",
-   "pc": 80,
-   "mobile": 250,
+   "keyword": "강화초지대교맛집",
+   "pc": 10,
+   "mobile": 320,
    "total": 330,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화한옥펜션",
-   "pc": 30,
-   "mobile": 300,
+   "keyword": "석모도미네랄온천맛집",
+   "pc": 50,
+   "mobile": 280,
    "total": 330,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화전등사맛집",
-   "pc": 20,
-   "mobile": 300,
-   "total": 320,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
    "keyword": "강화도라르고빌리조트",
-   "pc": 70,
+   "pc": 80,
    "mobile": 250,
-   "total": 320,
+   "total": 330,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -1308,9 +1290,36 @@
   {
    "keyword": "강화단체펜션",
    "pc": 50,
-   "mobile": 270,
+   "mobile": 280,
+   "total": 330,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도1박2일여행",
+   "pc": 80,
+   "mobile": 240,
+   "total": 320,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화한옥펜션",
+   "pc": 30,
+   "mobile": 290,
    "total": 320,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화전등사맛집",
+   "pc": 20,
+   "mobile": 290,
+   "total": 310,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1325,28 +1334,10 @@
   },
   {
    "keyword": "강화도1박2일",
-   "pc": 110,
-   "mobile": 200,
+   "pc": 100,
+   "mobile": 210,
    "total": 310,
    "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "석모도미네랄온천맛집",
-   "pc": 50,
-   "mobile": 260,
-   "total": 310,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도오토캠핑장",
-   "pc": 50,
-   "mobile": 260,
-   "total": 310,
-   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1360,20 +1351,20 @@
    "under10": false
   },
   {
-   "keyword": "강화도독채풀빌라",
-   "pc": 60,
-   "mobile": 240,
+   "keyword": "강화도오토캠핑장",
+   "pc": 50,
+   "mobile": 250,
    "total": 300,
-   "comp": "높음",
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "석모도골프장",
-   "pc": 40,
-   "mobile": 250,
+   "keyword": "강화도독채풀빌라",
+   "pc": 60,
+   "mobile": 230,
    "total": 290,
-   "comp": "중간",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1405,19 +1396,19 @@
    "under10": false
   },
   {
-   "keyword": "강화까페",
-   "pc": 10,
-   "mobile": 250,
-   "total": 260,
+   "keyword": "강화도아이랑갈만한곳",
+   "pc": 30,
+   "mobile": 240,
+   "total": 270,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도아이랑갈만한곳",
+   "keyword": "석모도골프장",
    "pc": 30,
-   "mobile": 230,
-   "total": 260,
+   "mobile": 240,
+   "total": 270,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -1432,20 +1423,20 @@
    "under10": false
   },
   {
-   "keyword": "강화도갯벌체험",
-   "pc": 50,
-   "mobile": 200,
+   "keyword": "석모도여행",
+   "pc": 100,
+   "mobile": 150,
    "total": 250,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "석모도여행",
-   "pc": 100,
-   "mobile": 150,
+   "keyword": "강화까페",
+   "pc": 10,
+   "mobile": 240,
    "total": 250,
-   "comp": "높음",
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1469,15 +1460,24 @@
   },
   {
    "keyword": "강화도풀빌라펜션",
-   "pc": 50,
-   "mobile": 200,
+   "pc": 40,
+   "mobile": 210,
    "total": 250,
    "comp": "높음",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화도낚시펜션",
+   "keyword": "강화석모도펜션",
+   "pc": 20,
+   "mobile": 230,
+   "total": 250,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도갯벌체험",
    "pc": 50,
    "mobile": 190,
    "total": 240,
@@ -1487,15 +1487,15 @@
   },
   {
    "keyword": "강화도길상면맛집",
-   "pc": 30,
-   "mobile": 210,
+   "pc": 20,
+   "mobile": 220,
    "total": 240,
    "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화석모도펜션",
+   "keyword": "강화바닷가펜션",
    "pc": 20,
    "mobile": 220,
    "total": 240,
@@ -1504,10 +1504,10 @@
    "under10": false
   },
   {
-   "keyword": "석모도팬션",
-   "pc": 40,
+   "keyword": "겨울강화도갈만한곳",
+   "pc": 30,
    "mobile": 200,
-   "total": 240,
+   "total": 230,
    "comp": "중간",
    "tracked": false,
    "under10": false
@@ -1522,9 +1522,9 @@
    "under10": false
   },
   {
-   "keyword": "강화바닷가펜션",
-   "pc": 20,
-   "mobile": 210,
+   "keyword": "강화도낚시펜션",
+   "pc": 50,
+   "mobile": 180,
    "total": 230,
    "comp": "높음",
    "tracked": false,
@@ -1536,6 +1536,15 @@
    "mobile": 190,
    "total": 230,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "석모도팬션",
+   "pc": 40,
+   "mobile": 190,
+   "total": 230,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1558,24 +1567,6 @@
    "under10": false
   },
   {
-   "keyword": "강화교동도맛집",
-   "pc": 30,
-   "mobile": 190,
-   "total": 220,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화교동시장맛집",
-   "pc": 10,
-   "mobile": 210,
-   "total": 220,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화도바베큐펜션",
    "pc": 50,
    "mobile": 170,
@@ -1594,6 +1585,15 @@
    "under10": false
   },
   {
+   "keyword": "강화도수영장펜션",
+   "pc": 30,
+   "mobile": 190,
+   "total": 220,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화도소노905",
    "pc": 30,
    "mobile": 190,
@@ -1603,9 +1603,18 @@
    "under10": false
   },
   {
-   "keyword": "겨울강화도갈만한곳",
-   "pc": 30,
-   "mobile": 180,
+   "keyword": "강화교동도맛집",
+   "pc": 20,
+   "mobile": 190,
+   "total": 210,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화교동시장맛집",
+   "pc": 10,
+   "mobile": 200,
    "total": 210,
    "comp": "중간",
    "tracked": false,
@@ -1618,15 +1627,6 @@
    "total": 210,
    "comp": "중간",
    "tracked": true,
-   "under10": false
-  },
-  {
-   "keyword": "강화도수영장펜션",
-   "pc": 20,
-   "mobile": 190,
-   "total": 210,
-   "comp": "높음",
-   "tracked": false,
    "under10": false
   },
   {
@@ -1657,20 +1657,11 @@
    "under10": false
   },
   {
-   "keyword": "석모도글램핑",
-   "pc": 40,
-   "mobile": 150,
-   "total": 190,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도바닷가펜션",
+   "keyword": "석모도리안월드",
    "pc": 30,
    "mobile": 160,
    "total": 190,
-   "comp": "높음",
+   "comp": "낮음",
    "tracked": false,
    "under10": false
   },
@@ -1680,6 +1671,24 @@
    "mobile": 150,
    "total": 180,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도맛집추천",
+   "pc": 40,
+   "mobile": 140,
+   "total": 180,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "석모도글램핑",
+   "pc": 40,
+   "mobile": 140,
+   "total": 180,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1711,11 +1720,11 @@
    "under10": false
   },
   {
-   "keyword": "석모도리안월드",
-   "pc": 20,
-   "mobile": 160,
+   "keyword": "강화도바닷가펜션",
+   "pc": 30,
+   "mobile": 150,
    "total": 180,
-   "comp": "낮음",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1738,15 +1747,6 @@
    "under10": false
   },
   {
-   "keyword": "강화도맛집추천",
-   "pc": 40,
-   "mobile": 130,
-   "total": 170,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화도쭈꾸미",
    "pc": 10,
    "mobile": 160,
@@ -1756,37 +1756,10 @@
    "under10": false
   },
   {
-   "keyword": "강화도오션뷰펜션",
-   "pc": 40,
-   "mobile": 130,
-   "total": 170,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도바베큐",
-   "pc": 40,
-   "mobile": 130,
-   "total": 170,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도신축펜션",
-   "pc": 30,
-   "mobile": 140,
-   "total": 170,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "전등사주변맛집",
-   "pc": 10,
+   "keyword": "강화도온수풀",
+   "pc": 20,
    "mobile": 150,
-   "total": 160,
+   "total": 170,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -1801,11 +1774,20 @@
    "under10": false
   },
   {
-   "keyword": "강화도한식맛집",
-   "pc": 10,
-   "mobile": 150,
+   "keyword": "강화도오션뷰펜션",
+   "pc": 30,
+   "mobile": 130,
    "total": 160,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화캠핑",
+   "pc": 20,
+   "mobile": 140,
+   "total": 160,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -1819,9 +1801,36 @@
    "under10": false
   },
   {
-   "keyword": "강화도온수풀",
-   "pc": 20,
-   "mobile": 140,
+   "keyword": "강화실내가볼만한곳",
+   "pc": 10,
+   "mobile": 150,
+   "total": 160,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도바베큐",
+   "pc": 40,
+   "mobile": 120,
+   "total": 160,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도신축펜션",
+   "pc": 30,
+   "mobile": 130,
+   "total": 160,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화가족펜션",
+   "pc": 30,
+   "mobile": 130,
    "total": 160,
    "comp": "높음",
    "tracked": false,
@@ -1837,11 +1846,20 @@
    "under10": false
   },
   {
-   "keyword": "강화캠핑",
-   "pc": 20,
-   "mobile": 130,
+   "keyword": "전등사주변맛집",
+   "pc": 10,
+   "mobile": 140,
    "total": 150,
-   "comp": "중간",
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도한식맛집",
+   "pc": 10,
+   "mobile": 140,
+   "total": 150,
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1873,29 +1891,20 @@
    "under10": false
   },
   {
-   "keyword": "강화실내가볼만한곳",
-   "pc": 10,
-   "mobile": 140,
-   "total": 150,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화가족펜션",
+   "keyword": "강화캠핑장추천",
    "pc": 30,
    "mobile": 120,
    "total": 150,
-   "comp": "높음",
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
   {
-   "keyword": "강화캠핑장추천",
-   "pc": 30,
-   "mobile": 110,
+   "keyword": "강화도워크샵펜션",
+   "pc": 60,
+   "mobile": 80,
    "total": 140,
-   "comp": "중간",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -1927,42 +1936,6 @@
    "under10": false
   },
   {
-   "keyword": "강화동막해수욕장",
-   "pc": 10,
-   "mobile": 120,
-   "total": 130,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도석모도펜션",
-   "pc": 20,
-   "mobile": 110,
-   "total": 130,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도워크샵펜션",
-   "pc": 60,
-   "mobile": 70,
-   "total": 130,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화애견동반",
-   "pc": 10,
-   "mobile": 110,
-   "total": 120,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "석모도숙박",
    "pc": 30,
    "mobile": 90,
@@ -1981,6 +1954,24 @@
    "under10": false
   },
   {
+   "keyword": "강화동막해수욕장",
+   "pc": 10,
+   "mobile": 110,
+   "total": 120,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도석모도펜션",
+   "pc": 20,
+   "mobile": 100,
+   "total": 120,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화도일몰명소",
    "pc": 20,
    "mobile": 90,
@@ -1990,7 +1981,7 @@
    "under10": false
   },
   {
-   "keyword": "강화도외포리맛집",
+   "keyword": "강화애견동반",
    "pc": 10,
    "mobile": 100,
    "total": 110,
@@ -2026,28 +2017,10 @@
    "under10": false
   },
   {
-   "keyword": "강화도펜션예약",
-   "pc": 10,
-   "mobile": 100,
-   "total": 110,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화도온수수영장펜션",
    "pc": 20,
    "mobile": 90,
    "total": 110,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도단독펜션",
-   "pc": 20,
-   "mobile": 80,
-   "total": 100,
    "comp": "높음",
    "tracked": false,
    "under10": false
@@ -2058,6 +2031,15 @@
    "mobile": 90,
    "total": 100,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도외포리맛집",
+   "pc": 10,
+   "mobile": 90,
+   "total": 100,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -2080,6 +2062,24 @@
    "under10": false
   },
   {
+   "keyword": "강화수영장펜션",
+   "pc": 10,
+   "mobile": 90,
+   "total": 100,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도펜션예약",
+   "pc": 10,
+   "mobile": 90,
+   "total": 100,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화먹거리",
    "pc": 10,
    "mobile": 80,
@@ -2098,11 +2098,11 @@
    "under10": false
   },
   {
-   "keyword": "강화도로컬맛집",
+   "keyword": "강화도단독펜션",
    "pc": 10,
    "mobile": 80,
    "total": 90,
-   "comp": "중간",
+   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -2139,15 +2139,6 @@
    "mobile": 80,
    "total": 90,
    "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화수영장펜션",
-   "pc": 10,
-   "mobile": 80,
-   "total": 90,
-   "comp": "높음",
    "tracked": false,
    "under10": false
   },
@@ -2251,7 +2242,7 @@
    "under10": false
   },
   {
-   "keyword": "강화도초지대교맛집",
+   "keyword": "강화도로컬맛집",
    "pc": 10,
    "mobile": 70,
    "total": 80,
@@ -2278,7 +2269,25 @@
    "under10": false
   },
   {
+   "keyword": "강화도팬션추천",
+   "pc": 20,
+   "mobile": 60,
+   "total": 80,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화숙박",
+   "pc": 10,
+   "mobile": 70,
+   "total": 80,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도대가족펜션",
    "pc": 10,
    "mobile": 70,
    "total": 80,
@@ -2368,6 +2377,15 @@
    "under10": false
   },
   {
+   "keyword": "강화도초지대교맛집",
+   "pc": 10,
+   "mobile": 60,
+   "total": 70,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "마호가니강화점",
    "pc": 10,
    "mobile": 60,
@@ -2387,33 +2405,6 @@
   },
   {
    "keyword": "강화도펜션독채",
-   "pc": 10,
-   "mobile": 60,
-   "total": 70,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도대하축제",
-   "pc": 10,
-   "mobile": 60,
-   "total": 70,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도감성펜션",
-   "pc": 20,
-   "mobile": 50,
-   "total": 70,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도팬션추천",
    "pc": 10,
    "mobile": 60,
    "total": 70,
@@ -2458,7 +2449,7 @@
    "under10": false
   },
   {
-   "keyword": "강화도대가족펜션",
+   "keyword": "석모도스파펜션",
    "pc": 10,
    "mobile": 60,
    "total": 70,
@@ -2479,15 +2470,6 @@
    "keyword": "강화도워크샵",
    "pc": 40,
    "mobile": 30,
-   "total": 70,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화바다여행펜션",
-   "pc": 10,
-   "mobile": 60,
    "total": 70,
    "comp": "높음",
    "tracked": false,
@@ -2548,11 +2530,20 @@
    "under10": false
   },
   {
-   "keyword": "강화독채",
+   "keyword": "강화도대하축제",
    "pc": 10,
    "mobile": 50,
    "total": 60,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도감성펜션",
+   "pc": 20,
+   "mobile": 40,
+   "total": 60,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -2575,7 +2566,7 @@
    "under10": false
   },
   {
-   "keyword": "석모도스파펜션",
+   "keyword": "강화도민박집",
    "pc": 10,
    "mobile": 50,
    "total": 60,
@@ -2594,6 +2585,15 @@
   },
   {
    "keyword": "강화도단체독채펜션",
+   "pc": 10,
+   "mobile": 50,
+   "total": 60,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화바다여행펜션",
    "pc": 10,
    "mobile": 50,
    "total": 60,
@@ -2625,15 +2625,6 @@
    "mobile": 40,
    "total": 50,
    "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화새우젓축제",
-   "pc": 10,
-   "mobile": 40,
-   "total": 50,
-   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -2719,7 +2710,7 @@
    "under10": false
   },
   {
-   "keyword": "강화신축펜션",
+   "keyword": "강화독채",
    "pc": 10,
    "mobile": 40,
    "total": 50,
@@ -2764,24 +2755,6 @@
    "under10": false
   },
   {
-   "keyword": "강화오션뷰펜션",
-   "pc": 10,
-   "mobile": 40,
-   "total": 50,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도민박집",
-   "pc": 10,
-   "mobile": 40,
-   "total": 50,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화바베큐펜션",
    "pc": 10,
    "mobile": 40,
@@ -2791,7 +2764,7 @@
    "under10": false
   },
   {
-   "keyword": "강화도오션뷰호텔",
+   "keyword": "강화도풀빌라독채",
    "pc": 10,
    "mobile": 40,
    "total": 50,
@@ -2827,7 +2800,7 @@
    "under10": false
   },
   {
-   "keyword": "강화고려산진달래축제",
+   "keyword": "강화진달래축제",
    "pc": 10,
    "mobile": 30,
    "total": 40,
@@ -2836,7 +2809,7 @@
    "under10": false
   },
   {
-   "keyword": "강화진달래축제",
+   "keyword": "강화새우젓축제",
    "pc": 10,
    "mobile": 30,
    "total": 40,
@@ -2872,6 +2845,15 @@
    "under10": false
   },
   {
+   "keyword": "강화신축펜션",
+   "pc": 10,
+   "mobile": 30,
+   "total": 40,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화도바다펜션",
    "pc": 10,
    "mobile": 30,
@@ -2896,6 +2878,15 @@
    "total": 40,
    "comp": "중간",
    "tracked": true,
+   "under10": false
+  },
+  {
+   "keyword": "강화오션뷰펜션",
+   "pc": 10,
+   "mobile": 30,
+   "total": 40,
+   "comp": "높음",
+   "tracked": false,
    "under10": false
   },
   {
@@ -2926,7 +2917,7 @@
    "under10": false
   },
   {
-   "keyword": "강화도풀빌라독채",
+   "keyword": "강화도오션뷰호텔",
    "pc": 10,
    "mobile": 30,
    "total": 40,
@@ -2976,6 +2967,15 @@
    "mobile": 20,
    "total": 30,
    "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화고려산진달래축제",
+   "pc": 10,
+   "mobile": 20,
+   "total": 30,
+   "comp": "중간",
    "tracked": false,
    "under10": false
   },
@@ -3079,15 +3079,6 @@
    "under10": false
   },
   {
-   "keyword": "강화도여행맛집",
-   "pc": 10,
-   "mobile": 20,
-   "total": 30,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화바다펜션",
    "pc": 10,
    "mobile": 20,
@@ -3169,6 +3160,15 @@
    "under10": false
   },
   {
+   "keyword": "강화도온수수영장",
+   "pc": 10,
+   "mobile": 20,
+   "total": 30,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "강화실내수영장펜션",
    "pc": 10,
    "mobile": 20,
@@ -3224,24 +3224,6 @@
   },
   {
    "keyword": "강화도단체풀빌라",
-   "pc": 10,
-   "mobile": 20,
-   "total": 30,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "석모도가족펜션",
-   "pc": 10,
-   "mobile": 20,
-   "total": 30,
-   "comp": "높음",
-   "tracked": false,
-   "under10": false
-  },
-  {
-   "keyword": "강화도독채펜션추천",
    "pc": 10,
    "mobile": 20,
    "total": 30,
@@ -3547,6 +3529,15 @@
    "under10": false
   },
   {
+   "keyword": "강화도여행맛집",
+   "pc": 10,
+   "mobile": 10,
+   "total": 20,
+   "comp": "중간",
+   "tracked": false,
+   "under10": false
+  },
+  {
    "keyword": "석모도신축펜션",
    "pc": 10,
    "mobile": 10,
@@ -3718,15 +3709,6 @@
    "under10": false
   },
   {
-   "keyword": "강화도온수수영장",
-   "pc": 10,
-   "mobile": 10,
-   "total": 20,
-   "comp": "중간",
-   "tracked": false,
-   "under10": false
-  },
-  {
    "keyword": "강화온수풀빌라",
    "pc": 10,
    "mobile": 10,
@@ -3872,6 +3854,24 @@
   },
   {
    "keyword": "강화도단체민박",
+   "pc": 10,
+   "mobile": 10,
+   "total": 20,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "석모도가족펜션",
+   "pc": 10,
+   "mobile": 10,
+   "total": 20,
+   "comp": "높음",
+   "tracked": false,
+   "under10": false
+  },
+  {
+   "keyword": "강화도독채펜션추천",
    "pc": 10,
    "mobile": 10,
    "total": 20,
@@ -4179,8 +4179,8 @@
   {
    "keyword": "만선꽃게랑낙지",
    "pc": 60,
-   "mobile": 380,
-   "total": 440,
+   "mobile": 400,
+   "total": 460,
    "comp": "",
    "tracked": true,
    "under10": false,
@@ -4193,8 +4193,8 @@
   },
   {
    "keyword": "더스타스파펜션",
-   "pc": 60,
-   "mobile": 110,
+   "pc": 50,
+   "mobile": 120,
    "total": 170,
    "comp": "",
    "tracked": true,
@@ -4221,8 +4221,8 @@
   },
   {
    "keyword": "바다노을캠핑장",
-   "pc": 140,
-   "mobile": 390,
+   "pc": 150,
+   "mobile": 380,
    "total": 530,
    "comp": "",
    "tracked": true,
@@ -4249,9 +4249,9 @@
   },
   {
    "keyword": "전등사",
-   "pc": 3350,
-   "mobile": 21780,
-   "total": 25130,
+   "pc": 3220,
+   "mobile": 21360,
+   "total": 24580,
    "comp": "",
    "tracked": true,
    "under10": false,

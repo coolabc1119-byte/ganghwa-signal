@@ -7,60 +7,53 @@
   "change_pct": 100
  },
  {
-  "keyword": "강화도 꽃게탕",
-  "this_week": 93.0,
-  "last_week": 61.9,
-  "avg_4w": 76.7,
-  "change_pct": 50.1
+  "keyword": "강화도 장어",
+  "this_week": 44.8,
+  "last_week": 30.6,
+  "avg_4w": 31.8,
+  "change_pct": 46.2
  },
  {
   "keyword": "강화도 순무",
-  "this_week": 76.6,
-  "last_week": 52.3,
-  "avg_4w": 63.3,
-  "change_pct": 46.3
- },
- {
-  "keyword": "강화도 장어",
-  "this_week": 43.2,
-  "last_week": 32.0,
-  "avg_4w": 32.8,
-  "change_pct": 35.0
+  "this_week": 70.4,
+  "last_week": 56.4,
+  "avg_4w": 64.8,
+  "change_pct": 24.7
  },
  {
   "keyword": "강화도 펜션",
-  "this_week": 778.9,
-  "last_week": 666.7,
-  "avg_4w": 683.0,
-  "change_pct": 16.8
- },
- {
-  "keyword": "강화도 여행",
-  "this_week": 97.0,
-  "last_week": 85.7,
-  "avg_4w": 96.9,
-  "change_pct": 13.1
+  "this_week": 773.9,
+  "last_week": 673.4,
+  "avg_4w": 684.4,
+  "change_pct": 14.9
  },
  {
   "keyword": "만선꽃게랑낙지",
-  "this_week": 28.4,
-  "last_week": 25.3,
-  "avg_4w": 11.4,
-  "change_pct": 12.4
+  "this_week": 28.7,
+  "last_week": 25.2,
+  "avg_4w": 11.6,
+  "change_pct": 13.8
  },
  {
-  "keyword": "강화도 간장게장",
-  "this_week": 23.0,
-  "last_week": 21.0,
-  "avg_4w": 28.3,
-  "change_pct": 9.7
+  "keyword": "강화도 여행",
+  "this_week": 97.8,
+  "last_week": 88.2,
+  "avg_4w": 95.8,
+  "change_pct": 10.8
+ },
+ {
+  "keyword": "강화도 꽃게탕",
+  "this_week": 79.0,
+  "last_week": 71.6,
+  "avg_4w": 76.7,
+  "change_pct": 10.4
  },
  {
   "keyword": "강화도 카페",
-  "this_week": 364.3,
-  "last_week": 357.9,
-  "avg_4w": 386.5,
-  "change_pct": 1.8
+  "this_week": 357.8,
+  "last_week": 354.4,
+  "avg_4w": 382.7,
+  "change_pct": 1.0
  },
  {
   "keyword": "강화 보헤미안펜션",
@@ -84,74 +77,81 @@
   "change_pct": 0
  },
  {
-  "keyword": "전등사 맛집",
-  "this_week": 46.3,
-  "last_week": 46.6,
-  "avg_4w": 84.4,
-  "change_pct": -0.6
+  "keyword": "강화도 젓국갈비",
+  "this_week": 58.3,
+  "last_week": 60.1,
+  "avg_4w": 71.3,
+  "change_pct": -2.9
  },
  {
-  "keyword": "전등사",
-  "this_week": 612.4,
-  "last_week": 619.3,
-  "avg_4w": 939.0,
-  "change_pct": -1.1
+  "keyword": "강화도 간장게장",
+  "this_week": 21.1,
+  "last_week": 22.1,
+  "avg_4w": 27.7,
+  "change_pct": -4.3
  },
  {
   "keyword": "강화도 맛집",
-  "this_week": 1758.8,
-  "last_week": 1836.1,
-  "avg_4w": 1847.3,
-  "change_pct": -4.2
- },
- {
-  "keyword": "강화도 가볼만한곳",
-  "this_week": 134.2,
-  "last_week": 141.1,
-  "avg_4w": 150.8,
-  "change_pct": -4.9
- },
- {
-  "keyword": "바다노을캠핑장",
-  "this_week": 16.4,
-  "last_week": 17.9,
-  "avg_4w": 22.5,
-  "change_pct": -8.1
- },
- {
-  "keyword": "강화도 당일치기",
-  "this_week": 10.3,
-  "last_week": 11.5,
-  "avg_4w": 13.1,
-  "change_pct": -10.1
+  "this_week": 1700.2,
+  "last_week": 1813.7,
+  "avg_4w": 1829.3,
+  "change_pct": -6.3
  },
  {
   "keyword": "강화도 칼국수",
-  "this_week": 52.5,
-  "last_week": 61.1,
-  "avg_4w": 63.4,
-  "change_pct": -14.2
+  "this_week": 53.2,
+  "last_week": 58.2,
+  "avg_4w": 62.0,
+  "change_pct": -8.6
  },
  {
-  "keyword": "강화도 젓국갈비",
-  "this_week": 60.2,
-  "last_week": 83.2,
-  "avg_4w": 72.3,
-  "change_pct": -27.7
+  "keyword": "강화도 가볼만한곳",
+  "this_week": 122.7,
+  "last_week": 136.9,
+  "avg_4w": 149.9,
+  "change_pct": -10.4
+ },
+ {
+  "keyword": "전등사",
+  "this_week": 552.9,
+  "last_week": 625.2,
+  "avg_4w": 905.5,
+  "change_pct": -11.6
+ },
+ {
+  "keyword": "전등사 맛집",
+  "this_week": 38.7,
+  "last_week": 46.3,
+  "avg_4w": 81.2,
+  "change_pct": -16.4
+ },
+ {
+  "keyword": "강화도 당일치기",
+  "this_week": 9.7,
+  "last_week": 12.7,
+  "avg_4w": 13.2,
+  "change_pct": -23.3
+ },
+ {
+  "keyword": "바다노을캠핑장",
+  "this_week": 15.1,
+  "last_week": 19.6,
+  "avg_4w": 23.4,
+  "change_pct": -23.3
  },
  {
   "keyword": "강화도 밴댕이",
-  "this_week": 13.7,
-  "last_week": 23.5,
-  "avg_4w": 18.3,
-  "change_pct": -41.7
+  "this_week": 12.1,
+  "last_week": 23.6,
+  "avg_4w": 18.0,
+  "change_pct": -48.8
  },
  {
   "keyword": "강화도 드라이브",
-  "this_week": 3.5,
-  "last_week": 7.0,
-  "avg_4w": 8.9,
-  "change_pct": -49.9
+  "this_week": 1.3,
+  "last_week": 6.3,
+  "avg_4w": 8.2,
+  "change_pct": -80.0
  },
  {
   "keyword": "글로리바다펜션",

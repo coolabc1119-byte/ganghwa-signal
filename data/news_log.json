@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "date": "2026-12-07",
+   "title": "'1박 2일' 최고 시청률 11.7%, 강화도 편 유쾌한 마무리",
+   "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436397",
+   "query": "강화도 방송",
+   "tv": "1박 2일"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "‘1박 2일’ 강화도 ‘어른 방학’ 유쾌한 피날레",
+   "link": "https://enter.etoday.co.kr/news/view/306295",
+   "query": "강화도 방송",
+   "tv": "1박 2일"
+  },
+  {
    "date": "2026-11-28",
    "title": "마니산 자락 지켜온 세월의 손맛... 백년가게 지정될 만하네",
    "link": "http://www.incheonin.com/news/articleView.html?idxno=122393",
@@ -195,5 +209,5 @@
    "ours": false
   }
  ],
- "upcoming_checked": "2026-12-06 12:25"
+ "upcoming_checked": "2026-12-07 12:45"
 }

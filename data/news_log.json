@@ -183,31 +183,6 @@
    "tv": null
   }
  ],
- "upcoming": [
-  {
-   "air": null,
-   "pub": "2026-11-27",
-   "program": "생방송 투데이",
-   "title": "살이 통통하게 오른 해산물…27일 '생방송 투데이' 맛불 작전",
-   "link": "https://www.wikitree.co.kr/articles/1178482",
-   "ours": false
-  },
-  {
-   "air": null,
-   "pub": "2026-11-27",
-   "program": "생방송투데이",
-   "title": "'생방송투데이' 맛불 작전, 강화·강서구 맛집",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=567292",
-   "ours": false
-  },
-  {
-   "air": null,
-   "pub": "2026-11-27",
-   "program": "생방송 투데이",
-   "title": "'생방송 투데이' 추억의 분식·겨울철 맛집",
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288039",
-   "ours": false
-  }
- ],
- "upcoming_checked": "2026-12-07 12:45"
+ "upcoming": [],
+ "upcoming_checked": "2026-12-08 16:52"
 }

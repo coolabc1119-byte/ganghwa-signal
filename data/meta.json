@@ -1,10 +1,10 @@
 {
  "project": "강화 시그널",
  "version": "1.1",
- "updated_at": "2026-12-09 16:00 KST",
+ "updated_at": "2026-12-10 19:41 KST",
  "range": [
-  "2025-08-11",
-  "2026-12-08"
+  "2025-08-12",
+  "2026-12-09"
  ],
  "sources": {
   "keyword_tool": "live",
@@ -31,7 +31,8 @@
   "DATA_GO_KR_KEY": 64
  },
  "errors": {
-  "tour_api_calls": 5
+  "tour_api_calls": 6,
+  "weather_archive": "HTTPError: HTTP Error 502: Bad Gateway"
  },
  "mode": "live",
  "store": {

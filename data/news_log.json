@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "date": "2026-12-10",
+   "title": "[패트롤] 인천시 강화군-검단구-계양구-남동구",
+   "link": "https://www.ekn.kr/web/view.php?key=20261210024071217",
+   "query": "강화 젓국갈비",
+   "tv": null
+  },
+  {
    "date": "2026-12-09",
    "title": "[윤의일의 여행에 반하다] 겨울 강화도, 온천과 낙조가 선물하는 하루의...",
    "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723678",
@@ -46,6 +53,13 @@
    "date": "2026-12-09",
    "title": "강화군이 제안하는 '스파·노을' 겨울 하루여행 5선",
    "link": "http://www.incheonin.com/news/articleView.html?idxno=122913",
+   "query": "강화 젓국갈비",
+   "tv": null
+  },
+  {
+   "date": "2026-12-09",
+   "title": "강화군, 전등사부터 석모도 온천까지…겨울 당일 여행 제안",
+   "link": "https://www.kgnews.co.kr/news/article.html?no=923155",
    "query": "강화 젓국갈비",
    "tv": null
   },
@@ -233,5 +247,5 @@
   }
  ],
  "upcoming": [],
- "upcoming_checked": "2026-12-09 16:00"
+ "upcoming_checked": "2026-12-10 19:40"
 }

@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "date": "2026-12-11",
+   "title": "인천시 강화군 노포맛집",
+   "link": "https://blog.naver.com/ktenpar/224512181842",
+   "blogger": "텐파야놀자",
+   "tone": "중립",
+   "pos": 0,
+   "neg": 0,
+   "ad": false,
+   "len": 2395,
+   "store": 1,
+   "cues": [],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
    "tone": "긍정",
    "pos": 15,
    "neg": 0,
@@ -272,7 +287,7 @@
    "blogger": "다혜네 집"
   }
  ],
- "total_hint": 15575,
- "checked": "2026-12-10 19:40",
+ "total_hint": 15576,
+ "checked": "2026-12-11 20:44",
  "note": "네이버 블로그 검색에서 제목·요약에 가게 이름이 들어간 글(누적)."
 }

@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "date": "2026-12-14",
+   "title": "\"아이스군고구마·순무김치 앱에 올린다\"…홈앤쇼핑, 강화군 판로 확대",
+   "link": "https://n.news.naver.com/mnews/article/421/0009344168?sid=101",
+   "query": "강화도 방송",
+   "tv": null
+  },
+  {
+   "date": "2026-12-14",
+   "title": "홈앤쇼핑, 강화군 우수 농특산물 판로 확대 나서...모바일 기획전 개최",
+   "link": "https://www.ajunews.com/view/20261214102544663",
+   "query": "강화도 방송",
+   "tv": null
+  },
+  {
    "date": "2026-12-10",
    "title": "[패트롤] 인천시 강화군-검단구-계양구-남동구",
    "link": "https://www.ekn.kr/web/view.php?key=20261210024071217",
@@ -247,5 +261,5 @@
   }
  ],
  "upcoming": [],
- "upcoming_checked": "2026-12-13 18:46"
+ "upcoming_checked": "2026-12-14 19:11"
 }

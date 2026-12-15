@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-12-15",
+   "title": "오늘N 강화도 간장게장·양념게장·꽃게탕 맛집 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612150181",
+   "query": "강화도 맛집",
+   "tv": "오늘N"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "'오늘N' 강화도 간장게장·양념게장·꽃게탕 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301314",
+   "query": "강화도 맛집",
+   "tv": "오늘N"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "'오늘N' 옆집 부자의 비밀 노트, 이틀간 냉동 숙성한 강화도 간장게장",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571236",
+   "query": "강화도 꽃게",
+   "tv": "오늘N"
+  },
+  {
    "date": "2026-12-14",
    "title": "\"아이스군고구마·순무김치 앱에 올린다\"…홈앤쇼핑, 강화군 판로 확대",
    "link": "https://n.news.naver.com/mnews/article/421/0009344168?sid=101",
@@ -260,6 +281,15 @@
    "tv": null
   }
  ],
- "upcoming": [],
- "upcoming_checked": "2026-12-14 19:11"
+ "upcoming": [
+  {
+   "air": "2026-12-15",
+   "pub": "2026-12-15",
+   "program": "오늘N",
+   "title": "'오늘N' 강화도 간장게장·양념게장·꽃게탕 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301314",
+   "ours": false
+  }
+ ],
+ "upcoming_checked": "2026-12-16 01:11"
 }

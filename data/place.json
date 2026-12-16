@@ -1,23 +1,23 @@
 {
  "place_id": "21202659",
  "name": "만선꽃게랑낙지",
- "checked": "2026-12-14 19:10",
- "visitor": 1078.0,
- "blog": 1446.0,
+ "checked": "2026-12-16 18:56",
+ "visitor": 1077.0,
+ "blog": 1444.0,
  "score": 4.6,
- "text": 929.0,
+ "text": 928.0,
  "tags": [
   {
    "name": "음식이 맛있어요",
-   "count": 736
+   "count": 735
   },
   {
    "name": "재료가 신선해요",
-   "count": 568
+   "count": 567
   },
   {
    "name": "양이 많아요",
-   "count": 328
+   "count": 327
   },
   {
    "name": "친절해요",
@@ -176,10 +176,14 @@
   "2026-12-14": {
    "visitor": 1078.0,
    "blog": 1446.0
+  },
+  "2026-12-16": {
+   "visitor": 1077.0,
+   "blog": 1444.0
   }
  },
  "debug": {
-  "home_len": 454124,
+  "home_len": 454909,
   "review_keys": [
    "cafeBlogReviewsTotal",
    "imageReviewCount",

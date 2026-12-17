@@ -1,7 +1,7 @@
 [
  {
   "menu": "카페",
-  "monthly_search": 15260,
+  "monthly_search": 15320,
   "keywords": [
    "강화도카페",
    "강화카페"
@@ -11,7 +11,7 @@
  },
  {
   "menu": "장어",
-  "monthly_search": 3630,
+  "monthly_search": 3640,
   "keywords": [
    "강화도장어",
    "강화장어",
@@ -23,7 +23,7 @@
  },
  {
   "menu": "꽃게탕",
-  "monthly_search": 3060,
+  "monthly_search": 3070,
   "keywords": [
    "강화도꽃게탕",
    "강화도꽃게탕맛집"
@@ -43,7 +43,7 @@
  },
  {
   "menu": "젓국갈비",
-  "monthly_search": 1940,
+  "monthly_search": 1920,
   "keywords": [
    "강화도젓국갈비"
   ],
@@ -52,7 +52,7 @@
  },
  {
   "menu": "순무",
-  "monthly_search": 1630,
+  "monthly_search": 1560,
   "keywords": [
    "강화도순무"
   ],
@@ -61,7 +61,7 @@
  },
  {
   "menu": "밴댕이",
-  "monthly_search": 1140,
+  "monthly_search": 1130,
   "keywords": [
    "강화도밴댕이",
    "강화도밴댕이맛집"
@@ -71,7 +71,7 @@
  },
  {
   "menu": "간장게장",
-  "monthly_search": 860,
+  "monthly_search": 870,
   "keywords": [
    "강화도간장게장",
    "강화간장게장맛집"

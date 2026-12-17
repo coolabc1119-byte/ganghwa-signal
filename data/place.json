@@ -1,7 +1,7 @@
 {
  "place_id": "21202659",
  "name": "만선꽃게랑낙지",
- "checked": "2026-12-16 18:56",
+ "checked": "2026-12-17 11:41",
  "visitor": 1077.0,
  "blog": 1444.0,
  "score": 4.6,
@@ -180,10 +180,14 @@
   "2026-12-16": {
    "visitor": 1077.0,
    "blog": 1444.0
+  },
+  "2026-12-17": {
+   "visitor": 1077.0,
+   "blog": 1444.0
   }
  },
  "debug": {
-  "home_len": 454909,
+  "home_len": 455020,
   "review_keys": [
    "cafeBlogReviewsTotal",
    "imageReviewCount",

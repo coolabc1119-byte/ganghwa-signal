@@ -1,7 +1,7 @@
 {
  "version": 4,
- "generated": "2026-12-17",
- "last_visitor_data": "2026-11-17",
+ "generated": "2026-12-18",
+ "last_visitor_data": "2026-11-18",
  "lag_days": 30,
  "weather_live": true,
  "summary": "토요일 보통보다 -9% (갑자기 추움) · 일요일 보통 수준",
@@ -12,63 +12,18 @@
   "돼지갈비(젓국갈비)"
  ],
  "weekend_pct": -5,
- "weekday_pct": -2,
+ "weekday_pct": 4,
  "days": [
-  {
-   "date": "2026-12-17",
-   "wd": "목",
-   "type": "normal",
-   "type_label": "",
-   "holiday": null,
-   "est": 21691,
-   "lo": 17960,
-   "hi": 25682,
-   "normal": 24818,
-   "vs_normal_pct": -13,
-   "level": "normal",
-   "tags": [
-    "비"
-   ],
-   "sat_x": null,
-   "wx_pct": -13,
-   "rain_level": 2,
-   "wx_applied": true,
-   "weather": {
-    "code": 61,
-    "text": "비",
-    "tmax": 5.0,
-    "tmin": 2.0,
-    "rain": 5.3,
-    "pop": 100,
-    "wind": 20.2,
-    "src": "forecast"
-   },
-   "last_year": 28280,
-   "cmp": {
-    "prev_month": {
-     "base": 32016,
-     "n": 2,
-     "pct": -32.2,
-     "ym": "2026-11"
-    },
-    "yoy_month": {
-     "base": 25543,
-     "n": 3,
-     "pct": -15.1,
-     "ym": "2025-12"
-    }
-   }
-  },
   {
    "date": "2026-12-18",
    "wd": "금",
    "type": "normal",
    "type_label": "",
    "holiday": null,
-   "est": 28669,
-   "lo": 23738,
-   "hi": 33944,
-   "normal": 28669,
+   "est": 28804,
+   "lo": 23850,
+   "hi": 34104,
+   "normal": 28804,
    "vs_normal_pct": 0,
    "level": "normal",
    "tags": [],
@@ -79,11 +34,11 @@
    "weather": {
     "code": 2,
     "text": "구름",
-    "tmax": 3.4,
-    "tmin": -3.2,
+    "tmax": 4.0,
+    "tmin": -3.8,
     "rain": 0.0,
     "pop": 0,
-    "wind": 18.9,
+    "wind": 18.6,
     "src": "forecast"
    },
    "last_year": 33061,
@@ -91,13 +46,13 @@
     "prev_month": {
      "base": 41027,
      "n": 2,
-     "pct": -30.1,
+     "pct": -29.8,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 30535,
      "n": 3,
-     "pct": -6.1,
+     "pct": -5.7,
      "ym": "2025-12"
     }
    }
@@ -122,13 +77,13 @@
    "rain_level": 0,
    "wx_applied": true,
    "weather": {
-    "code": 3,
-    "text": "흐림",
-    "tmax": 0.2,
+    "code": 2,
+    "text": "구름",
+    "tmax": -0.7,
     "tmin": -6.4,
     "rain": 0.0,
     "pop": 0,
-    "wind": 19.3,
+    "wind": 20.0,
     "src": "forecast"
    },
    "last_year": 52882,
@@ -167,11 +122,11 @@
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": 3.8,
-    "tmin": -6.0,
+    "tmax": 2.5,
+    "tmin": -6.4,
     "rain": 0.0,
-    "pop": 2,
-    "wind": 15.1,
+    "pop": 0,
+    "wind": 17.0,
     "src": "forecast"
    },
    "last_year": 51376,
@@ -196,10 +151,10 @@
    "type": "normal",
    "type_label": "",
    "holiday": null,
-   "est": 25447,
-   "lo": 21070,
-   "hi": 30130,
-   "normal": 25447,
+   "est": 25560,
+   "lo": 21164,
+   "hi": 30263,
+   "normal": 25560,
    "vs_normal_pct": 0,
    "level": "normal",
    "tags": [],
@@ -208,13 +163,13 @@
    "rain_level": 0,
    "wx_applied": true,
    "weather": {
-    "code": 3,
-    "text": "흐림",
-    "tmax": 2.7,
-    "tmin": -6.0,
-    "rain": 0.0,
-    "pop": 4,
-    "wind": 13.4,
+    "code": 51,
+    "text": "이슬비",
+    "tmax": 2.8,
+    "tmin": -5.8,
+    "rain": 0.1,
+    "pop": 6,
+    "wind": 17.0,
     "src": "forecast"
    },
    "last_year": 30422,
@@ -222,13 +177,13 @@
     "prev_month": {
      "base": 30218,
      "n": 3,
-     "pct": -15.8,
+     "pct": -15.4,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 28645,
      "n": 5,
-     "pct": -11.2,
+     "pct": -10.8,
      "ym": "2025-12"
     }
    }
@@ -239,10 +194,10 @@
    "type": "normal",
    "type_label": "",
    "holiday": null,
-   "est": 27619,
-   "lo": 22868,
-   "hi": 32700,
-   "normal": 27619,
+   "est": 27756,
+   "lo": 22982,
+   "hi": 32863,
+   "normal": 27756,
    "vs_normal_pct": 0,
    "level": "normal",
    "tags": [],
@@ -253,11 +208,11 @@
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": 5.6,
-    "tmin": -1.7,
+    "tmax": 6.3,
+    "tmin": 0.0,
     "rain": 0.0,
     "pop": 2,
-    "wind": 7.1,
+    "wind": 9.7,
     "src": "forecast"
    },
    "last_year": 25242,
@@ -265,13 +220,13 @@
     "prev_month": {
      "base": 29252,
      "n": 3,
-     "pct": -5.6,
+     "pct": -5.1,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 27787,
      "n": 5,
-     "pct": -0.6,
+     "pct": -0.1,
      "ym": "2025-12"
     }
    }
@@ -282,10 +237,10 @@
    "type": "normal",
    "type_label": "",
    "holiday": null,
-   "est": 26428,
-   "lo": 21882,
-   "hi": 31290,
-   "normal": 26428,
+   "est": 26532,
+   "lo": 21969,
+   "hi": 31414,
+   "normal": 26532,
    "vs_normal_pct": 0,
    "level": "normal",
    "tags": [],
@@ -296,25 +251,25 @@
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": 6.9,
-    "tmin": -3.1,
+    "tmax": 6.2,
+    "tmin": -0.2,
     "rain": 0.0,
-    "pop": 2,
-    "wind": 6.8,
+    "pop": 0,
+    "wind": 13.0,
     "src": "forecast"
    },
    "last_year": 30723,
    "cmp": {
     "prev_month": {
-     "base": 29778,
-     "n": 2,
-     "pct": -11.3,
+     "base": 28328,
+     "n": 3,
+     "pct": -6.3,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 31298,
      "n": 5,
-     "pct": -15.6,
+     "pct": -15.2,
      "ym": "2025-12"
     }
    }
@@ -325,10 +280,10 @@
    "type": "eve_long",
    "type_label": "연휴 전날",
    "holiday": null,
-   "est": 30283,
-   "lo": 25346,
-   "hi": 34976,
-   "normal": 24883,
+   "est": 30425,
+   "lo": 25466,
+   "hi": 35141,
+   "normal": 25000,
    "vs_normal_pct": 22,
    "level": "busy",
    "tags": [
@@ -341,11 +296,11 @@
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": 4.4,
-    "tmin": -3.5,
+    "tmax": 2.7,
+    "tmin": -4.4,
     "rain": 0.0,
-    "pop": 8,
-    "wind": 8.3,
+    "pop": 1,
+    "wind": 11.3,
     "src": "forecast"
    },
    "last_year": 50575,
@@ -353,13 +308,13 @@
     "prev_month": {
      "base": 32016,
      "n": 2,
-     "pct": -5.4,
+     "pct": -5.0,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 25543,
      "n": 3,
-     "pct": 18.6,
+     "pct": 19.1,
      "ym": "2025-12"
     }
    }
@@ -370,28 +325,28 @@
    "type": "long_first",
    "type_label": "연휴 첫날",
    "holiday": "성탄절",
-   "est": 60369,
-   "lo": 50529,
-   "hi": 69726,
-   "normal": 28200,
-   "vs_normal_pct": 114,
+   "est": 62512,
+   "lo": 52323,
+   "hi": 72201,
+   "normal": 29362,
+   "vs_normal_pct": 113,
    "level": "peak",
    "tags": [
     "성탄절",
     "연휴 첫날"
    ],
    "sat_x": 1.23,
-   "wx_pct": null,
+   "wx_pct": 0,
    "rain_level": 0,
-   "wx_applied": false,
+   "wx_applied": true,
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": 6.0,
-    "tmin": -2.8,
+    "tmax": 1.2,
+    "tmin": -8.2,
     "rain": 0.0,
-    "pop": 8,
-    "wind": 14.4,
+    "pop": 12,
+    "wind": 18.5,
     "src": "forecast"
    },
    "last_year": 36950,
@@ -399,13 +354,13 @@
     "prev_month": {
      "base": 41027,
      "n": 2,
-     "pct": 47.1,
+     "pct": 52.4,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 30535,
      "n": 3,
-     "pct": 97.7,
+     "pct": 104.7,
      "ym": "2025-12"
     }
    }
@@ -430,13 +385,13 @@
    "rain_level": 0,
    "wx_applied": false,
    "weather": {
-    "code": 3,
-    "text": "흐림",
-    "tmax": 5.6,
-    "tmin": -11.3,
+    "code": 0,
+    "text": "맑음",
+    "tmax": -4.1,
+    "tmin": -15.7,
     "rain": 0.0,
-    "pop": 6,
-    "wind": 28.1,
+    "pop": 8,
+    "wind": 26.1,
     "src": "forecast"
    },
    "last_year": 56192,
@@ -477,11 +432,11 @@
    "weather": {
     "code": 0,
     "text": "맑음",
-    "tmax": -5.9,
+    "tmax": -9.3,
     "tmin": -15.8,
     "rain": 0.0,
-    "pop": 8,
-    "wind": 28.1,
+    "pop": 12,
+    "wind": 18.8,
     "src": "forecast"
    },
    "last_year": 51454,
@@ -506,96 +461,10 @@
    "type": "normal",
    "type_label": "",
    "holiday": null,
-   "est": 24652,
-   "lo": 20412,
-   "hi": 29188,
-   "normal": 24652,
-   "vs_normal_pct": 0,
-   "level": "normal",
-   "tags": [],
-   "sat_x": null,
-   "wx_pct": null,
-   "rain_level": 0,
-   "wx_applied": false,
-   "weather": {
-    "code": 71,
-    "text": "눈",
-    "tmax": -6.7,
-    "tmin": -15.9,
-    "rain": 1.2,
-    "pop": 6,
-    "wind": 18.6,
-    "src": "forecast"
-   },
-   "last_year": 34100,
-   "cmp": {
-    "prev_month": {
-     "base": 30218,
-     "n": 3,
-     "pct": -18.4,
-     "ym": "2026-11"
-    },
-    "yoy_month": {
-     "base": 28645,
-     "n": 5,
-     "pct": -13.9,
-     "ym": "2025-12"
-    }
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "wd": "화",
-   "type": "normal",
-   "type_label": "",
-   "holiday": null,
-   "est": 26449,
-   "lo": 21899,
-   "hi": 31315,
-   "normal": 26449,
-   "vs_normal_pct": 0,
-   "level": "normal",
-   "tags": [],
-   "sat_x": null,
-   "wx_pct": null,
-   "rain_level": 0,
-   "wx_applied": false,
-   "weather": {
-    "code": 0,
-    "text": "맑음",
-    "tmax": -7.8,
-    "tmin": -13.9,
-    "rain": 0.0,
-    "pop": 4,
-    "wind": 15.8,
-    "src": "forecast"
-   },
-   "last_year": 34902,
-   "cmp": {
-    "prev_month": {
-     "base": 29252,
-     "n": 3,
-     "pct": -9.6,
-     "ym": "2026-11"
-    },
-    "yoy_month": {
-     "base": 27787,
-     "n": 5,
-     "pct": -4.8,
-     "ym": "2025-12"
-    }
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "wd": "수",
-   "type": "normal",
-   "type_label": "",
-   "holiday": null,
-   "est": 25515,
-   "lo": 21126,
-   "hi": 30209,
-   "normal": 25515,
+   "est": 24764,
+   "lo": 20505,
+   "hi": 29321,
+   "normal": 24764,
    "vs_normal_pct": 0,
    "level": "normal",
    "tags": [],
@@ -606,25 +475,156 @@
    "weather": {
     "code": 3,
     "text": "흐림",
-    "tmax": -2.9,
-    "tmin": -12.9,
+    "tmax": -2.6,
+    "tmin": -12.4,
+    "rain": 0.0,
+    "pop": 12,
+    "wind": 11.1,
+    "src": "forecast"
+   },
+   "last_year": 34100,
+   "cmp": {
+    "prev_month": {
+     "base": 30218,
+     "n": 3,
+     "pct": -18.0,
+     "ym": "2026-11"
+    },
+    "yoy_month": {
+     "base": 28645,
+     "n": 5,
+     "pct": -13.5,
+     "ym": "2025-12"
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "wd": "화",
+   "type": "normal",
+   "type_label": "",
+   "holiday": null,
+   "est": 26583,
+   "lo": 22011,
+   "hi": 31475,
+   "normal": 26583,
+   "vs_normal_pct": 0,
+   "level": "normal",
+   "tags": [],
+   "sat_x": null,
+   "wx_pct": null,
+   "rain_level": 0,
+   "wx_applied": false,
+   "weather": {
+    "code": 2,
+    "text": "구름",
+    "tmax": -1.7,
+    "tmin": -9.0,
+    "rain": 0.0,
+    "pop": 3,
+    "wind": 15.1,
+    "src": "forecast"
+   },
+   "last_year": 34902,
+   "cmp": {
+    "prev_month": {
+     "base": 29252,
+     "n": 3,
+     "pct": -9.1,
+     "ym": "2026-11"
+    },
+    "yoy_month": {
+     "base": 27787,
+     "n": 5,
+     "pct": -4.3,
+     "ym": "2025-12"
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "wd": "수",
+   "type": "normal",
+   "type_label": "",
+   "holiday": null,
+   "est": 25618,
+   "lo": 21212,
+   "hi": 30332,
+   "normal": 25618,
+   "vs_normal_pct": 0,
+   "level": "normal",
+   "tags": [],
+   "sat_x": null,
+   "wx_pct": null,
+   "rain_level": 0,
+   "wx_applied": false,
+   "weather": {
+    "code": 3,
+    "text": "흐림",
+    "tmax": -0.5,
+    "tmin": -9.1,
     "rain": 0.0,
     "pop": 8,
-    "wind": 15.5,
+    "wind": 21.5,
     "src": "forecast"
    },
    "last_year": 48293,
    "cmp": {
     "prev_month": {
-     "base": 29778,
-     "n": 2,
-     "pct": -14.3,
+     "base": 28328,
+     "n": 3,
+     "pct": -9.6,
      "ym": "2026-11"
     },
     "yoy_month": {
      "base": 31298,
      "n": 5,
-     "pct": -18.5,
+     "pct": -18.1,
+     "ym": "2025-12"
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "wd": "목",
+   "type": "eve_long",
+   "type_label": "연휴 전날",
+   "holiday": null,
+   "est": 29801,
+   "lo": 24944,
+   "hi": 34420,
+   "normal": 24487,
+   "vs_normal_pct": 22,
+   "level": "busy",
+   "tags": [
+    "연휴 전날"
+   ],
+   "sat_x": null,
+   "wx_pct": null,
+   "rain_level": 0,
+   "wx_applied": false,
+   "weather": {
+    "code": 3,
+    "text": "흐림",
+    "tmax": -1.6,
+    "tmin": -9.0,
+    "rain": 0.0,
+    "pop": 6,
+    "wind": 19.3,
+    "src": "forecast"
+   },
+   "last_year": 82719,
+   "cmp": {
+    "prev_month": {
+     "base": 32016,
+     "n": 2,
+     "pct": -6.9,
+     "ym": "2026-11"
+    },
+    "yoy_month": {
+     "base": 25543,
+     "n": 3,
+     "pct": 16.7,
      "ym": "2025-12"
     }
    }
@@ -641,12 +641,12 @@
    "mixed": false,
    "cust_pct": -5,
    "share": {
-    "now": 7.12,
-    "usual": 5.48,
-    "pct": 30.0,
-    "per_day": 124.3,
-    "from": "2026-12-10",
-    "to": "2026-12-16"
+    "now": 7.22,
+    "usual": 5.25,
+    "pct": 37.5,
+    "per_day": 128.0,
+    "from": "2026-12-11",
+    "to": "2026-12-17"
    },
    "reasons": [
     "최고 5℃ 이하 5일 — 탕·면 찾는 손님이 늘 수 있음"
@@ -663,12 +663,12 @@
    "mixed": false,
    "cust_pct": -5,
    "share": {
-    "now": 3.48,
-    "usual": 3.45,
-    "pct": 0.7,
-    "per_day": 60.7,
-    "from": "2026-12-10",
-    "to": "2026-12-16"
+    "now": 3.7,
+    "usual": 3.44,
+    "pct": 7.6,
+    "per_day": 65.6,
+    "from": "2026-12-11",
+    "to": "2026-12-17"
    },
    "reasons": [
     "최고 5℃ 이하 5일 — 탕·면 찾는 손님이 늘 수 있음"
@@ -686,11 +686,11 @@
    "cust_pct": -5,
    "share": {
     "now": 2.1,
-    "usual": 3.92,
-    "pct": -46.6,
-    "per_day": 36.6,
-    "from": "2026-12-10",
-    "to": "2026-12-16"
+    "usual": 3.89,
+    "pct": -46.1,
+    "per_day": 37.2,
+    "from": "2026-12-11",
+    "to": "2026-12-17"
    },
    "reasons": [],
    "note": "강화 향토음식. 계절 영향 적고 검색 수요 대비 업체 9곳으로 유입이 쉬움",
@@ -719,10 +719,10 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "we": 47398,
-   "wk": 25649,
+   "wk": 25771,
    "ly_we": 52129,
    "ly_wk": 28334,
-   "week_total": 223043,
+   "week_total": 223650,
    "holidays": [],
    "current": true
   },
@@ -730,10 +730,10 @@
    "start": "2026-12-21",
    "end": "2026-12-27",
    "we": 57091,
-   "wk": 26478,
+   "wk": 26600,
    "ly_we": 52740,
    "ly_wk": 30834,
-   "week_total": 277184,
+   "week_total": 277674,
    "holidays": [
     "성탄절"
    ],
@@ -743,10 +743,10 @@
    "start": "2026-12-28",
    "end": "2027-01-03",
    "we": 59340,
-   "wk": 26570,
+   "wk": 26692,
    "ly_we": 62630,
    "ly_wk": 39279,
-   "week_total": 284299,
+   "week_total": 284788,
    "holidays": [
     "신정"
    ],
@@ -756,10 +756,10 @@
    "start": "2027-01-04",
    "end": "2027-01-10",
    "we": 47894,
-   "wk": 26175,
+   "wk": 26296,
    "ly_we": 44734,
    "ly_wk": 27856,
-   "week_total": 226660,
+   "week_total": 227267,
    "holidays": [],
    "current": false
   },
@@ -767,10 +767,10 @@
    "start": "2027-01-11",
    "end": "2027-01-17",
    "we": 47760,
-   "wk": 26194,
+   "wk": 26313,
    "ly_we": 57717,
    "ly_wk": 27820,
-   "week_total": 226492,
+   "week_total": 227088,
    "holidays": [],
    "current": false
   },
@@ -778,10 +778,10 @@
    "start": "2027-01-18",
    "end": "2027-01-24",
    "we": 48151,
-   "wk": 24522,
+   "wk": 24631,
    "ly_we": 52658,
    "ly_wk": 28678,
-   "week_total": 218911,
+   "week_total": 219458,
    "holidays": [],
    "current": false
   }
@@ -802,8 +802,8 @@
  ],
  "accuracy": {
   "lag": 30,
-  "from": "2025-11-18",
-  "to": "2026-11-17",
+  "from": "2025-11-19",
+  "to": "2026-11-18",
   "cats": {
    "all": {
     "n": 365,
@@ -857,12 +857,6 @@
    }
   },
   "recent": [
-   {
-    "date": "2026-09-23",
-    "act": 39522,
-    "est": 34205,
-    "type": "eve_long"
-   },
    {
     "date": "2026-09-24",
     "act": 118822,
@@ -1192,6 +1186,12 @@
     "act": 29386,
     "est": 28123,
     "type": "normal"
+   },
+   {
+    "date": "2026-11-18",
+    "act": 25428,
+    "est": 26021,
+    "type": "normal"
    }
   ]
  },
@@ -1284,15 +1284,15 @@
   },
   "dry_boost": {
    "we": 1.0355,
-   "wd": 1.0365
+   "wd": 1.0364
   },
   "cold": {
    "factor": 0.909,
-   "n": 45,
+   "n": 46,
    "measured": true
   },
   "recent_from": "2026-09-29",
-  "recent_to": "2026-11-17"
+  "recent_to": "2026-11-18"
  },
  "weather_effect": {
   "we1": {

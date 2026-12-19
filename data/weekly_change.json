@@ -1,86 +1,93 @@
 [
  {
-  "keyword": "강화도 간장게장",
-  "this_week": 45.9,
-  "last_week": 21.2,
-  "avg_4w": 23.3,
-  "change_pct": 116.5
- },
- {
   "keyword": "강화도 드라이브",
-  "this_week": 4.1,
-  "last_week": 2.1,
-  "avg_4w": 7.8,
-  "change_pct": 100.0
+  "this_week": 6.1,
+  "last_week": 2.0,
+  "avg_4w": 7.0,
+  "change_pct": 200.0
  },
  {
-  "keyword": "전등사 맛집",
-  "this_week": 47.0,
-  "last_week": 27.2,
-  "avg_4w": 52.4,
-  "change_pct": 73.1
- },
- {
-  "keyword": "강화도 당일치기",
-  "this_week": 12.7,
-  "last_week": 8.1,
-  "avg_4w": 11.4,
-  "change_pct": 56.2
- },
- {
-  "keyword": "강화도 꽃게탕",
-  "this_week": 82.1,
-  "last_week": 52.6,
-  "avg_4w": 67.9,
-  "change_pct": 56.1
- },
- {
-  "keyword": "강화도 맛집",
-  "this_week": 1773.5,
-  "last_week": 1497.4,
-  "avg_4w": 1736.9,
-  "change_pct": 18.4
- },
- {
-  "keyword": "강화도 카페",
-  "this_week": 416.6,
-  "last_week": 352.4,
-  "avg_4w": 365.8,
-  "change_pct": 18.2
- },
- {
-  "keyword": "강화도 여행",
-  "this_week": 114.6,
-  "last_week": 103.6,
-  "avg_4w": 95.7,
-  "change_pct": 10.6
- },
- {
-  "keyword": "강화도 칼국수",
-  "this_week": 65.6,
-  "last_week": 59.5,
-  "avg_4w": 59.8,
-  "change_pct": 10.4
- },
- {
-  "keyword": "강화도 장어",
-  "this_week": 39.3,
-  "last_week": 35.9,
-  "avg_4w": 35.6,
-  "change_pct": 9.4
- },
- {
-  "keyword": "강화도 가볼만한곳",
-  "this_week": 117.5,
-  "last_week": 109.8,
-  "avg_4w": 134.3,
-  "change_pct": 7.1
+  "keyword": "강화도 간장게장",
+  "this_week": 47.7,
+  "last_week": 23.3,
+  "avg_4w": 23.4,
+  "change_pct": 104.5
  },
  {
   "keyword": "글로리바다펜션",
+  "this_week": 6.2,
+  "last_week": 0.0,
+  "avg_4w": 3.1,
+  "change_pct": 100
+ },
+ {
+  "keyword": "강화도 꽃게탕",
+  "this_week": 88.1,
+  "last_week": 47.7,
+  "avg_4w": 66.7,
+  "change_pct": 84.7
+ },
+ {
+  "keyword": "전등사 맛집",
+  "this_week": 48.1,
+  "last_week": 29.3,
+  "avg_4w": 51.6,
+  "change_pct": 64.1
+ },
+ {
+  "keyword": "강화도 카페",
+  "this_week": 417.6,
+  "last_week": 359.5,
+  "avg_4w": 365.3,
+  "change_pct": 16.2
+ },
+ {
+  "keyword": "강화도 맛집",
+  "this_week": 1759.6,
+  "last_week": 1534.6,
+  "avg_4w": 1739.0,
+  "change_pct": 14.7
+ },
+ {
+  "keyword": "강화도 당일치기",
+  "this_week": 11.6,
+  "last_week": 10.5,
+  "avg_4w": 12.0,
+  "change_pct": 10.9
+ },
+ {
+  "keyword": "강화도 칼국수",
+  "this_week": 65.4,
+  "last_week": 60.5,
+  "avg_4w": 60.3,
+  "change_pct": 8.2
+ },
+ {
+  "keyword": "강화도 가볼만한곳",
+  "this_week": 116.1,
+  "last_week": 111.2,
+  "avg_4w": 133.2,
+  "change_pct": 4.3
+ },
+ {
+  "keyword": "강화도 여행",
+  "this_week": 111.3,
+  "last_week": 107.0,
+  "avg_4w": 96.3,
+  "change_pct": 4.1
+ },
+ {
+  "keyword": "강화도 장어",
+  "this_week": 38.2,
+  "last_week": 36.9,
+  "avg_4w": 36.2,
+  "change_pct": 3.8
+ },
+ {
+  "keyword": "더스타스파펜션",
   "this_week": 0.0,
   "last_week": 0.0,
-  "avg_4w": 6.3,
+  "avg_4w": 13.9,
   "change_pct": 0
  },
  {
@@ -106,58 +113,51 @@
  },
  {
   "keyword": "강화도 펜션",
-  "this_week": 784.1,
-  "last_week": 811.8,
-  "avg_4w": 722.9,
-  "change_pct": -3.4
+  "this_week": 771.2,
+  "last_week": 810.5,
+  "avg_4w": 726.3,
+  "change_pct": -4.9
  },
  {
   "keyword": "전등사",
-  "this_week": 570.0,
-  "last_week": 647.4,
-  "avg_4w": 701.5,
-  "change_pct": -12.0
- },
- {
-  "keyword": "강화도 밴댕이",
-  "this_week": 14.7,
-  "last_week": 17.0,
-  "avg_4w": 18.0,
-  "change_pct": -13.4
+  "this_week": 564.0,
+  "last_week": 654.8,
+  "avg_4w": 688.5,
+  "change_pct": -13.9
  },
  {
   "keyword": "강화도 젓국갈비",
-  "this_week": 37.2,
-  "last_week": 43.8,
-  "avg_4w": 67.6,
-  "change_pct": -15.0
+  "this_week": 34.8,
+  "last_week": 44.2,
+  "avg_4w": 67.4,
+  "change_pct": -21.3
  },
  {
-  "keyword": "만선꽃게랑낙지",
-  "this_week": 15.3,
-  "last_week": 25.5,
-  "avg_4w": 19.8,
-  "change_pct": -40.2
+  "keyword": "강화도 밴댕이",
+  "this_week": 13.6,
+  "last_week": 18.3,
+  "avg_4w": 18.3,
+  "change_pct": -25.8
  },
  {
   "keyword": "강화도 순무",
-  "this_week": 28.1,
-  "last_week": 63.2,
-  "avg_4w": 59.1,
-  "change_pct": -55.5
+  "this_week": 25.8,
+  "last_week": 37.6,
+  "avg_4w": 58.9,
+  "change_pct": -31.5
+ },
+ {
+  "keyword": "만선꽃게랑낙지",
+  "this_week": 13.5,
+  "last_week": 25.4,
+  "avg_4w": 19.9,
+  "change_pct": -46.9
  },
  {
   "keyword": "바다노을캠핑장",
-  "this_week": 4.7,
-  "last_week": 22.3,
-  "avg_4w": 20.7,
-  "change_pct": -78.8
- },
- {
-  "keyword": "더스타스파펜션",
-  "this_week": 0.0,
-  "last_week": 21.4,
-  "avg_4w": 13.9,
-  "change_pct": -100.0
+  "this_week": 2.6,
+  "last_week": 22.9,
+  "avg_4w": 21.0,
+  "change_pct": -88.8
  }
 ]

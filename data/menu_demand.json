@@ -1,7 +1,7 @@
 [
  {
   "menu": "카페",
-  "monthly_search": 15890,
+  "monthly_search": 16150,
   "keywords": [
    "강화도카페",
    "강화카페"
@@ -11,7 +11,7 @@
  },
  {
   "menu": "장어",
-  "monthly_search": 3800,
+  "monthly_search": 3860,
   "keywords": [
    "강화도장어",
    "강화장어",
@@ -23,7 +23,7 @@
  },
  {
   "menu": "꽃게탕",
-  "monthly_search": 3210,
+  "monthly_search": 3190,
   "keywords": [
    "강화도꽃게탕",
    "강화도꽃게탕맛집"
@@ -33,7 +33,7 @@
  },
  {
   "menu": "칼국수",
-  "monthly_search": 2690,
+  "monthly_search": 2680,
   "keywords": [
    "강화도칼국수",
    "강화도칼국수맛집"
@@ -43,7 +43,7 @@
  },
  {
   "menu": "젓국갈비",
-  "monthly_search": 1950,
+  "monthly_search": 1680,
   "keywords": [
    "강화도젓국갈비"
   ],
@@ -61,7 +61,7 @@
  },
  {
   "menu": "밴댕이",
-  "monthly_search": 1140,
+  "monthly_search": 1130,
   "keywords": [
    "강화도밴댕이",
    "강화도밴댕이맛집"
@@ -71,10 +71,19 @@
  },
  {
   "menu": "간장게장",
-  "monthly_search": 960,
+  "monthly_search": 1000,
   "keywords": [
    "강화도간장게장",
    "강화간장게장맛집"
+  ],
+  "mine": true,
+  "under10": false
+ },
+ {
+  "menu": "낙지",
+  "monthly_search": 30,
+  "keywords": [
+   "강화도낙지"
   ],
   "mine": true,
   "under10": false
@@ -84,15 +93,6 @@
   "monthly_search": 30,
   "keywords": [
    "강화도연포탕"
-  ],
-  "mine": true,
-  "under10": false
- },
- {
-  "menu": "낙지",
-  "monthly_search": 20,
-  "keywords": [
-   "강화도낙지"
   ],
   "mine": true,
   "under10": false

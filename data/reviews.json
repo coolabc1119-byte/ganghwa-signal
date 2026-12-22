@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "date": "2026-12-21",
+   "title": "인천 강화도 맛집 만선꽃게랑낙지 | 정성스러운 한 끼, 강화향토음....",
+   "link": "https://blog.naver.com/ckdals6898/224525703869",
+   "blogger": "먹보네",
+   "tone": "긍정",
+   "pos": 29,
+   "neg": 0,
+   "ad": false,
+   "len": 4176,
+   "store": 10,
+   "cues": [],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
    "tone": "중립",
    "pos": 0,
    "neg": 0,
@@ -287,7 +302,7 @@
    "blogger": "다혜네 집"
   }
  ],
- "total_hint": 15616,
- "checked": "2026-12-21 10:36",
+ "total_hint": 15619,
+ "checked": "2026-12-22 12:29",
  "note": "네이버 블로그 검색에서 제목·요약에 가게 이름이 들어간 글(누적)."
 }

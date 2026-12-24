@@ -1,10 +1,10 @@
 {
  "project": "강화 시그널",
  "version": "1.1",
- "updated_at": "2026-12-23 11:47 KST",
+ "updated_at": "2026-12-24 11:55 KST",
  "range": [
-  "2025-08-25",
-  "2026-12-22"
+  "2025-08-26",
+  "2026-12-23"
  ],
  "sources": {
   "keyword_tool": "live",
@@ -32,6 +32,9 @@
  },
  "errors": {
   "datalab": "HTTPError: HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+  "discovery_chunks": [
+   "묶음1 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}"
+  ],
   "tour_api_calls": 3
  },
  "mode": "live",

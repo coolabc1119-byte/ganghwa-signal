@@ -281,6 +281,15 @@
    "tv": null
   }
  ],
- "upcoming": [],
- "upcoming_checked": "2026-12-23 11:47"
+ "upcoming": [
+  {
+   "air": "2026-12-23",
+   "pub": "2026-12-23",
+   "program": "오늘N",
+   "title": "'오늘N' 여의도 스테이크·청주 수제 떡갈비 맛집",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307812",
+   "ours": false
+  }
+ ],
+ "upcoming_checked": "2026-12-24 11:55"
 }

@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "date": "2026-12-24",
+   "title": "[오늘의 강화] 강화군, 항공기 소음 대책 요구…청소년수련관 착공·창...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891934",
+   "query": "강화도 방송",
+   "tv": null
+  },
+  {
+   "date": "2026-12-24",
+   "title": "[24일 인천 강화군] ‘항공기 소음피해 주민 공청회’ 개최 등",
+   "link": "https://www.asiatime.co.kr/article/20261224500200",
+   "query": "강화도 방송",
+   "tv": null
+  },
+  {
    "date": "2026-12-18",
    "title": "'로드맨' 3형제, 강화도서 첫 라이딩...정진운, 박성웅 등장에 90도 인사",
    "link": "https://www.slist.kr/news/articleView.html?idxno=790924",
@@ -281,15 +295,6 @@
    "tv": null
   }
  ],
- "upcoming": [
-  {
-   "air": "2026-12-23",
-   "pub": "2026-12-23",
-   "program": "오늘N",
-   "title": "'오늘N' 여의도 스테이크·청주 수제 떡갈비 맛집",
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307812",
-   "ours": false
-  }
- ],
- "upcoming_checked": "2026-12-24 11:55"
+ "upcoming": [],
+ "upcoming_checked": "2026-12-25 11:45"
 }

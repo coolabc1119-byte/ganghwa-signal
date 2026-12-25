@@ -1,10 +1,21 @@
 {
  "items": [
   {
-   "date": "2026-12-23",
-   "title": "[인천 강화 길상면] 강화도 젓국갈비 맛집 만선꽃게랑낙지, 강화도 ....",
-   "link": "https://blog.naver.com/oneart0617/224528394677",
-   "blogger": "이음단미의 맛잘알 달콤투어",
+   "date": "2026-12-25",
+   "title": "강화도젓국갈비 또 방문하고 싶은 점심 밥집 만선꽃게랑낙지",
+   "link": "https://blog.naver.com/replace_plan/224530152645",
+   "blogger": "PAJU:LOG 오늘도 기록중",
+   "tone": "긍정",
+   "pos": 11,
+   "neg": 0,
+   "ad": false,
+   "len": 2915,
+   "store": 8,
+   "cues": [],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
    "tone": "긍정",
    "pos": 22,
    "neg": 0,
@@ -13,7 +24,11 @@
    "store": 10,
    "cues": [],
    "tone_v": 2,
-   "tone_by": "auto"
+   "tone_by": "auto",
+   "date": "2026-12-23",
+   "title": "[인천 강화 길상면] 강화도 젓국갈비 맛집 만선꽃게랑낙지, 강화도 ....",
+   "link": "https://blog.naver.com/oneart0617/224528394677",
+   "blogger": "이음단미의 맛잘알 달콤투어"
   },
   {
    "tone": "긍정",
@@ -71,7 +86,7 @@
    "tone_v": 2,
    "tone_by": "auto",
    "date": "2026-11-19",
-   "title": "강화도 여행 | 겨울맞이 개쳐망한 여행 썰푼다 '서해촌/전등사/조양....",
+   "title": "강화도 여행 | 겨울맞이 망한 여행 썰푼다 '서해촌/전등사/조양방직'",
    "link": "https://blog.naver.com/fennecfox2e/224481910454",
    "blogger": "사막여우는 귀여워요"
   },
@@ -317,7 +332,7 @@
    "blogger": "다혜네 집"
   }
  ],
- "total_hint": 15623,
- "checked": "2026-12-24 11:55",
+ "total_hint": 15629,
+ "checked": "2026-12-25 11:44",
  "note": "네이버 블로그 검색에서 제목·요약에 가게 이름이 들어간 글(누적)."
 }

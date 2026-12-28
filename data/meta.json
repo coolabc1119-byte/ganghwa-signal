@@ -1,10 +1,10 @@
 {
  "project": "강화 시그널",
  "version": "1.1",
- "updated_at": "2026-12-27 10:49 KST",
+ "updated_at": "2026-12-28 11:20 KST",
  "range": [
-  "2025-08-29",
-  "2026-12-26"
+  "2025-08-30",
+  "2026-12-27"
  ],
  "sources": {
   "keyword_tool": "live",
@@ -31,7 +31,7 @@
   "DATA_GO_KR_KEY": 64
  },
  "errors": {
-  "tour_api_calls": 3
+  "tour_api_calls": 4
  },
  "mode": "live",
  "store": {

@@ -2,8 +2,8 @@
  {
   "date": "2026-12-25",
   "keyword": "강화도 맛집",
-  "value": 3596.7,
-  "baseline": 1782.5,
+  "value": 3592.2,
+  "baseline": 1780.3,
   "ratio": 2.02,
   "broadcast": null,
   "news": [
@@ -20,8 +20,8 @@
  {
   "date": "2026-12-25",
   "keyword": "강화도 꽃게탕",
-  "value": 159.4,
-  "baseline": 77.6,
+  "value": 160.6,
+  "baseline": 78.2,
   "ratio": 2.05,
   "broadcast": null,
   "news": [
@@ -38,8 +38,8 @@
  {
   "date": "2026-12-25",
   "keyword": "강화도 가볼만한곳",
-  "value": 263.6,
-  "baseline": 128.0,
+  "value": 263.7,
+  "baseline": 128.1,
   "ratio": 2.06,
   "broadcast": null,
   "news": [
@@ -56,8 +56,8 @@
  {
   "date": "2026-12-25",
   "keyword": "강화도 칼국수",
-  "value": 162.5,
-  "baseline": 54.9,
+  "value": 163.0,
+  "baseline": 55.1,
   "ratio": 2.96,
   "broadcast": null,
   "news": [
@@ -74,8 +74,8 @@
  {
   "date": "2026-12-25",
   "keyword": "강화도 카페",
-  "value": 1064.9,
-  "baseline": 351.3,
+  "value": 1067.6,
+  "baseline": 352.2,
   "ratio": 3.03,
   "broadcast": null,
   "news": [
@@ -90,10 +90,28 @@
   "holiday": "성탄절"
  },
  {
+  "date": "2026-12-18",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 28.6,
+  "ratio": 3.5,
+  "broadcast": null,
+  "news": [
+   {
+    "date": "2026-12-18",
+    "title": "'로드맨' 3형제, 강화도서 첫 라이딩...정진운, 박성웅 등장에 90도 인사",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=790924",
+    "query": "강화도 방송",
+    "tv": null
+   }
+  ],
+  "holiday": null
+ },
+ {
   "date": "2026-12-08",
   "keyword": "전등사",
-  "value": 1308.2,
-  "baseline": 653.9,
+  "value": 1306.7,
+  "baseline": 653.1,
   "ratio": 2.0,
   "broadcast": null,
   "news": [],
@@ -102,8 +120,8 @@
  {
   "date": "2026-12-04",
   "keyword": "강화도 순무",
-  "value": 218.8,
-  "baseline": 55.8,
+  "value": 220.7,
+  "baseline": 56.3,
   "ratio": 3.92,
   "broadcast": null,
   "news": [],
@@ -112,9 +130,19 @@
  {
   "date": "2026-11-29",
   "keyword": "강화도 장어",
-  "value": 135.6,
-  "baseline": 40.1,
+  "value": 135.3,
+  "baseline": 40.0,
   "ratio": 3.38,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-11-27",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 46.4,
+  "ratio": 2.46,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -122,8 +150,8 @@
  {
   "date": "2026-11-21",
   "keyword": "강화도 젓국갈비",
-  "value": 229.6,
-  "baseline": 85.5,
+  "value": 229.3,
+  "baseline": 85.3,
   "ratio": 2.69,
   "broadcast": null,
   "news": [],
@@ -132,8 +160,8 @@
  {
   "date": "2026-11-20",
   "keyword": "강화도 젓국갈비",
-  "value": 335.5,
-  "baseline": 69.2,
+  "value": 335.1,
+  "baseline": 69.1,
   "ratio": 4.85,
   "broadcast": null,
   "news": [],
@@ -142,8 +170,8 @@
  {
   "date": "2026-11-12",
   "keyword": "강화도 꽃게탕",
-  "value": 181.1,
-  "baseline": 60.8,
+  "value": 182.5,
+  "baseline": 61.2,
   "ratio": 2.98,
   "broadcast": null,
   "news": [
@@ -165,10 +193,28 @@
   "holiday": null
  },
  {
+  "date": "2026-11-06",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 50.0,
+  "ratio": 2.29,
+  "broadcast": null,
+  "news": [
+   {
+    "date": "2026-11-06",
+    "title": "강화평화전망대에 울려 퍼진 평화의 시",
+    "link": "https://n.news.naver.com/mnews/article/310/0000141495?sid=103",
+    "query": "강화도 방송",
+    "tv": null
+   }
+  ],
+  "holiday": null
+ },
+ {
   "date": "2026-11-05",
   "keyword": "강화도 순무",
-  "value": 132.4,
-  "baseline": 38.1,
+  "value": 133.5,
+  "baseline": 38.5,
   "ratio": 3.47,
   "broadcast": null,
   "news": [],
@@ -177,7 +223,7 @@
  {
   "date": "2026-10-20",
   "keyword": "강화도 젓국갈비",
-  "value": 130.0,
+  "value": 129.9,
   "baseline": 51.1,
   "ratio": 2.54,
   "broadcast": null,
@@ -185,10 +231,38 @@
   "holiday": null
  },
  {
+  "date": "2026-10-19",
+  "keyword": "글로리바다펜션",
+  "value": 142.9,
+  "baseline": 57.1,
+  "ratio": 2.5,
+  "broadcast": null,
+  "news": [
+   {
+    "date": "2026-10-19",
+    "title": "'오늘N' 꽃게탕에 강화 추젓 넣는 이유, 7남매 집안 세 자매의 손맛",
+    "link": "https://www.joongangenews.com/news/articleView.html?idxno=556118",
+    "query": "강화도 꽃게",
+    "tv": "오늘N"
+   }
+  ],
+  "holiday": null
+ },
+ {
+  "date": "2026-10-16",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 39.3,
+  "ratio": 3.27,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
   "date": "2026-10-09",
   "keyword": "전등사",
-  "value": 2634.9,
-  "baseline": 1293.0,
+  "value": 2631.9,
+  "baseline": 1291.6,
   "ratio": 2.04,
   "broadcast": null,
   "news": [
@@ -205,9 +279,9 @@
  {
   "date": "2026-10-07",
   "keyword": "강화도 젓국갈비",
-  "value": 236.9,
-  "baseline": 60.8,
-  "ratio": 3.89,
+  "value": 236.7,
+  "baseline": 60.7,
+  "ratio": 3.9,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -215,8 +289,8 @@
  {
   "date": "2026-10-05",
   "keyword": "전등사",
-  "value": 1688.1,
-  "baseline": 840.7,
+  "value": 1686.2,
+  "baseline": 839.8,
   "ratio": 2.01,
   "broadcast": null,
   "news": [],
@@ -225,8 +299,8 @@
  {
   "date": "2026-10-05",
   "keyword": "전등사 맛집",
-  "value": 157.9,
-  "baseline": 72.6,
+  "value": 156.7,
+  "baseline": 72.0,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -235,8 +309,8 @@
  {
   "date": "2026-10-05",
   "keyword": "강화도 칼국수",
-  "value": 150.0,
-  "baseline": 59.4,
+  "value": 150.4,
+  "baseline": 59.5,
   "ratio": 2.53,
   "broadcast": null,
   "news": [],
@@ -245,8 +319,8 @@
  {
   "date": "2026-10-04",
   "keyword": "전등사 맛집",
-  "value": 232.0,
-  "baseline": 112.0,
+  "value": 230.2,
+  "baseline": 111.2,
   "ratio": 2.07,
   "broadcast": null,
   "news": [],
@@ -255,8 +329,8 @@
  {
   "date": "2026-10-04",
   "keyword": "강화도 꽃게탕",
-  "value": 334.3,
-  "baseline": 156.3,
+  "value": 336.8,
+  "baseline": 157.4,
   "ratio": 2.14,
   "broadcast": null,
   "news": [],
@@ -264,10 +338,30 @@
  },
  {
   "date": "2026-10-04",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 50.0,
+  "ratio": 2.29,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-10-04",
   "keyword": "전등사",
-  "value": 2799.2,
-  "baseline": 1202.2,
+  "value": 2796.1,
+  "baseline": 1200.8,
   "ratio": 2.33,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-09-27",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 42.9,
+  "ratio": 3.0,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -275,8 +369,8 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 가볼만한곳",
-  "value": 464.9,
-  "baseline": 229.4,
+  "value": 465.1,
+  "baseline": 229.5,
   "ratio": 2.03,
   "broadcast": null,
   "news": [],
@@ -285,8 +379,8 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 꽃게탕",
-  "value": 252.5,
-  "baseline": 119.8,
+  "value": 254.4,
+  "baseline": 120.7,
   "ratio": 2.11,
   "broadcast": null,
   "news": [],
@@ -295,8 +389,8 @@
  {
   "date": "2026-09-25",
   "keyword": "전등사 맛집",
-  "value": 163.2,
-  "baseline": 75.8,
+  "value": 161.9,
+  "baseline": 75.2,
   "ratio": 2.15,
   "broadcast": null,
   "news": [],
@@ -305,8 +399,8 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 카페",
-  "value": 1596.4,
-  "baseline": 719.2,
+  "value": 1600.4,
+  "baseline": 721.0,
   "ratio": 2.22,
   "broadcast": null,
   "news": [],
@@ -315,8 +409,8 @@
  {
   "date": "2026-09-25",
   "keyword": "전등사",
-  "value": 1913.0,
-  "baseline": 839.2,
+  "value": 1910.9,
+  "baseline": 838.2,
   "ratio": 2.28,
   "broadcast": null,
   "news": [],
@@ -325,8 +419,8 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 젓국갈비",
-  "value": 153.1,
-  "baseline": 65.3,
+  "value": 152.9,
+  "baseline": 65.2,
   "ratio": 2.35,
   "broadcast": null,
   "news": [],
@@ -335,7 +429,7 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 장어",
-  "value": 113.9,
+  "value": 113.7,
   "baseline": 46.9,
   "ratio": 2.43,
   "broadcast": null,
@@ -345,8 +439,8 @@
  {
   "date": "2026-09-25",
   "keyword": "강화도 칼국수",
-  "value": 184.4,
-  "baseline": 70.8,
+  "value": 184.9,
+  "baseline": 71.0,
   "ratio": 2.6,
   "broadcast": null,
   "news": [],
@@ -355,7 +449,7 @@
  {
   "date": "2026-09-24",
   "keyword": "강화도 젓국갈비",
-  "value": 104.8,
+  "value": 104.7,
   "baseline": 51.9,
   "ratio": 2.02,
   "broadcast": null,
@@ -365,8 +459,8 @@
  {
   "date": "2026-09-24",
   "keyword": "강화도 카페",
-  "value": 1265.2,
-  "baseline": 598.9,
+  "value": 1268.4,
+  "baseline": 600.4,
   "ratio": 2.11,
   "broadcast": null,
   "news": [],
@@ -375,8 +469,8 @@
  {
   "date": "2026-09-24",
   "keyword": "전등사",
-  "value": 1700.5,
-  "baseline": 748.3,
+  "value": 1698.6,
+  "baseline": 747.5,
   "ratio": 2.27,
   "broadcast": null,
   "news": [],
@@ -385,9 +479,9 @@
  {
   "date": "2026-09-24",
   "keyword": "강화도 칼국수",
-  "value": 121.9,
-  "baseline": 51.5,
-  "ratio": 2.37,
+  "value": 122.2,
+  "baseline": 51.7,
+  "ratio": 2.36,
   "broadcast": null,
   "news": [],
   "holiday": "추석 연휴"
@@ -395,8 +489,8 @@
  {
   "date": "2026-09-24",
   "keyword": "강화도 꽃게탕",
-  "value": 226.7,
-  "baseline": 95.8,
+  "value": 228.3,
+  "baseline": 96.4,
   "ratio": 2.37,
   "broadcast": null,
   "news": [],
@@ -405,8 +499,8 @@
  {
   "date": "2026-09-24",
   "keyword": "전등사 맛집",
-  "value": 176.9,
-  "baseline": 57.5,
+  "value": 175.6,
+  "baseline": 57.0,
   "ratio": 3.08,
   "broadcast": null,
   "news": [],
@@ -415,8 +509,8 @@
  {
   "date": "2026-09-23",
   "keyword": "강화도 가볼만한곳",
-  "value": 336.2,
-  "baseline": 161.2,
+  "value": 336.3,
+  "baseline": 161.3,
   "ratio": 2.09,
   "broadcast": null,
   "news": [],
@@ -425,8 +519,8 @@
  {
   "date": "2026-09-22",
   "keyword": "강화도 가볼만한곳",
-  "value": 488.4,
-  "baseline": 161.9,
+  "value": 488.7,
+  "baseline": 162.0,
   "ratio": 3.02,
   "broadcast": null,
   "news": [],
@@ -435,8 +529,8 @@
  {
   "date": "2026-09-21",
   "keyword": "강화도 가볼만한곳",
-  "value": 473.1,
-  "baseline": 169.1,
+  "value": 473.3,
+  "baseline": 169.2,
   "ratio": 2.8,
   "broadcast": null,
   "news": [],
@@ -445,8 +539,8 @@
  {
   "date": "2026-08-17",
   "keyword": "강화도 칼국수",
-  "value": 168.8,
-  "baseline": 83.1,
+  "value": 169.3,
+  "baseline": 83.3,
   "ratio": 2.03,
   "broadcast": null,
   "news": [],
@@ -455,8 +549,8 @@
  {
   "date": "2026-08-16",
   "keyword": "강화도 젓국갈비",
-  "value": 219.1,
-  "baseline": 90.9,
+  "value": 218.9,
+  "baseline": 90.8,
   "ratio": 2.41,
   "broadcast": null,
   "news": [],
@@ -465,8 +559,8 @@
  {
   "date": "2026-08-16",
   "keyword": "강화도 간장게장",
-  "value": 128.1,
-  "baseline": 49.6,
+  "value": 128.8,
+  "baseline": 49.9,
   "ratio": 2.58,
   "broadcast": null,
   "news": [],
@@ -474,19 +568,9 @@
  },
  {
   "date": "2026-08-15",
-  "keyword": "전등사 맛집",
-  "value": 154.7,
-  "baseline": 77.3,
-  "ratio": 2.0,
-  "broadcast": null,
-  "news": [],
-  "holiday": "광복절"
- },
- {
-  "date": "2026-08-15",
   "keyword": "강화도 꽃게탕",
-  "value": 224.6,
-  "baseline": 108.1,
+  "value": 226.2,
+  "baseline": 109.0,
   "ratio": 2.08,
   "broadcast": null,
   "news": [],
@@ -495,8 +579,8 @@
  {
   "date": "2026-08-08",
   "keyword": "글로리바다펜션",
-  "value": 146.7,
-  "baseline": 60.5,
+  "value": 285.7,
+  "baseline": 117.8,
   "ratio": 2.42,
   "broadcast": null,
   "news": [],
@@ -515,19 +599,9 @@
  {
   "date": "2026-07-30",
   "keyword": "강화도 젓국갈비",
-  "value": 111.1,
-  "baseline": 47.5,
+  "value": 111.0,
+  "baseline": 47.4,
   "ratio": 2.34,
-  "broadcast": null,
-  "news": [],
-  "holiday": null
- },
- {
-  "date": "2026-07-29",
-  "keyword": "전등사 맛집",
-  "value": 100.7,
-  "baseline": 49.5,
-  "ratio": 2.03,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -535,7 +609,7 @@
  {
   "date": "2026-07-26",
   "keyword": "강화도 젓국갈비",
-  "value": 104.8,
+  "value": 104.7,
   "baseline": 50.8,
   "ratio": 2.06,
   "broadcast": null,
@@ -545,9 +619,9 @@
  {
   "date": "2026-07-22",
   "keyword": "전등사 맛집",
-  "value": 102.8,
-  "baseline": 33.6,
-  "ratio": 3.05,
+  "value": 102.0,
+  "baseline": 33.4,
+  "ratio": 3.06,
   "broadcast": null,
   "news": [
    {
@@ -563,8 +637,8 @@
  {
   "date": "2026-07-21",
   "keyword": "강화도 젓국갈비",
-  "value": 195.0,
-  "baseline": 34.4,
+  "value": 194.8,
+  "baseline": 34.3,
   "ratio": 5.68,
   "broadcast": null,
   "news": [],
@@ -573,7 +647,7 @@
  {
   "date": "2026-07-20",
   "keyword": "강화도 젓국갈비",
-  "value": 211.8,
+  "value": 211.5,
   "baseline": 31.4,
   "ratio": 6.73,
   "broadcast": null,
@@ -583,9 +657,9 @@
  {
   "date": "2026-07-19",
   "keyword": "글로리바다펜션",
-  "value": 139.3,
-  "baseline": 62.3,
-  "ratio": 2.24,
+  "value": 271.4,
+  "baseline": 121.5,
+  "ratio": 2.23,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -593,8 +667,8 @@
  {
   "date": "2026-07-17",
   "keyword": "강화도 맛집",
-  "value": 4730.4,
-  "baseline": 2166.2,
+  "value": 4724.5,
+  "baseline": 2163.5,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -603,8 +677,8 @@
  {
   "date": "2026-07-17",
   "keyword": "전등사",
-  "value": 1424.2,
-  "baseline": 648.7,
+  "value": 1422.6,
+  "baseline": 648.0,
   "ratio": 2.2,
   "broadcast": null,
   "news": [],
@@ -613,8 +687,8 @@
  {
   "date": "2026-07-17",
   "keyword": "강화도 꽃게탕",
-  "value": 130.4,
-  "baseline": 58.5,
+  "value": 131.4,
+  "baseline": 58.9,
   "ratio": 2.23,
   "broadcast": null,
   "news": [],
@@ -623,8 +697,8 @@
  {
   "date": "2026-07-17",
   "keyword": "강화도 칼국수",
-  "value": 192.7,
-  "baseline": 80.2,
+  "value": 193.3,
+  "baseline": 80.5,
   "ratio": 2.4,
   "broadcast": null,
   "news": [],
@@ -633,8 +707,8 @@
  {
   "date": "2026-07-17",
   "keyword": "전등사 맛집",
-  "value": 117.6,
-  "baseline": 44.8,
+  "value": 116.7,
+  "baseline": 44.4,
   "ratio": 2.63,
   "broadcast": null,
   "news": [],
@@ -643,8 +717,8 @@
  {
   "date": "2026-07-17",
   "keyword": "강화도 드라이브",
-  "value": 100.8,
-  "baseline": 36.2,
+  "value": 100.3,
+  "baseline": 36.0,
   "ratio": 2.79,
   "broadcast": null,
   "news": [],
@@ -653,8 +727,8 @@
  {
   "date": "2026-07-16",
   "keyword": "글로리바다펜션",
-  "value": 190.7,
-  "baseline": 86.2,
+  "value": 371.4,
+  "baseline": 167.8,
   "ratio": 2.21,
   "broadcast": null,
   "news": [],
@@ -663,8 +737,8 @@
  {
   "date": "2026-07-14",
   "keyword": "글로리바다펜션",
-  "value": 205.3,
-  "baseline": 44.0,
+  "value": 400.0,
+  "baseline": 85.7,
   "ratio": 4.67,
   "broadcast": null,
   "news": [],
@@ -683,8 +757,8 @@
  {
   "date": "2026-07-08",
   "keyword": "글로리바다펜션",
-  "value": 212.7,
-  "baseline": 80.7,
+  "value": 414.3,
+  "baseline": 157.1,
   "ratio": 2.64,
   "broadcast": null,
   "news": [],
@@ -693,9 +767,9 @@
  {
   "date": "2026-07-07",
   "keyword": "글로리바다펜션",
-  "value": 139.3,
-  "baseline": 9.2,
-  "ratio": 15.18,
+  "value": 271.4,
+  "baseline": 17.9,
+  "ratio": 15.2,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -703,8 +777,8 @@
  {
   "date": "2026-07-06",
   "keyword": "글로리바다펜션",
-  "value": 300.7,
-  "baseline": 34.9,
+  "value": 585.7,
+  "baseline": 67.8,
   "ratio": 8.63,
   "broadcast": null,
   "news": [],
@@ -713,8 +787,8 @@
  {
   "date": "2026-07-05",
   "keyword": "글로리바다펜션",
-  "value": 124.7,
-  "baseline": 18.3,
+  "value": 242.9,
+  "baseline": 35.7,
   "ratio": 6.8,
   "broadcast": null,
   "news": [],
@@ -723,9 +797,9 @@
  {
   "date": "2026-07-04",
   "keyword": "글로리바다펜션",
-  "value": 117.3,
-  "baseline": 56.8,
-  "ratio": 2.06,
+  "value": 228.6,
+  "baseline": 110.7,
+  "ratio": 2.07,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -733,8 +807,8 @@
  {
   "date": "2026-07-03",
   "keyword": "글로리바다펜션",
-  "value": 154.0,
-  "baseline": 25.7,
+  "value": 300.0,
+  "baseline": 50.0,
   "ratio": 6.0,
   "broadcast": null,
   "news": [],
@@ -743,8 +817,8 @@
  {
   "date": "2026-07-02",
   "keyword": "글로리바다펜션",
-  "value": 102.7,
-  "baseline": 40.3,
+  "value": 200.0,
+  "baseline": 78.6,
   "ratio": 2.55,
   "broadcast": null,
   "news": [],
@@ -753,9 +827,19 @@
  {
   "date": "2026-06-27",
   "keyword": "강화도 드라이브",
-  "value": 124.9,
-  "baseline": 57.0,
+  "value": 124.2,
+  "baseline": 56.7,
   "ratio": 2.19,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-06-26",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 21.4,
+  "ratio": 5.33,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -763,8 +847,8 @@
  {
   "date": "2026-06-24",
   "keyword": "강화도 밴댕이",
-  "value": 128.7,
-  "baseline": 50.0,
+  "value": 126.8,
+  "baseline": 49.2,
   "ratio": 2.58,
   "broadcast": null,
   "news": [],
@@ -773,8 +857,8 @@
  {
   "date": "2026-06-24",
   "keyword": "글로리바다펜션",
-  "value": 190.7,
-  "baseline": 33.0,
+  "value": 371.4,
+  "baseline": 64.3,
   "ratio": 5.78,
   "broadcast": null,
   "news": [],
@@ -783,8 +867,8 @@
  {
   "date": "2026-06-23",
   "keyword": "강화도 밴댕이",
-  "value": 174.3,
-  "baseline": 51.3,
+  "value": 171.7,
+  "baseline": 50.5,
   "ratio": 3.4,
   "broadcast": null,
   "news": [],
@@ -793,9 +877,39 @@
  {
   "date": "2026-06-22",
   "keyword": "강화도 밴댕이",
-  "value": 288.2,
-  "baseline": 65.7,
+  "value": 284.0,
+  "baseline": 64.7,
   "ratio": 4.39,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-06-22",
+  "keyword": "글로리바다펜션",
+  "value": 157.1,
+  "baseline": 25.0,
+  "ratio": 6.28,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-06-20",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 60.7,
+  "ratio": 3.06,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-06-17",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 71.4,
+  "ratio": 2.6,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -803,8 +917,8 @@
  {
   "date": "2026-06-15",
   "keyword": "강화도 밴댕이",
-  "value": 116.6,
-  "baseline": 54.3,
+  "value": 114.9,
+  "baseline": 53.5,
   "ratio": 2.15,
   "broadcast": null,
   "news": [],
@@ -813,8 +927,8 @@
  {
   "date": "2026-06-14",
   "keyword": "강화도 밴댕이",
-  "value": 187.7,
-  "baseline": 60.7,
+  "value": 184.9,
+  "baseline": 59.8,
   "ratio": 3.09,
   "broadcast": null,
   "news": [],
@@ -823,8 +937,8 @@
  {
   "date": "2026-06-13",
   "keyword": "강화도 밴댕이",
-  "value": 233.2,
-  "baseline": 76.8,
+  "value": 229.8,
+  "baseline": 75.6,
   "ratio": 3.04,
   "broadcast": null,
   "news": [],
@@ -833,19 +947,9 @@
  {
   "date": "2026-06-12",
   "keyword": "강화도 밴댕이",
-  "value": 101.9,
-  "baseline": 44.9,
+  "value": 100.4,
+  "baseline": 44.2,
   "ratio": 2.27,
-  "broadcast": null,
-  "news": [],
-  "holiday": null
- },
- {
-  "date": "2026-06-11",
-  "keyword": "강화도 밴댕이",
-  "value": 100.5,
-  "baseline": 40.6,
-  "ratio": 2.48,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -853,8 +957,8 @@
  {
   "date": "2026-06-03",
   "keyword": "강화도 간장게장",
-  "value": 102.4,
-  "baseline": 40.8,
+  "value": 103.0,
+  "baseline": 41.0,
   "ratio": 2.51,
   "broadcast": null,
   "news": [],
@@ -863,18 +967,28 @@
  {
   "date": "2026-06-03",
   "keyword": "강화도 카페",
-  "value": 1289.8,
-  "baseline": 455.0,
+  "value": 1293.0,
+  "baseline": 456.2,
   "ratio": 2.83,
   "broadcast": null,
   "news": [],
   "holiday": "지방선거"
  },
  {
+  "date": "2026-06-01",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 50.0,
+  "ratio": 2.0,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
   "date": "2026-05-25",
   "keyword": "전등사 맛집",
-  "value": 222.5,
-  "baseline": 109.7,
+  "value": 220.8,
+  "baseline": 108.8,
   "ratio": 2.03,
   "broadcast": null,
   "news": [],
@@ -883,8 +997,8 @@
  {
   "date": "2026-05-24",
   "keyword": "강화도 가볼만한곳",
-  "value": 669.2,
-  "baseline": 299.1,
+  "value": 669.6,
+  "baseline": 299.2,
   "ratio": 2.24,
   "broadcast": null,
   "news": [],
@@ -893,8 +1007,8 @@
  {
   "date": "2026-05-24",
   "keyword": "전등사 맛집",
-  "value": 380.4,
-  "baseline": 163.7,
+  "value": 377.4,
+  "baseline": 162.4,
   "ratio": 2.32,
   "broadcast": null,
   "news": [],
@@ -903,8 +1017,8 @@
  {
   "date": "2026-05-24",
   "keyword": "전등사",
-  "value": 4795.4,
-  "baseline": 1375.7,
+  "value": 4790.0,
+  "baseline": 1374.2,
   "ratio": 3.49,
   "broadcast": null,
   "news": [],
@@ -913,8 +1027,8 @@
  {
   "date": "2026-05-22",
   "keyword": "바다노을캠핑장",
-  "value": 121.1,
-  "baseline": 41.0,
+  "value": 121.6,
+  "baseline": 41.1,
   "ratio": 2.96,
   "broadcast": null,
   "news": [],
@@ -923,8 +1037,8 @@
  {
   "date": "2026-05-20",
   "keyword": "글로리바다펜션",
-  "value": 110.0,
-  "baseline": 53.2,
+  "value": 214.3,
+  "baseline": 103.6,
   "ratio": 2.07,
   "broadcast": null,
   "news": [],
@@ -933,8 +1047,8 @@
  {
   "date": "2026-05-05",
   "keyword": "강화도 맛집",
-  "value": 4172.3,
-  "baseline": 2005.9,
+  "value": 4167.2,
+  "baseline": 2003.5,
   "ratio": 2.08,
   "broadcast": null,
   "news": [],
@@ -943,8 +1057,8 @@
  {
   "date": "2026-05-05",
   "keyword": "전등사 맛집",
-  "value": 163.2,
-  "baseline": 62.8,
+  "value": 161.9,
+  "baseline": 62.3,
   "ratio": 2.6,
   "broadcast": null,
   "news": [],
@@ -953,8 +1067,8 @@
  {
   "date": "2026-05-05",
   "keyword": "강화도 칼국수",
-  "value": 194.8,
-  "baseline": 72.4,
+  "value": 195.4,
+  "baseline": 72.6,
   "ratio": 2.69,
   "broadcast": null,
   "news": [],
@@ -963,8 +1077,8 @@
  {
   "date": "2026-05-05",
   "keyword": "강화도 카페",
-  "value": 1193.7,
-  "baseline": 440.5,
+  "value": 1196.7,
+  "baseline": 441.6,
   "ratio": 2.71,
   "broadcast": null,
   "news": [],
@@ -973,8 +1087,8 @@
  {
   "date": "2026-05-04",
   "keyword": "강화도 가볼만한곳",
-  "value": 436.3,
-  "baseline": 203.8,
+  "value": 436.5,
+  "baseline": 204.0,
   "ratio": 2.14,
   "broadcast": null,
   "news": [],
@@ -983,8 +1097,8 @@
  {
   "date": "2026-05-04",
   "keyword": "강화도 카페",
-  "value": 1107.9,
-  "baseline": 473.0,
+  "value": 1110.6,
+  "baseline": 474.1,
   "ratio": 2.34,
   "broadcast": null,
   "news": [],
@@ -993,8 +1107,8 @@
  {
   "date": "2026-05-04",
   "keyword": "전등사 맛집",
-  "value": 185.4,
-  "baseline": 74.9,
+  "value": 184.0,
+  "baseline": 74.4,
   "ratio": 2.47,
   "broadcast": null,
   "news": [],
@@ -1003,8 +1117,8 @@
  {
   "date": "2026-05-03",
   "keyword": "글로리바다펜션",
-  "value": 117.3,
-  "baseline": 47.6,
+  "value": 228.6,
+  "baseline": 92.9,
   "ratio": 2.46,
   "broadcast": null,
   "news": [],
@@ -1013,8 +1127,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 여행",
-  "value": 393.4,
-  "baseline": 165.2,
+  "value": 392.6,
+  "baseline": 164.8,
   "ratio": 2.38,
   "broadcast": null,
   "news": [],
@@ -1023,8 +1137,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 칼국수",
-  "value": 222.9,
-  "baseline": 83.1,
+  "value": 223.6,
+  "baseline": 83.3,
   "ratio": 2.68,
   "broadcast": null,
   "news": [],
@@ -1033,8 +1147,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 꽃게탕",
-  "value": 263.9,
-  "baseline": 93.4,
+  "value": 265.9,
+  "baseline": 94.1,
   "ratio": 2.83,
   "broadcast": null,
   "news": [],
@@ -1043,8 +1157,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 카페",
-  "value": 1589.2,
-  "baseline": 555.7,
+  "value": 1593.2,
+  "baseline": 557.1,
   "ratio": 2.86,
   "broadcast": null,
   "news": [],
@@ -1053,8 +1167,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 맛집",
-  "value": 7101.2,
-  "baseline": 2355.8,
+  "value": 7092.5,
+  "baseline": 2352.9,
   "ratio": 3.01,
   "broadcast": null,
   "news": [],
@@ -1063,8 +1177,8 @@
  {
   "date": "2026-05-01",
   "keyword": "전등사",
-  "value": 2599.0,
-  "baseline": 863.6,
+  "value": 2596.0,
+  "baseline": 862.6,
   "ratio": 3.01,
   "broadcast": null,
   "news": [],
@@ -1073,7 +1187,7 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 가볼만한곳",
-  "value": 649.8,
+  "value": 650.2,
   "baseline": 199.8,
   "ratio": 3.25,
   "broadcast": null,
@@ -1083,9 +1197,9 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 간장게장",
-  "value": 141.9,
-  "baseline": 42.4,
-  "ratio": 3.35,
+  "value": 142.7,
+  "baseline": 42.7,
+  "ratio": 3.34,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1093,8 +1207,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 밴댕이",
-  "value": 118.0,
-  "baseline": 35.2,
+  "value": 116.2,
+  "baseline": 34.7,
   "ratio": 3.35,
   "broadcast": null,
   "news": [],
@@ -1103,8 +1217,8 @@
  {
   "date": "2026-05-01",
   "keyword": "강화도 당일치기",
-  "value": 110.5,
-  "baseline": 28.5,
+  "value": 113.3,
+  "baseline": 29.2,
   "ratio": 3.88,
   "broadcast": null,
   "news": [],
@@ -1113,8 +1227,8 @@
  {
   "date": "2026-05-01",
   "keyword": "전등사 맛집",
-  "value": 334.8,
-  "baseline": 83.4,
+  "value": 332.2,
+  "baseline": 82.8,
   "ratio": 4.01,
   "broadcast": null,
   "news": [],
@@ -1123,8 +1237,8 @@
  {
   "date": "2026-05-01",
   "keyword": "글로리바다펜션",
-  "value": 161.3,
-  "baseline": 36.7,
+  "value": 314.3,
+  "baseline": 71.4,
   "ratio": 4.4,
   "broadcast": null,
   "news": [],
@@ -1133,8 +1247,8 @@
  {
   "date": "2026-04-30",
   "keyword": "전등사 맛집",
-  "value": 139.9,
-  "baseline": 60.1,
+  "value": 138.8,
+  "baseline": 59.7,
   "ratio": 2.33,
   "broadcast": null,
   "news": [],
@@ -1143,9 +1257,19 @@
  {
   "date": "2026-04-30",
   "keyword": "강화도 가볼만한곳",
-  "value": 462.9,
-  "baseline": 174.0,
+  "value": 463.1,
+  "baseline": 174.1,
   "ratio": 2.66,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-30",
+  "keyword": "강화도 당일치기",
+  "value": 101.5,
+  "baseline": 29.8,
+  "ratio": 3.41,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1153,7 +1277,7 @@
  {
   "date": "2026-04-29",
   "keyword": "강화도 가볼만한곳",
-  "value": 309.6,
+  "value": 309.8,
   "baseline": 151.8,
   "ratio": 2.04,
   "broadcast": null,
@@ -1163,8 +1287,8 @@
  {
   "date": "2026-04-28",
   "keyword": "글로리바다펜션",
-  "value": 110.0,
-  "baseline": 33.0,
+  "value": 214.3,
+  "baseline": 64.3,
   "ratio": 3.33,
   "broadcast": null,
   "news": [],
@@ -1173,9 +1297,19 @@
  {
   "date": "2026-04-26",
   "keyword": "글로리바다펜션",
-  "value": 117.3,
-  "baseline": 31.1,
-  "ratio": 3.77,
+  "value": 228.6,
+  "baseline": 60.7,
+  "ratio": 3.76,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-24",
+  "keyword": "글로리바다펜션",
+  "value": 142.9,
+  "baseline": 35.7,
+  "ratio": 4.0,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1183,9 +1317,9 @@
  {
   "date": "2026-04-23",
   "keyword": "글로리바다펜션",
-  "value": 117.3,
-  "baseline": 31.2,
-  "ratio": 3.76,
+  "value": 228.6,
+  "baseline": 60.7,
+  "ratio": 3.77,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1193,9 +1327,19 @@
  {
   "date": "2026-04-22",
   "keyword": "글로리바다펜션",
-  "value": 139.3,
-  "baseline": 23.8,
+  "value": 271.4,
+  "baseline": 46.4,
   "ratio": 5.85,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-16",
+  "keyword": "글로리바다펜션",
+  "value": 171.4,
+  "baseline": 50.0,
+  "ratio": 3.43,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1203,8 +1347,8 @@
  {
   "date": "2026-04-15",
   "keyword": "강화도 꽃게탕",
-  "value": 233.9,
-  "baseline": 91.3,
+  "value": 235.6,
+  "baseline": 92.0,
   "ratio": 2.56,
   "broadcast": null,
   "news": [],
@@ -1213,9 +1357,9 @@
  {
   "date": "2026-04-14",
   "keyword": "강화도 꽃게탕",
-  "value": 175.9,
-  "baseline": 48.4,
-  "ratio": 3.64,
+  "value": 177.2,
+  "baseline": 48.8,
+  "ratio": 3.63,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1223,9 +1367,19 @@
  {
   "date": "2026-04-13",
   "keyword": "강화도 꽃게탕",
-  "value": 196.6,
-  "baseline": 52.3,
+  "value": 198.1,
+  "baseline": 52.6,
   "ratio": 3.76,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-12",
+  "keyword": "글로리바다펜션",
+  "value": 142.9,
+  "baseline": 25.0,
+  "ratio": 5.72,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1233,9 +1387,19 @@
  {
   "date": "2026-04-11",
   "keyword": "강화도 꽃게탕",
-  "value": 271.2,
-  "baseline": 107.9,
+  "value": 273.2,
+  "baseline": 108.7,
   "ratio": 2.51,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-11",
+  "keyword": "글로리바다펜션",
+  "value": 171.4,
+  "baseline": 67.8,
+  "ratio": 2.53,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1243,8 +1407,8 @@
  {
   "date": "2026-04-10",
   "keyword": "강화도 꽃게탕",
-  "value": 157.3,
-  "baseline": 65.0,
+  "value": 158.5,
+  "baseline": 65.4,
   "ratio": 2.42,
   "broadcast": null,
   "news": [],
@@ -1253,8 +1417,8 @@
  {
   "date": "2026-04-09",
   "keyword": "강화도 꽃게탕",
-  "value": 216.3,
-  "baseline": 48.6,
+  "value": 217.9,
+  "baseline": 49.0,
   "ratio": 4.45,
   "broadcast": null,
   "news": [],
@@ -1263,9 +1427,29 @@
  {
   "date": "2026-04-08",
   "keyword": "강화도 꽃게탕",
-  "value": 215.3,
-  "baseline": 49.1,
+  "value": 216.9,
+  "baseline": 49.5,
   "ratio": 4.38,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-07",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 46.4,
+  "ratio": 2.77,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-04-01",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 21.4,
+  "ratio": 4.67,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1273,9 +1457,69 @@
  {
   "date": "2026-03-31",
   "keyword": "전등사 맛집",
-  "value": 113.4,
-  "baseline": 48.2,
+  "value": 112.5,
+  "baseline": 47.8,
   "ratio": 2.35,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-29",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 39.3,
+  "ratio": 2.55,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-28",
+  "keyword": "글로리바다펜션",
+  "value": 157.1,
+  "baseline": 28.6,
+  "ratio": 5.5,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-24",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 17.9,
+  "ratio": 6.4,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-23",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 53.6,
+  "ratio": 2.4,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-20",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 57.1,
+  "ratio": 2.25,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-19",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 46.4,
+  "ratio": 2.77,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1283,9 +1527,19 @@
  {
   "date": "2026-03-17",
   "keyword": "바다노을캠핑장",
-  "value": 103.3,
-  "baseline": 37.4,
+  "value": 103.7,
+  "baseline": 37.5,
   "ratio": 2.76,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-03-16",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 25.0,
+  "ratio": 4.57,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1293,8 +1547,8 @@
  {
   "date": "2026-03-01",
   "keyword": "강화도 당일치기",
-  "value": 135.9,
-  "baseline": 67.1,
+  "value": 139.3,
+  "baseline": 68.8,
   "ratio": 2.03,
   "broadcast": null,
   "news": [],
@@ -1303,8 +1557,8 @@
  {
   "date": "2026-03-01",
   "keyword": "전등사",
-  "value": 1885.3,
-  "baseline": 916.7,
+  "value": 1883.2,
+  "baseline": 915.7,
   "ratio": 2.06,
   "broadcast": null,
   "news": [],
@@ -1313,8 +1567,8 @@
  {
   "date": "2026-03-01",
   "keyword": "전등사 맛집",
-  "value": 264.9,
-  "baseline": 122.1,
+  "value": 262.8,
+  "baseline": 121.1,
   "ratio": 2.17,
   "broadcast": null,
   "news": [],
@@ -1323,8 +1577,8 @@
  {
   "date": "2026-02-28",
   "keyword": "강화도 젓국갈비",
-  "value": 104.8,
-  "baseline": 52.2,
+  "value": 104.7,
+  "baseline": 52.1,
   "ratio": 2.01,
   "broadcast": null,
   "news": [],
@@ -1333,8 +1587,8 @@
  {
   "date": "2026-02-28",
   "keyword": "강화도 가볼만한곳",
-  "value": 615.1,
-  "baseline": 282.8,
+  "value": 615.4,
+  "baseline": 282.9,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -1343,8 +1597,8 @@
  {
   "date": "2026-02-28",
   "keyword": "강화도 당일치기",
-  "value": 176.2,
-  "baseline": 70.0,
+  "value": 180.6,
+  "baseline": 71.8,
   "ratio": 2.52,
   "broadcast": null,
   "news": [],
@@ -1353,8 +1607,8 @@
  {
   "date": "2026-02-27",
   "keyword": "강화도 가볼만한곳",
-  "value": 430.2,
-  "baseline": 209.7,
+  "value": 430.4,
+  "baseline": 209.8,
   "ratio": 2.05,
   "broadcast": null,
   "news": [],
@@ -1363,8 +1617,8 @@
  {
   "date": "2026-02-27",
   "keyword": "강화도 당일치기",
-  "value": 125.5,
-  "baseline": 57.3,
+  "value": 128.7,
+  "baseline": 58.7,
   "ratio": 2.19,
   "broadcast": null,
   "news": [],
@@ -1373,8 +1627,8 @@
  {
   "date": "2026-02-27",
   "keyword": "글로리바다펜션",
-  "value": 117.3,
-  "baseline": 42.1,
+  "value": 228.6,
+  "baseline": 82.2,
   "ratio": 2.78,
   "broadcast": null,
   "news": [],
@@ -1383,9 +1637,19 @@
  {
   "date": "2026-02-26",
   "keyword": "강화도 당일치기",
-  "value": 100.2,
-  "baseline": 48.1,
+  "value": 102.7,
+  "baseline": 49.3,
   "ratio": 2.08,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-02-25",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 21.4,
+  "ratio": 4.67,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1393,8 +1657,8 @@
  {
   "date": "2026-02-21",
   "keyword": "강화도 당일치기",
-  "value": 109.4,
-  "baseline": 48.9,
+  "value": 112.2,
+  "baseline": 50.2,
   "ratio": 2.24,
   "broadcast": null,
   "news": [],
@@ -1403,8 +1667,8 @@
  {
   "date": "2026-02-18",
   "keyword": "강화도 맛집",
-  "value": 3609.1,
-  "baseline": 1528.4,
+  "value": 3604.7,
+  "baseline": 1526.5,
   "ratio": 2.36,
   "broadcast": null,
   "news": [],
@@ -1413,8 +1677,8 @@
  {
   "date": "2026-02-18",
   "keyword": "강화도 가볼만한곳",
-  "value": 319.8,
-  "baseline": 130.0,
+  "value": 320.0,
+  "baseline": 130.1,
   "ratio": 2.46,
   "broadcast": null,
   "news": [],
@@ -1423,8 +1687,8 @@
  {
   "date": "2026-02-18",
   "keyword": "강화도 꽃게탕",
-  "value": 130.4,
-  "baseline": 49.9,
+  "value": 131.4,
+  "baseline": 50.3,
   "ratio": 2.61,
   "broadcast": null,
   "news": [],
@@ -1433,8 +1697,8 @@
  {
   "date": "2026-02-18",
   "keyword": "전등사",
-  "value": 1256.9,
-  "baseline": 449.8,
+  "value": 1255.5,
+  "baseline": 449.2,
   "ratio": 2.79,
   "broadcast": null,
   "news": [],
@@ -1443,8 +1707,8 @@
  {
   "date": "2026-02-18",
   "keyword": "전등사 맛집",
-  "value": 110.2,
-  "baseline": 39.2,
+  "value": 109.3,
+  "baseline": 38.9,
   "ratio": 2.81,
   "broadcast": null,
   "news": [],
@@ -1453,8 +1717,8 @@
  {
   "date": "2026-02-18",
   "keyword": "강화도 카페",
-  "value": 1199.8,
-  "baseline": 419.3,
+  "value": 1202.9,
+  "baseline": 420.4,
   "ratio": 2.86,
   "broadcast": null,
   "news": [],
@@ -1463,8 +1727,8 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 칼국수",
-  "value": 380.2,
-  "baseline": 182.8,
+  "value": 381.3,
+  "baseline": 183.3,
   "ratio": 2.08,
   "broadcast": null,
   "news": [],
@@ -1473,7 +1737,7 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 가볼만한곳",
-  "value": 390.3,
+  "value": 390.5,
   "baseline": 135.7,
   "ratio": 2.88,
   "broadcast": null,
@@ -1483,8 +1747,8 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 맛집",
-  "value": 4262.4,
-  "baseline": 1448.9,
+  "value": 4257.1,
+  "baseline": 1447.2,
   "ratio": 2.94,
   "broadcast": null,
   "news": [],
@@ -1493,8 +1757,8 @@
  {
   "date": "2026-02-17",
   "keyword": "전등사",
-  "value": 1705.6,
-  "baseline": 528.9,
+  "value": 1703.7,
+  "baseline": 528.2,
   "ratio": 3.23,
   "broadcast": null,
   "news": [],
@@ -1503,8 +1767,8 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 꽃게탕",
-  "value": 177.0,
-  "baseline": 52.0,
+  "value": 178.3,
+  "baseline": 52.4,
   "ratio": 3.4,
   "broadcast": null,
   "news": [],
@@ -1513,8 +1777,8 @@
  {
   "date": "2026-02-17",
   "keyword": "전등사 맛집",
-  "value": 202.4,
-  "baseline": 54.3,
+  "value": 200.8,
+  "baseline": 53.9,
   "ratio": 3.73,
   "broadcast": null,
   "news": [],
@@ -1523,8 +1787,8 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 드라이브",
-  "value": 118.4,
-  "baseline": 26.3,
+  "value": 117.7,
+  "baseline": 26.1,
   "ratio": 4.5,
   "broadcast": null,
   "news": [],
@@ -1533,8 +1797,8 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 카페",
-  "value": 1858.0,
-  "baseline": 378.1,
+  "value": 1862.7,
+  "baseline": 379.1,
   "ratio": 4.91,
   "broadcast": null,
   "news": [],
@@ -1543,9 +1807,9 @@
  {
   "date": "2026-02-17",
   "keyword": "강화도 젓국갈비",
-  "value": 126.9,
+  "value": 126.7,
   "baseline": 20.4,
-  "ratio": 6.21,
+  "ratio": 6.2,
   "broadcast": null,
   "news": [],
   "holiday": "설날"
@@ -1553,8 +1817,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 칼국수",
-  "value": 384.4,
-  "baseline": 185.9,
+  "value": 385.5,
+  "baseline": 186.5,
   "ratio": 2.07,
   "broadcast": null,
   "news": [],
@@ -1563,8 +1827,8 @@
  {
   "date": "2026-02-16",
   "keyword": "전등사",
-  "value": 1592.6,
-  "baseline": 499.1,
+  "value": 1590.9,
+  "baseline": 498.5,
   "ratio": 3.19,
   "broadcast": null,
   "news": [],
@@ -1573,8 +1837,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 가볼만한곳",
-  "value": 483.3,
-  "baseline": 141.0,
+  "value": 483.5,
+  "baseline": 141.1,
   "ratio": 3.43,
   "broadcast": null,
   "news": [],
@@ -1583,8 +1847,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 맛집",
-  "value": 5198.3,
-  "baseline": 1507.1,
+  "value": 5191.9,
+  "baseline": 1505.3,
   "ratio": 3.45,
   "broadcast": null,
   "news": [],
@@ -1593,8 +1857,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 간장게장",
-  "value": 137.7,
-  "baseline": 38.7,
+  "value": 138.4,
+  "baseline": 38.9,
   "ratio": 3.56,
   "broadcast": null,
   "news": [],
@@ -1603,8 +1867,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 드라이브",
-  "value": 107.4,
-  "baseline": 28.5,
+  "value": 106.8,
+  "baseline": 28.4,
   "ratio": 3.77,
   "broadcast": null,
   "news": [],
@@ -1613,8 +1877,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 꽃게탕",
-  "value": 225.6,
-  "baseline": 59.8,
+  "value": 227.3,
+  "baseline": 60.2,
   "ratio": 3.78,
   "broadcast": null,
   "news": [],
@@ -1623,8 +1887,8 @@
  {
   "date": "2026-02-16",
   "keyword": "전등사 맛집",
-  "value": 189.7,
-  "baseline": 48.7,
+  "value": 188.2,
+  "baseline": 48.4,
   "ratio": 3.89,
   "broadcast": null,
   "news": [],
@@ -1633,8 +1897,8 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 카페",
-  "value": 1686.3,
-  "baseline": 418.8,
+  "value": 1690.6,
+  "baseline": 419.8,
   "ratio": 4.03,
   "broadcast": null,
   "news": [],
@@ -1643,9 +1907,9 @@
  {
   "date": "2026-02-16",
   "keyword": "강화도 젓국갈비",
-  "value": 370.1,
+  "value": 369.7,
   "baseline": 22.5,
-  "ratio": 16.43,
+  "ratio": 16.41,
   "broadcast": null,
   "news": [],
   "holiday": "설 연휴"
@@ -1653,8 +1917,8 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 맛집",
-  "value": 5727.4,
-  "baseline": 2713.6,
+  "value": 5720.3,
+  "baseline": 2710.2,
   "ratio": 2.11,
   "broadcast": null,
   "news": [
@@ -1678,8 +1942,8 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 당일치기",
-  "value": 101.3,
-  "baseline": 44.0,
+  "value": 103.9,
+  "baseline": 45.2,
   "ratio": 2.3,
   "broadcast": null,
   "news": [
@@ -1703,8 +1967,8 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 가볼만한곳",
-  "value": 460.8,
-  "baseline": 196.7,
+  "value": 461.1,
+  "baseline": 196.8,
   "ratio": 2.34,
   "broadcast": null,
   "news": [
@@ -1728,8 +1992,8 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 꽃게탕",
-  "value": 243.2,
-  "baseline": 92.4,
+  "value": 245.0,
+  "baseline": 93.0,
   "ratio": 2.63,
   "broadcast": null,
   "news": [
@@ -1753,8 +2017,8 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 간장게장",
-  "value": 195.3,
-  "baseline": 47.0,
+  "value": 196.4,
+  "baseline": 47.2,
   "ratio": 4.16,
   "broadcast": null,
   "news": [
@@ -1778,9 +2042,9 @@
  {
   "date": "2026-02-15",
   "keyword": "강화도 젓국갈비",
-  "value": 782.1,
+  "value": 781.2,
   "baseline": 33.8,
-  "ratio": 23.12,
+  "ratio": 23.13,
   "broadcast": null,
   "news": [
    {
@@ -1801,11 +2065,41 @@
   "holiday": null
  },
  {
+  "date": "2026-02-08",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 32.1,
+  "ratio": 5.78,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-02-06",
+  "keyword": "글로리바다펜션",
+  "value": 142.9,
+  "baseline": 71.4,
+  "ratio": 2.0,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
   "date": "2026-02-05",
   "keyword": "전등사 맛집",
-  "value": 103.8,
-  "baseline": 44.8,
+  "value": 103.0,
+  "baseline": 44.4,
   "ratio": 2.32,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-02-05",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 53.6,
+  "ratio": 3.47,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1813,8 +2107,8 @@
  {
   "date": "2026-02-03",
   "keyword": "전등사 맛집",
-  "value": 101.7,
-  "baseline": 38.7,
+  "value": 100.9,
+  "baseline": 38.4,
   "ratio": 2.63,
   "broadcast": null,
   "news": [],
@@ -1823,8 +2117,8 @@
  {
   "date": "2026-02-03",
   "keyword": "만선꽃게랑낙지",
-  "value": 118.7,
-  "baseline": 27.9,
+  "value": 119.9,
+  "baseline": 28.1,
   "ratio": 4.26,
   "broadcast": null,
   "news": [],
@@ -1833,8 +2127,8 @@
  {
   "date": "2026-02-02",
   "keyword": "만선꽃게랑낙지",
-  "value": 117.5,
-  "baseline": 25.4,
+  "value": 118.7,
+  "baseline": 25.7,
   "ratio": 4.62,
   "broadcast": null,
   "news": [],
@@ -1842,10 +2136,20 @@
  },
  {
   "date": "2026-02-01",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 39.3,
+  "ratio": 3.27,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-02-01",
   "keyword": "만선꽃게랑낙지",
-  "value": 136.9,
-  "baseline": 34.5,
-  "ratio": 3.96,
+  "value": 138.2,
+  "baseline": 34.9,
+  "ratio": 3.97,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1853,9 +2157,9 @@
  {
   "date": "2026-01-31",
   "keyword": "만선꽃게랑낙지",
-  "value": 161.1,
-  "baseline": 30.9,
-  "ratio": 5.22,
+  "value": 162.7,
+  "baseline": 31.2,
+  "ratio": 5.21,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1863,9 +2167,19 @@
  {
   "date": "2026-01-30",
   "keyword": "만선꽃게랑낙지",
-  "value": 100.6,
-  "baseline": 24.2,
+  "value": 101.5,
+  "baseline": 24.4,
   "ratio": 4.15,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-01-30",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 25.0,
+  "ratio": 7.43,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1873,9 +2187,19 @@
  {
   "date": "2026-01-29",
   "keyword": "만선꽃게랑낙지",
-  "value": 109.0,
-  "baseline": 20.6,
+  "value": 110.1,
+  "baseline": 20.8,
   "ratio": 5.29,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-01-29",
+  "keyword": "글로리바다펜션",
+  "value": 142.9,
+  "baseline": 17.9,
+  "ratio": 8.01,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1883,9 +2207,9 @@
  {
   "date": "2026-01-28",
   "keyword": "만선꽃게랑낙지",
-  "value": 140.5,
-  "baseline": 28.5,
-  "ratio": 4.93,
+  "value": 141.9,
+  "baseline": 28.8,
+  "ratio": 4.94,
   "broadcast": null,
   "news": [
    {
@@ -1901,8 +2225,8 @@
  {
   "date": "2026-01-27",
   "keyword": "강화도 장어",
-  "value": 111.7,
-  "baseline": 46.4,
+  "value": 111.5,
+  "baseline": 46.3,
   "ratio": 2.41,
   "broadcast": null,
   "news": [],
@@ -1911,8 +2235,8 @@
  {
   "date": "2026-01-27",
   "keyword": "글로리바다펜션",
-  "value": 146.7,
-  "baseline": 31.2,
+  "value": 285.7,
+  "baseline": 60.7,
   "ratio": 4.71,
   "broadcast": null,
   "news": [],
@@ -1921,8 +2245,8 @@
  {
   "date": "2026-01-26",
   "keyword": "강화도 장어",
-  "value": 150.8,
-  "baseline": 38.0,
+  "value": 150.5,
+  "baseline": 37.9,
   "ratio": 3.97,
   "broadcast": null,
   "news": [],
@@ -1931,8 +2255,8 @@
  {
   "date": "2026-01-26",
   "keyword": "글로리바다펜션",
-  "value": 154.0,
-  "baseline": 11.0,
+  "value": 300.0,
+  "baseline": 21.4,
   "ratio": 14.0,
   "broadcast": null,
   "news": [],
@@ -1941,8 +2265,8 @@
  {
   "date": "2026-01-25",
   "keyword": "강화도 장어",
-  "value": 172.4,
-  "baseline": 47.7,
+  "value": 172.1,
+  "baseline": 47.6,
   "ratio": 3.61,
   "broadcast": null,
   "news": [],
@@ -1951,7 +2275,7 @@
  {
   "date": "2026-01-24",
   "keyword": "강화도 장어",
-  "value": 334.0,
+  "value": 333.4,
   "baseline": 55.0,
   "ratio": 6.07,
   "broadcast": null,
@@ -1961,9 +2285,9 @@
  {
   "date": "2026-01-23",
   "keyword": "강화도 장어",
-  "value": 423.0,
-  "baseline": 47.5,
-  "ratio": 8.91,
+  "value": 422.2,
+  "baseline": 47.4,
+  "ratio": 8.92,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1971,9 +2295,9 @@
  {
   "date": "2026-01-22",
   "keyword": "강화도 장어",
-  "value": 134.5,
+  "value": 134.2,
   "baseline": 61.2,
-  "ratio": 2.2,
+  "ratio": 2.19,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1981,9 +2305,19 @@
  {
   "date": "2026-01-22",
   "keyword": "전등사",
-  "value": 2274.5,
-  "baseline": 939.8,
+  "value": 2271.9,
+  "baseline": 938.8,
   "ratio": 2.42,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-01-16",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 28.6,
+  "ratio": 3.5,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -1991,9 +2325,19 @@
  {
   "date": "2026-01-14",
   "keyword": "글로리바다펜션",
-  "value": 110.0,
-  "baseline": 14.7,
+  "value": 214.3,
+  "baseline": 28.6,
   "ratio": 7.5,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2026-01-13",
+  "keyword": "글로리바다펜션",
+  "value": 157.1,
+  "baseline": 46.4,
+  "ratio": 3.38,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2001,9 +2345,9 @@
  {
   "date": "2026-01-11",
   "keyword": "강화도 젓국갈비",
-  "value": 487.5,
+  "value": 487.0,
   "baseline": 31.7,
-  "ratio": 15.38,
+  "ratio": 15.36,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2011,7 +2355,7 @@
  {
   "date": "2026-01-07",
   "keyword": "강화도 젓국갈비",
-  "value": 350.2,
+  "value": 349.8,
   "baseline": 27.2,
   "ratio": 12.85,
   "broadcast": null,
@@ -2019,11 +2363,21 @@
   "holiday": null
  },
  {
+  "date": "2026-01-04",
+  "keyword": "글로리바다펜션",
+  "value": 157.1,
+  "baseline": 50.0,
+  "ratio": 3.14,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
   "date": "2026-01-02",
   "keyword": "전등사 맛집",
-  "value": 112.3,
-  "baseline": 45.5,
-  "ratio": 2.47,
+  "value": 111.4,
+  "baseline": 45.2,
+  "ratio": 2.46,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2031,8 +2385,8 @@
  {
   "date": "2026-01-01",
   "keyword": "강화도 가볼만한곳",
-  "value": 350.5,
-  "baseline": 174.7,
+  "value": 350.6,
+  "baseline": 174.8,
   "ratio": 2.01,
   "broadcast": null,
   "news": [],
@@ -2041,8 +2395,8 @@
  {
   "date": "2026-01-01",
   "keyword": "강화도 맛집",
-  "value": 5123.8,
-  "baseline": 2198.2,
+  "value": 5117.4,
+  "baseline": 2195.5,
   "ratio": 2.33,
   "broadcast": null,
   "news": [],
@@ -2051,8 +2405,8 @@
  {
   "date": "2026-01-01",
   "keyword": "강화도 카페",
-  "value": 1875.4,
-  "baseline": 678.3,
+  "value": 1880.1,
+  "baseline": 680.1,
   "ratio": 2.76,
   "broadcast": null,
   "news": [],
@@ -2061,8 +2415,8 @@
  {
   "date": "2026-01-01",
   "keyword": "강화도 드라이브",
-  "value": 109.6,
-  "baseline": 31.2,
+  "value": 109.0,
+  "baseline": 31.1,
   "ratio": 3.51,
   "broadcast": null,
   "news": [],
@@ -2071,8 +2425,8 @@
  {
   "date": "2026-01-01",
   "keyword": "강화도 꽃게탕",
-  "value": 221.5,
-  "baseline": 60.5,
+  "value": 223.1,
+  "baseline": 61.0,
   "ratio": 3.66,
   "broadcast": null,
   "news": [],
@@ -2081,8 +2435,8 @@
  {
   "date": "2026-01-01",
   "keyword": "전등사",
-  "value": 2196.4,
-  "baseline": 467.2,
+  "value": 2194.0,
+  "baseline": 466.7,
   "ratio": 4.7,
   "broadcast": null,
   "news": [],
@@ -2091,8 +2445,8 @@
  {
   "date": "2026-01-01",
   "keyword": "전등사 맛집",
-  "value": 356.0,
-  "baseline": 60.4,
+  "value": 353.3,
+  "baseline": 59.9,
   "ratio": 5.9,
   "broadcast": null,
   "news": [],
@@ -2101,8 +2455,8 @@
  {
   "date": "2025-12-31",
   "keyword": "전등사 맛집",
-  "value": 122.9,
-  "baseline": 46.1,
+  "value": 122.0,
+  "baseline": 45.8,
   "ratio": 2.67,
   "broadcast": null,
   "news": [],
@@ -2111,8 +2465,8 @@
  {
   "date": "2025-12-31",
   "keyword": "강화도 꽃게탕",
-  "value": 133.5,
-  "baseline": 48.9,
+  "value": 134.5,
+  "baseline": 49.3,
   "ratio": 2.73,
   "broadcast": null,
   "news": [],
@@ -2121,9 +2475,29 @@
  {
   "date": "2025-12-31",
   "keyword": "전등사",
-  "value": 1335.9,
-  "baseline": 441.8,
+  "value": 1334.4,
+  "baseline": 441.3,
   "ratio": 3.02,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2025-12-28",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 21.4,
+  "ratio": 5.33,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2025-12-27",
+  "keyword": "글로리바다펜션",
+  "value": 185.7,
+  "baseline": 17.9,
+  "ratio": 10.4,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2131,8 +2505,8 @@
  {
   "date": "2025-12-25",
   "keyword": "강화도 맛집",
-  "value": 3891.8,
-  "baseline": 1605.2,
+  "value": 3886.9,
+  "baseline": 1603.3,
   "ratio": 2.42,
   "broadcast": null,
   "news": [],
@@ -2141,8 +2515,8 @@
  {
   "date": "2025-12-25",
   "keyword": "전등사 맛집",
-  "value": 116.5,
-  "baseline": 44.8,
+  "value": 115.6,
+  "baseline": 44.4,
   "ratio": 2.6,
   "broadcast": null,
   "news": [],
@@ -2151,8 +2525,8 @@
  {
   "date": "2025-12-25",
   "keyword": "강화도 카페",
-  "value": 1254.0,
-  "baseline": 476.7,
+  "value": 1257.2,
+  "baseline": 478.0,
   "ratio": 2.63,
   "broadcast": null,
   "news": [],
@@ -2161,19 +2535,39 @@
  {
   "date": "2025-12-25",
   "keyword": "강화도 꽃게탕",
-  "value": 128.3,
-  "baseline": 35.4,
+  "value": 129.3,
+  "baseline": 35.7,
   "ratio": 3.62,
   "broadcast": null,
   "news": [],
   "holiday": "성탄절"
  },
  {
+  "date": "2025-12-24",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 17.9,
+  "ratio": 6.4,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
   "date": "2025-12-22",
   "keyword": "글로리바다펜션",
-  "value": 102.7,
-  "baseline": 38.5,
+  "value": 200.0,
+  "baseline": 75.0,
   "ratio": 2.67,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2025-12-19",
+  "keyword": "글로리바다펜션",
+  "value": 114.3,
+  "baseline": 17.9,
+  "ratio": 6.4,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2181,8 +2575,8 @@
  {
   "date": "2025-12-18",
   "keyword": "강화도 칼국수",
-  "value": 353.1,
-  "baseline": 162.0,
+  "value": 354.2,
+  "baseline": 162.5,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -2191,8 +2585,8 @@
  {
   "date": "2025-12-17",
   "keyword": "강화도 칼국수",
-  "value": 400.0,
-  "baseline": 194.0,
+  "value": 401.2,
+  "baseline": 194.6,
   "ratio": 2.06,
   "broadcast": null,
   "news": [],
@@ -2201,9 +2595,9 @@
  {
   "date": "2025-12-17",
   "keyword": "강화도 간장게장",
-  "value": 1226.1,
-  "baseline": 26.9,
-  "ratio": 45.5,
+  "value": 1233.1,
+  "baseline": 27.1,
+  "ratio": 45.54,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2211,8 +2605,8 @@
  {
   "date": "2025-11-13",
   "keyword": "강화도 젓국갈비",
-  "value": 102.7,
-  "baseline": 45.9,
+  "value": 102.6,
+  "baseline": 45.8,
   "ratio": 2.24,
   "broadcast": null,
   "news": [],
@@ -2221,8 +2615,8 @@
  {
   "date": "2025-11-08",
   "keyword": "전등사 맛집",
-  "value": 438.6,
-  "baseline": 207.9,
+  "value": 435.3,
+  "baseline": 206.3,
   "ratio": 2.11,
   "broadcast": null,
   "news": [],
@@ -2231,8 +2625,8 @@
  {
   "date": "2025-11-04",
   "keyword": "전등사",
-  "value": 2949.1,
-  "baseline": 1281.0,
+  "value": 2945.8,
+  "baseline": 1279.5,
   "ratio": 2.3,
   "broadcast": null,
   "news": [],
@@ -2241,9 +2635,19 @@
  {
   "date": "2025-10-25",
   "keyword": "강화도 순무",
-  "value": 237.0,
-  "baseline": 35.2,
-  "ratio": 6.72,
+  "value": 239.0,
+  "baseline": 35.5,
+  "ratio": 6.73,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2025-10-25",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 17.9,
+  "ratio": 7.2,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2251,8 +2655,8 @@
  {
   "date": "2025-10-24",
   "keyword": "강화도 순무",
-  "value": 153.7,
-  "baseline": 43.5,
+  "value": 155.1,
+  "baseline": 43.9,
   "ratio": 3.53,
   "broadcast": null,
   "news": [],
@@ -2261,8 +2665,8 @@
  {
   "date": "2025-10-23",
   "keyword": "강화도 순무",
-  "value": 158.0,
-  "baseline": 49.4,
+  "value": 159.4,
+  "baseline": 49.8,
   "ratio": 3.2,
   "broadcast": null,
   "news": [],
@@ -2271,9 +2675,9 @@
  {
   "date": "2025-10-22",
   "keyword": "강화도 순무",
-  "value": 231.6,
-  "baseline": 56.8,
-  "ratio": 4.08,
+  "value": 233.7,
+  "baseline": 57.4,
+  "ratio": 4.07,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2281,8 +2685,8 @@
  {
   "date": "2025-10-21",
   "keyword": "강화도 순무",
-  "value": 354.4,
-  "baseline": 80.8,
+  "value": 357.5,
+  "baseline": 81.6,
   "ratio": 4.38,
   "broadcast": null,
   "news": [],
@@ -2291,9 +2695,19 @@
  {
   "date": "2025-10-20",
   "keyword": "강화도 순무",
-  "value": 287.1,
-  "baseline": 42.7,
-  "ratio": 6.72,
+  "value": 289.7,
+  "baseline": 43.1,
+  "ratio": 6.73,
+  "broadcast": null,
+  "news": [],
+  "holiday": null
+ },
+ {
+  "date": "2025-10-16",
+  "keyword": "글로리바다펜션",
+  "value": 100.0,
+  "baseline": 17.9,
+  "ratio": 5.6,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2301,8 +2715,8 @@
  {
   "date": "2025-10-12",
   "keyword": "강화도 순무",
-  "value": 102.5,
-  "baseline": 30.7,
+  "value": 103.4,
+  "baseline": 31.0,
   "ratio": 3.34,
   "broadcast": null,
   "news": [],
@@ -2311,8 +2725,8 @@
  {
   "date": "2025-10-10",
   "keyword": "강화도 젓국갈비",
-  "value": 192.9,
-  "baseline": 88.3,
+  "value": 192.7,
+  "baseline": 88.2,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -2321,8 +2735,8 @@
  {
   "date": "2025-10-09",
   "keyword": "강화도 맛집",
-  "value": 5292.5,
-  "baseline": 2635.9,
+  "value": 5286.0,
+  "baseline": 2632.7,
   "ratio": 2.01,
   "broadcast": null,
   "news": [],
@@ -2331,8 +2745,8 @@
  {
   "date": "2025-10-09",
   "keyword": "전등사",
-  "value": 1962.3,
-  "baseline": 905.7,
+  "value": 1960.1,
+  "baseline": 904.7,
   "ratio": 2.17,
   "broadcast": null,
   "news": [],
@@ -2341,8 +2755,8 @@
  {
   "date": "2025-10-09",
   "keyword": "강화도 카페",
-  "value": 1673.0,
-  "baseline": 710.3,
+  "value": 1677.2,
+  "baseline": 712.1,
   "ratio": 2.36,
   "broadcast": null,
   "news": [],
@@ -2351,8 +2765,8 @@
  {
   "date": "2025-10-09",
   "keyword": "전등사 맛집",
-  "value": 359.2,
-  "baseline": 147.5,
+  "value": 356.4,
+  "baseline": 146.4,
   "ratio": 2.43,
   "broadcast": null,
   "news": [],
@@ -2361,8 +2775,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 젓국갈비",
-  "value": 223.3,
-  "baseline": 100.1,
+  "value": 223.1,
+  "baseline": 100.0,
   "ratio": 2.23,
   "broadcast": null,
   "news": [],
@@ -2371,8 +2785,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 간장게장",
-  "value": 155.8,
-  "baseline": 59.8,
+  "value": 156.7,
+  "baseline": 60.1,
   "ratio": 2.61,
   "broadcast": null,
   "news": [],
@@ -2381,8 +2795,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 당일치기",
-  "value": 181.9,
-  "baseline": 65.4,
+  "value": 186.5,
+  "baseline": 67.0,
   "ratio": 2.78,
   "broadcast": null,
   "news": [],
@@ -2391,8 +2805,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 꽃게탕",
-  "value": 304.3,
-  "baseline": 90.0,
+  "value": 306.5,
+  "baseline": 90.7,
   "ratio": 3.38,
   "broadcast": null,
   "news": [],
@@ -2401,9 +2815,9 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 밴댕이",
-  "value": 240.0,
-  "baseline": 67.7,
-  "ratio": 3.55,
+  "value": 236.4,
+  "baseline": 66.7,
+  "ratio": 3.54,
   "broadcast": null,
   "news": [],
   "holiday": "추석 대체"
@@ -2411,8 +2825,8 @@
  {
   "date": "2025-10-08",
   "keyword": "전등사",
-  "value": 3331.1,
-  "baseline": 843.8,
+  "value": 3327.4,
+  "baseline": 842.9,
   "ratio": 3.95,
   "broadcast": null,
   "news": [],
@@ -2421,8 +2835,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 맛집",
-  "value": 9049.7,
-  "baseline": 2278.5,
+  "value": 9038.5,
+  "baseline": 2275.7,
   "ratio": 3.97,
   "broadcast": null,
   "news": [],
@@ -2431,8 +2845,8 @@
  {
   "date": "2025-10-08",
   "keyword": "전등사 맛집",
-  "value": 606.0,
-  "baseline": 134.6,
+  "value": 601.4,
+  "baseline": 133.5,
   "ratio": 4.5,
   "broadcast": null,
   "news": [],
@@ -2441,8 +2855,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 드라이브",
-  "value": 131.5,
-  "baseline": 29.1,
+  "value": 130.8,
+  "baseline": 28.9,
   "ratio": 4.53,
   "broadcast": null,
   "news": [],
@@ -2451,8 +2865,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 가볼만한곳",
-  "value": 1277.2,
-  "baseline": 279.7,
+  "value": 1277.9,
+  "baseline": 279.9,
   "ratio": 4.57,
   "broadcast": null,
   "news": [],
@@ -2461,8 +2875,8 @@
  {
   "date": "2025-10-08",
   "keyword": "강화도 카페",
-  "value": 2894.3,
-  "baseline": 623.4,
+  "value": 2901.6,
+  "baseline": 625.0,
   "ratio": 4.64,
   "broadcast": null,
   "news": [],
@@ -2471,8 +2885,8 @@
  {
   "date": "2025-10-07",
   "keyword": "바다노을캠핑장",
-  "value": 126.5,
-  "baseline": 60.6,
+  "value": 127.0,
+  "baseline": 60.8,
   "ratio": 2.09,
   "broadcast": null,
   "news": [],
@@ -2481,8 +2895,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 장어",
-  "value": 145.3,
-  "baseline": 68.6,
+  "value": 145.1,
+  "baseline": 68.5,
   "ratio": 2.12,
   "broadcast": null,
   "news": [],
@@ -2491,8 +2905,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 간장게장",
-  "value": 161.1,
-  "baseline": 59.0,
+  "value": 162.1,
+  "baseline": 59.3,
   "ratio": 2.73,
   "broadcast": null,
   "news": [],
@@ -2501,8 +2915,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 젓국갈비",
-  "value": 194.0,
-  "baseline": 67.6,
+  "value": 193.7,
+  "baseline": 67.5,
   "ratio": 2.87,
   "broadcast": null,
   "news": [],
@@ -2511,8 +2925,8 @@
  {
   "date": "2025-10-07",
   "keyword": "전등사 맛집",
-  "value": 384.6,
-  "baseline": 132.2,
+  "value": 381.6,
+  "baseline": 131.2,
   "ratio": 2.91,
   "broadcast": null,
   "news": [],
@@ -2521,8 +2935,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 밴댕이",
-  "value": 242.6,
-  "baseline": 79.1,
+  "value": 239.1,
+  "baseline": 77.9,
   "ratio": 3.07,
   "broadcast": null,
   "news": [],
@@ -2531,8 +2945,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 당일치기",
-  "value": 188.8,
-  "baseline": 57.5,
+  "value": 193.6,
+  "baseline": 59.0,
   "ratio": 3.28,
   "broadcast": null,
   "news": [],
@@ -2541,8 +2955,8 @@
  {
   "date": "2025-10-07",
   "keyword": "전등사",
-  "value": 2499.4,
-  "baseline": 747.3,
+  "value": 2496.5,
+  "baseline": 746.5,
   "ratio": 3.34,
   "broadcast": null,
   "news": [],
@@ -2551,8 +2965,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 맛집",
-  "value": 8140.7,
-  "baseline": 2334.9,
+  "value": 8130.6,
+  "baseline": 2332.0,
   "ratio": 3.49,
   "broadcast": null,
   "news": [],
@@ -2561,8 +2975,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 가볼만한곳",
-  "value": 1010.5,
-  "baseline": 285.6,
+  "value": 1011.0,
+  "baseline": 285.7,
   "ratio": 3.54,
   "broadcast": null,
   "news": [],
@@ -2571,8 +2985,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 꽃게탕",
-  "value": 322.9,
-  "baseline": 78.1,
+  "value": 325.3,
+  "baseline": 78.7,
   "ratio": 4.13,
   "broadcast": null,
   "news": [],
@@ -2581,8 +2995,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 카페",
-  "value": 2879.0,
-  "baseline": 587.9,
+  "value": 2886.3,
+  "baseline": 589.4,
   "ratio": 4.9,
   "broadcast": null,
   "news": [],
@@ -2591,8 +3005,8 @@
  {
   "date": "2025-10-07",
   "keyword": "강화도 순무",
-  "value": 165.4,
-  "baseline": 31.8,
+  "value": 166.9,
+  "baseline": 32.0,
   "ratio": 5.21,
   "broadcast": null,
   "news": [],
@@ -2601,8 +3015,8 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 간장게장",
-  "value": 133.4,
-  "baseline": 61.1,
+  "value": 134.2,
+  "baseline": 61.4,
   "ratio": 2.18,
   "broadcast": null,
   "news": [],
@@ -2611,9 +3025,9 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 밴댕이",
-  "value": 195.7,
-  "baseline": 83.8,
-  "ratio": 2.34,
+  "value": 192.8,
+  "baseline": 82.6,
+  "ratio": 2.33,
   "broadcast": null,
   "news": [],
   "holiday": "추석"
@@ -2621,8 +3035,8 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 맛집",
-  "value": 6260.6,
-  "baseline": 2503.9,
+  "value": 6252.8,
+  "baseline": 2500.8,
   "ratio": 2.5,
   "broadcast": null,
   "news": [],
@@ -2631,9 +3045,9 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 가볼만한곳",
-  "value": 747.9,
-  "baseline": 292.7,
-  "ratio": 2.55,
+  "value": 748.3,
+  "baseline": 292.9,
+  "ratio": 2.56,
   "broadcast": null,
   "news": [],
   "holiday": "추석"
@@ -2641,8 +3055,8 @@
  {
   "date": "2025-10-06",
   "keyword": "전등사 맛집",
-  "value": 329.5,
-  "baseline": 117.9,
+  "value": 327.0,
+  "baseline": 117.0,
   "ratio": 2.8,
   "broadcast": null,
   "news": [],
@@ -2651,8 +3065,8 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 장어",
-  "value": 196.3,
-  "baseline": 61.0,
+  "value": 196.0,
+  "baseline": 60.9,
   "ratio": 3.22,
   "broadcast": null,
   "news": [],
@@ -2661,8 +3075,8 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 꽃게탕",
-  "value": 318.8,
-  "baseline": 96.2,
+  "value": 321.1,
+  "baseline": 97.0,
   "ratio": 3.31,
   "broadcast": null,
   "news": [],
@@ -2671,9 +3085,19 @@
  {
   "date": "2025-10-06",
   "keyword": "강화도 카페",
-  "value": 2433.4,
-  "baseline": 633.4,
+  "value": 2439.5,
+  "baseline": 635.0,
   "ratio": 3.84,
+  "broadcast": null,
+  "news": [],
+  "holiday": "추석"
+ },
+ {
+  "date": "2025-10-06",
+  "keyword": "글로리바다펜션",
+  "value": 128.6,
+  "baseline": 17.9,
+  "ratio": 7.2,
   "broadcast": null,
   "news": [],
   "holiday": "추석"
@@ -2681,8 +3105,8 @@
  {
   "date": "2025-10-05",
   "keyword": "강화도 가볼만한곳",
-  "value": 806.2,
-  "baseline": 394.1,
+  "value": 806.6,
+  "baseline": 394.4,
   "ratio": 2.05,
   "broadcast": null,
   "news": [],
@@ -2691,8 +3115,8 @@
  {
   "date": "2025-10-05",
   "keyword": "강화도 장어",
-  "value": 171.4,
-  "baseline": 81.9,
+  "value": 171.1,
+  "baseline": 81.7,
   "ratio": 2.09,
   "broadcast": null,
   "news": [],
@@ -2701,9 +3125,9 @@
  {
   "date": "2025-10-04",
   "keyword": "강화도 장어",
-  "value": 192.0,
-  "baseline": 87.0,
-  "ratio": 2.21,
+  "value": 191.6,
+  "baseline": 86.9,
+  "ratio": 2.2,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2711,8 +3135,8 @@
  {
   "date": "2025-10-04",
   "keyword": "강화도 가볼만한곳",
-  "value": 867.5,
-  "baseline": 387.2,
+  "value": 867.9,
+  "baseline": 387.4,
   "ratio": 2.24,
   "broadcast": null,
   "news": [],
@@ -2721,8 +3145,8 @@
  {
   "date": "2025-10-04",
   "keyword": "전등사 맛집",
-  "value": 496.9,
-  "baseline": 183.3,
+  "value": 493.1,
+  "baseline": 181.9,
   "ratio": 2.71,
   "broadcast": null,
   "news": [],
@@ -2731,8 +3155,8 @@
  {
   "date": "2025-10-03",
   "keyword": "강화도 카페",
-  "value": 1578.0,
-  "baseline": 777.0,
+  "value": 1582.0,
+  "baseline": 779.0,
   "ratio": 2.03,
   "broadcast": null,
   "news": [],
@@ -2741,8 +3165,8 @@
  {
   "date": "2025-10-03",
   "keyword": "강화도 당일치기",
-  "value": 146.2,
-  "baseline": 69.4,
+  "value": 149.9,
+  "baseline": 71.1,
   "ratio": 2.11,
   "broadcast": null,
   "news": [],
@@ -2751,8 +3175,8 @@
  {
   "date": "2025-10-03",
   "keyword": "강화도 가볼만한곳",
-  "value": 645.7,
-  "baseline": 300.9,
+  "value": 646.1,
+  "baseline": 301.1,
   "ratio": 2.15,
   "broadcast": null,
   "news": [],
@@ -2761,8 +3185,8 @@
  {
   "date": "2025-10-03",
   "keyword": "전등사 맛집",
-  "value": 383.5,
-  "baseline": 122.7,
+  "value": 380.6,
+  "baseline": 121.7,
   "ratio": 3.13,
   "broadcast": null,
   "news": [],
@@ -2771,8 +3195,8 @@
  {
   "date": "2025-10-03",
   "keyword": "강화도 장어",
-  "value": 171.4,
-  "baseline": 46.4,
+  "value": 171.1,
+  "baseline": 46.3,
   "ratio": 3.7,
   "broadcast": null,
   "news": [],
@@ -2781,8 +3205,8 @@
  {
   "date": "2025-10-02",
   "keyword": "전등사 맛집",
-  "value": 233.1,
-  "baseline": 105.4,
+  "value": 231.3,
+  "baseline": 104.6,
   "ratio": 2.21,
   "broadcast": null,
   "news": [],
@@ -2791,8 +3215,8 @@
  {
   "date": "2025-10-02",
   "keyword": "강화도 장어",
-  "value": 151.8,
-  "baseline": 58.6,
+  "value": 151.6,
+  "baseline": 58.5,
   "ratio": 2.59,
   "broadcast": null,
   "news": [],
@@ -2801,8 +3225,8 @@
  {
   "date": "2025-10-01",
   "keyword": "전등사 맛집",
-  "value": 210.8,
-  "baseline": 99.3,
+  "value": 209.2,
+  "baseline": 98.6,
   "ratio": 2.12,
   "broadcast": null,
   "news": [],
@@ -2811,9 +3235,9 @@
  {
   "date": "2025-10-01",
   "keyword": "강화도 장어",
-  "value": 128.0,
-  "baseline": 59.9,
-  "ratio": 2.14,
+  "value": 127.7,
+  "baseline": 59.8,
+  "ratio": 2.13,
   "broadcast": null,
   "news": [],
   "holiday": null
@@ -2821,8 +3245,8 @@
  {
   "date": "2025-10-01",
   "keyword": "강화도 당일치기",
-  "value": 102.5,
-  "baseline": 47.8,
+  "value": 105.1,
+  "baseline": 49.0,
   "ratio": 2.14,
   "broadcast": null,
   "news": [],
@@ -2831,8 +3255,8 @@
  {
   "date": "2025-09-30",
   "keyword": "강화도 장어",
-  "value": 122.6,
-  "baseline": 46.6,
+  "value": 122.3,
+  "baseline": 46.5,
   "ratio": 2.63,
   "broadcast": null,
   "news": [],

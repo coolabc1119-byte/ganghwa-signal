@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "date": "2026-12-28",
+   "title": "강화도 젓국갈비 점심맛집 만선꽃게랑낙지, 양념게장 밑반찬까지 ....",
+   "link": "https://blog.naver.com/nam4444444/224534400894",
+   "blogger": "부의 추월차선 추월중",
+   "tone": "중립",
+   "pos": 27,
+   "neg": 2,
+   "ad": false,
+   "len": 6389,
+   "store": 10,
+   "cues": [
+    "도 젓국갈비맛집 만선꽃게랑낙지 딱 하나 아쉬운게 위치예요",
+    "가격은 비싸지만 한번 먹어보면 찰기와 맛이"
+   ],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "강화도 맛집 추천 만선꽃게랑낙지 - 구수한 강화도 젓국갈비와 양념....",
+   "link": "https://blog.naver.com/melody_farm/224534045913",
+   "blogger": "mymel",
+   "tone": "긍정",
+   "pos": 15,
+   "neg": 0,
+   "ad": false,
+   "len": 4455,
+   "store": 7,
+   "cues": [],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
    "tone": "긍정",
    "pos": 11,
    "neg": 0,
@@ -332,7 +365,7 @@
    "blogger": "다혜네 집"
   }
  ],
- "total_hint": 15633,
- "checked": "2026-12-28 11:20",
+ "total_hint": 15660,
+ "checked": "2026-12-29 13:22",
  "note": "네이버 블로그 검색에서 제목·요약에 가게 이름이 들어간 글(누적)."
 }

@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "date": "2026-12-28",
+   "title": "'생생정보' 강화도 가볼 만한 곳…먹거리·즐길 거리 한눈에",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311953",
+   "query": "강화도 맛집",
+   "tv": "생생정보"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "'생생정보' 장PD의 AI 여행기, 강화도·교동도 겨울 나들이",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=573861",
+   "query": "강화도 방송",
+   "tv": "생생정보"
+  },
+  {
    "date": "2026-12-25",
    "title": "‘훈맹정음’부터 연산군 유배지까지...강화 교동도로 떠나는 시간 여행...",
    "link": "https://n.news.naver.com/mnews/article/022/0004185914?sid=103",
@@ -302,6 +316,23 @@
    "tv": null
   }
  ],
- "upcoming": [],
- "upcoming_checked": "2026-12-28 11:20"
+ "upcoming": [
+  {
+   "air": "2026-12-28",
+   "pub": "2026-12-28",
+   "program": "생생정보",
+   "title": "‘생생정보’ 가격파괴-닭고기·돼지고기 7종 무한리필 맛집",
+   "link": "https://www.kjdaily.com/article.php?aid=1798450363696514227",
+   "ours": false
+  },
+  {
+   "air": null,
+   "pub": "2026-12-28",
+   "program": "생생정보",
+   "title": "‘2TV 생생정보’ 맛집…1만 원대 국내산 닭·돼지고기 무한리필",
+   "link": "https://www.wikitree.co.kr/articles/1186993",
+   "ours": false
+  }
+ ],
+ "upcoming_checked": "2026-12-29 13:22"
 }

@@ -1,17 +1,17 @@
 [
  {
   "keyword": "강화도 드라이브",
-  "this_week": 10.9,
-  "last_week": 3.4,
-  "avg_4w": 4.1,
-  "change_pct": 217.9
+  "this_week": 11.6,
+  "last_week": 3.6,
+  "avg_4w": 4.0,
+  "change_pct": 218.4
  },
  {
   "keyword": "바다노을캠핑장",
-  "this_week": 11.2,
-  "last_week": 4.6,
-  "avg_4w": 17.1,
-  "change_pct": 144.9
+  "this_week": 12.9,
+  "last_week": 6.3,
+  "avg_4w": 17.6,
+  "change_pct": 104.3
  },
  {
   "keyword": "더스타스파펜션",
@@ -21,88 +21,81 @@
   "change_pct": 100
  },
  {
-  "keyword": "강화도 칼국수",
-  "this_week": 96.7,
-  "last_week": 67.9,
-  "avg_4w": 58.8,
-  "change_pct": 42.4
- },
- {
-  "keyword": "강화도 카페",
-  "this_week": 572.0,
-  "last_week": 405.0,
-  "avg_4w": 375.5,
-  "change_pct": 41.2
+  "keyword": "강화도 꽃게탕",
+  "this_week": 123.7,
+  "last_week": 76.3,
+  "avg_4w": 71.8,
+  "change_pct": 62.2
  },
  {
   "keyword": "강화도 가볼만한곳",
-  "this_week": 155.4,
-  "last_week": 110.1,
-  "avg_4w": 120.4,
-  "change_pct": 41.1
+  "this_week": 160.3,
+  "last_week": 110.0,
+  "avg_4w": 120.1,
+  "change_pct": 45.7
  },
  {
-  "keyword": "강화도 밴댕이",
-  "this_week": 19.1,
-  "last_week": 14.0,
-  "avg_4w": 16.9,
-  "change_pct": 36.5
+  "keyword": "강화도 카페",
+  "this_week": 568.7,
+  "last_week": 402.7,
+  "avg_4w": 377.8,
+  "change_pct": 41.2
+ },
+ {
+  "keyword": "강화도 칼국수",
+  "this_week": 94.7,
+  "last_week": 67.7,
+  "avg_4w": 58.4,
+  "change_pct": 40.0
  },
  {
   "keyword": "강화도 젓국갈비",
-  "this_week": 49.2,
-  "last_week": 36.4,
-  "avg_4w": 48.9,
-  "change_pct": 35.4
- },
- {
-  "keyword": "만선꽃게랑낙지",
-  "this_week": 18.5,
-  "last_week": 14.3,
-  "avg_4w": 21.4,
-  "change_pct": 29.3
- },
- {
-  "keyword": "강화도 맛집",
-  "this_week": 2286.2,
-  "last_week": 1788.9,
-  "avg_4w": 1716.3,
-  "change_pct": 27.8
+  "this_week": 52.4,
+  "last_week": 38.8,
+  "avg_4w": 47.2,
+  "change_pct": 35.1
  },
  {
   "keyword": "강화도 당일치기",
-  "this_week": 12.6,
-  "last_week": 10.3,
-  "avg_4w": 11.8,
-  "change_pct": 22.9
+  "this_week": 13.4,
+  "last_week": 10.5,
+  "avg_4w": 11.7,
+  "change_pct": 27.4
+ },
+ {
+  "keyword": "강화도 맛집",
+  "this_week": 2303.2,
+  "last_week": 1816.4,
+  "avg_4w": 1722.7,
+  "change_pct": 26.8
  },
  {
   "keyword": "전등사",
-  "this_week": 656.9,
-  "last_week": 534.5,
-  "avg_4w": 603.1,
-  "change_pct": 22.9
+  "this_week": 683.4,
+  "last_week": 538.9,
+  "avg_4w": 603.4,
+  "change_pct": 26.8
  },
  {
   "keyword": "강화도 장어",
-  "this_week": 56.6,
-  "last_week": 47.2,
-  "avg_4w": 39.2,
-  "change_pct": 20.0
- },
- {
-  "keyword": "강화도 꽃게탕",
-  "this_week": 93.2,
-  "last_week": 78.6,
-  "avg_4w": 71.9,
-  "change_pct": 18.5
+  "this_week": 54.3,
+  "last_week": 46.3,
+  "avg_4w": 40.2,
+  "change_pct": 17.4
  },
  {
   "keyword": "강화도 펜션",
-  "this_week": 821.5,
-  "last_week": 776.0,
-  "avg_4w": 762.5,
-  "change_pct": 5.9
+  "this_week": 843.4,
+  "last_week": 774.1,
+  "avg_4w": 766.2,
+  "change_pct": 9.0
+ },
+ {
+  "keyword": "강화도 밴댕이",
+  "this_week": 17.0,
+  "last_week": 16.2,
+  "avg_4w": 16.6,
+  "change_pct": 4.5
  },
  {
   "keyword": "강화 보헤미안펜션",
@@ -127,37 +120,44 @@
  },
  {
   "keyword": "강화도 여행",
-  "this_week": 101.2,
-  "last_week": 104.0,
+  "this_week": 101.9,
+  "last_week": 103.7,
   "avg_4w": 100.6,
-  "change_pct": -2.7
+  "change_pct": -1.7
+ },
+ {
+  "keyword": "만선꽃게랑낙지",
+  "this_week": 15.9,
+  "last_week": 17.8,
+  "avg_4w": 21.6,
+  "change_pct": -10.8
  },
  {
   "keyword": "전등사 맛집",
-  "this_week": 42.9,
-  "last_week": 49.6,
-  "avg_4w": 41.7,
-  "change_pct": -13.3
- },
- {
-  "keyword": "강화도 간장게장",
-  "this_week": 42.5,
-  "last_week": 51.1,
-  "avg_4w": 31.1,
-  "change_pct": -16.8
+  "this_week": 43.5,
+  "last_week": 48.9,
+  "avg_4w": 41.9,
+  "change_pct": -11.0
  },
  {
   "keyword": "강화도 순무",
-  "this_week": 20.9,
-  "last_week": 26.9,
-  "avg_4w": 47.7,
-  "change_pct": -22.2
+  "this_week": 20.7,
+  "last_week": 26.4,
+  "avg_4w": 46.8,
+  "change_pct": -21.6
+ },
+ {
+  "keyword": "강화도 간장게장",
+  "this_week": 40.7,
+  "last_week": 52.6,
+  "avg_4w": 32.2,
+  "change_pct": -22.6
  },
  {
   "keyword": "글로리바다펜션",
   "this_week": 0.0,
   "last_week": 14.3,
-  "avg_4w": 10.7,
+  "avg_4w": 7.7,
   "change_pct": -100.0
  }
 ]

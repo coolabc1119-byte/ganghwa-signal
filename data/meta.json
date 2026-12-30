@@ -1,14 +1,14 @@
 {
  "project": "강화 시그널",
  "version": "1.1",
- "updated_at": "2026-12-29 13:23 KST",
+ "updated_at": "2026-12-30 12:02 KST",
  "range": [
-  "2025-08-31",
-  "2026-12-28"
+  "2025-09-01",
+  "2026-12-29"
  ],
  "sources": {
   "keyword_tool": "live",
-  "datalab": "live",
+  "datalab": "stale",
   "discovery": "live",
   "tour_api": "live",
   "naver_news": "live",
@@ -31,7 +31,12 @@
   "DATA_GO_KR_KEY": 64
  },
  "errors": {
-  "tour_api_calls": 4
+  "datalab": "HTTPError: HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+  "tour_api_chunks": [
+   "2026-12-16~2026-12-29: 접속 실패 URLError: <urlopen error timed out>",
+   "2026-11-16~2026-12-15: 접속 실패 URLError: <urlopen error timed out>"
+  ],
+  "tour_api_calls": 2
  },
  "mode": "live",
  "store": {

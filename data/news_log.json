@@ -318,14 +318,6 @@
  ],
  "upcoming": [
   {
-   "air": "2026-12-28",
-   "pub": "2026-12-28",
-   "program": "생생정보",
-   "title": "‘생생정보’ 가격파괴-닭고기·돼지고기 7종 무한리필 맛집",
-   "link": "https://www.kjdaily.com/article.php?aid=1798450363696514227",
-   "ours": false
-  },
-  {
    "air": null,
    "pub": "2026-12-28",
    "program": "생생정보",
@@ -334,5 +326,5 @@
    "ours": false
   }
  ],
- "upcoming_checked": "2026-12-29 13:22"
+ "upcoming_checked": "2026-12-30 12:02"
 }

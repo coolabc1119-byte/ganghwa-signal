@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29 13:22",
+ "checked": "2026-12-30 12:02",
  "queries": {
   "강화도 칼국수": {
    "place": [
@@ -8,112 +8,112 @@
      "id": "13113971",
      "category": "칼국수,만두",
      "area": "인천 강화군 화도면",
-     "visitor": 15824,
-     "blog": 1619,
+     "visitor": 15840,
+     "blog": 1621,
      "score": "4.89",
      "mine": false,
-     "search30": 1470,
-     "search7": 481,
-     "prev7": 290,
+     "search30": 1420,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "배터지는집 동막손칼국수명가",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "강화손칼국수 본점",
      "id": "251540755",
      "category": "칼국수,만두",
      "area": "인천 강화군 양도면",
-     "visitor": 4864,
-     "blog": 4282,
+     "visitor": 4866,
+     "blog": 4286,
      "score": "4.51",
      "mine": false,
-     "search30": 2030,
-     "search7": 753,
-     "prev7": 513,
+     "search30": 2020,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "강화손칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "일년내내칼국수맛있는집 강화도본점",
      "id": "36833965",
      "category": "칼국수,만두",
      "area": "인천 강화군 화도면",
-     "visitor": 6576,
-     "blog": 19014,
+     "visitor": 6579,
+     "blog": 19013,
      "score": null,
      "mine": false,
      "search30": 170,
-     "search7": 0,
-     "prev7": 136,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "일년내내칼국수맛있는집",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "도토리 바지락손칼국수",
      "id": "1511677705",
      "category": "칼국수,만두",
      "area": "인천 강화군 화도면",
-     "visitor": 4296,
-     "blog": 1212,
+     "visitor": 4297,
+     "blog": 1211,
      "score": "4.9",
      "mine": false,
      "search30": 530,
-     "search7": 164,
-     "prev7": 78,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "도토리 바지락손칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "해남회조개구이 강화도 동막해수욕장점",
      "id": "32028511",
      "category": "조개요리",
      "area": "인천 강화군 화도면",
-     "visitor": 3972,
-     "blog": 2450,
+     "visitor": 3973,
+     "blog": 2447,
      "score": null,
      "mine": false,
      "search30": 640,
-     "search7": 181,
-     "prev7": 176,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "해남회조개구이",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "수라전통육개장 본점",
      "id": "38757626",
      "category": "한식",
      "area": "인천 강화군 강화읍",
-     "visitor": 4535,
+     "visitor": 4537,
      "blog": 2779,
      "score": null,
      "mine": false,
      "search30": 1580,
-     "search7": 440,
-     "prev7": 356,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "수라전통육개장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "서해촌",
      "id": "37475143",
      "category": "생선회",
      "area": "인천 강화군 화도면",
-     "visitor": 3113,
+     "visitor": 3117,
      "blog": 1481,
      "score": null,
      "mine": false,
      "search30": 600,
-     "search7": 139,
-     "prev7": 96,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "서해촌",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "강화손칼국수 전등사점",
@@ -124,44 +124,44 @@
      "blog": 414,
      "score": "4.91",
      "mine": false,
-     "search30": 1180,
-     "search7": 356,
-     "prev7": 234,
+     "search30": 1160,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "강화손칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "바다마을",
      "id": "16563856",
      "category": "해물,생선요리",
      "area": "인천 강화군 화도면",
-     "visitor": 1533,
-     "blog": 1250,
+     "visitor": 1535,
+     "blog": 1251,
      "score": null,
      "mine": false,
      "search30": 2370,
-     "search7": 550,
-     "prev7": 559,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "바다마을",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "충무칼국수보쌈 강화점",
      "id": "956391938",
      "category": "칼국수,만두",
      "area": "인천 강화군 강화읍",
-     "visitor": 792,
+     "visitor": 791,
      "blog": 263,
      "score": "4.52",
      "mine": false,
-     "search30": 1400,
-     "search7": 351,
-     "prev7": 373,
+     "search30": 1380,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "충무칼국수보쌈",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -175,64 +175,64 @@
      "id": "1153557037",
      "category": "한식",
      "area": "인천 강화군 길상면",
-     "visitor": 6763,
+     "visitor": 6762,
      "blog": 2780,
      "score": "4.85",
      "mine": false,
-     "search30": 2570,
-     "search7": 799,
-     "prev7": 641,
+     "search30": 2560,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "꽃새담",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "일오삼간장게장 본점",
      "id": "37269312",
      "category": "게요리",
      "area": "인천 강화군 양도면",
-     "visitor": 16585,
+     "visitor": 16591,
      "blog": 1633,
      "score": "4.88",
      "mine": false,
-     "search30": 2120,
-     "search7": 612,
-     "prev7": 490,
+     "search30": 2110,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "일오삼간장게장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "나룻터꽃게집",
      "id": "20061754",
      "category": "게요리",
      "area": "인천 강화군 내가면",
-     "visitor": 5383,
-     "blog": 13429,
+     "visitor": 5384,
+     "blog": 13430,
      "score": null,
      "mine": false,
-     "search30": 810,
-     "search7": 151,
-     "prev7": 528,
+     "search30": 860,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "나룻터꽃게집",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "진복호",
      "id": "37806939",
      "category": "생선회",
      "area": "인천 강화군 길상면",
-     "visitor": 2390,
-     "blog": 2532,
+     "visitor": 2392,
+     "blog": 2534,
      "score": "4.51",
      "mine": false,
-     "search30": 2720,
-     "search7": 692,
-     "prev7": 609,
+     "search30": 2740,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "진복호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "만선꽃게랑낙지",
@@ -244,59 +244,59 @@
      "score": "4.62",
      "mine": true,
      "search30": 590,
-     "search7": 107,
-     "prev7": 120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "만선꽃게랑낙지",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "바다향기",
      "id": "1602076514",
      "category": "게요리",
      "area": "인천 강화군 길상면",
-     "visitor": 772,
+     "visitor": 773,
      "blog": 217,
      "score": "4.9",
      "mine": false,
-     "search30": 6540,
-     "search7": 1425,
-     "prev7": 1289,
+     "search30": 6580,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "바다향기",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "충남서산집",
      "id": "37239985",
      "category": "게요리",
      "area": "인천 강화군 내가면",
-     "visitor": 2786,
+     "visitor": 2787,
      "blog": 1403,
      "score": null,
      "mine": false,
-     "search30": 3190,
-     "search7": 847,
-     "prev7": 716,
+     "search30": 3110,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "충남서산집",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "편가네된장",
      "id": "12760976",
      "category": "한식",
      "area": "인천 강화군 화도면",
-     "visitor": 2036,
+     "visitor": 2035,
      "blog": 1730,
      "score": null,
      "mine": false,
-     "search30": 1150,
-     "search7": 290,
-     "prev7": 197,
+     "search30": 1170,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "편가네된장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "보광호",
@@ -304,15 +304,15 @@
      "category": "해물,생선요리",
      "area": "인천 강화군 길상면",
      "visitor": 4120,
-     "blog": 2793,
+     "blog": 2794,
      "score": "4.57",
      "mine": false,
      "search30": 2070,
-     "search7": 634,
-     "prev7": 529,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "보광호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "서해꽃게전문",
@@ -324,11 +324,11 @@
      "score": null,
      "mine": false,
      "search30": 340,
-     "search7": 102,
-     "prev7": 24,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "서해꽃게전문",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -342,48 +342,48 @@
      "id": "37269312",
      "category": "게요리",
      "area": "인천 강화군 양도면",
-     "visitor": 16585,
+     "visitor": 16591,
      "blog": 1633,
      "score": "4.88",
      "mine": false,
-     "search30": 2120,
-     "search7": 612,
-     "prev7": 490,
+     "search30": 2110,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "일오삼간장게장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "꽃새담 강화도점",
      "id": "1153557037",
      "category": "한식",
      "area": "인천 강화군 길상면",
-     "visitor": 6763,
+     "visitor": 6762,
      "blog": 2780,
      "score": "4.85",
      "mine": false,
-     "search30": 2570,
-     "search7": 799,
-     "prev7": 641,
+     "search30": 2560,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "꽃새담",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "나룻터꽃게집",
      "id": "20061754",
      "category": "게요리",
      "area": "인천 강화군 내가면",
-     "visitor": 5383,
-     "blog": 13429,
+     "visitor": 5384,
+     "blog": 13430,
      "score": null,
      "mine": false,
-     "search30": 810,
-     "search7": 151,
-     "prev7": 528,
+     "search30": 860,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "나룻터꽃게집",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "만선꽃게랑낙지",
@@ -395,91 +395,91 @@
      "score": "4.62",
      "mine": true,
      "search30": 590,
-     "search7": 107,
-     "prev7": 120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "만선꽃게랑낙지",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "강화 한정식 수라정",
      "id": "1277294502",
      "category": "한정식",
      "area": "인천 강화군 선원면",
-     "visitor": 1174,
+     "visitor": 1180,
      "blog": 474,
      "score": "4.63",
      "mine": false,
      "search30": 360,
-     "search7": 103,
-     "prev7": 88,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "강화 한정식 수라정",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "편가네된장",
      "id": "12760976",
      "category": "한식",
      "area": "인천 강화군 화도면",
-     "visitor": 2036,
+     "visitor": 2035,
      "blog": 1730,
      "score": null,
      "mine": false,
-     "search30": 1150,
-     "search7": 290,
-     "prev7": 197,
+     "search30": 1170,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "편가네된장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "바다향기",
      "id": "1602076514",
      "category": "게요리",
      "area": "인천 강화군 길상면",
-     "visitor": 772,
+     "visitor": 773,
      "blog": 217,
      "score": "4.9",
      "mine": false,
-     "search30": 6540,
-     "search7": 1425,
-     "prev7": 1289,
+     "search30": 6580,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "바다향기",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "충남서산집",
      "id": "37239985",
      "category": "게요리",
      "area": "인천 강화군 내가면",
-     "visitor": 2786,
+     "visitor": 2787,
      "blog": 1403,
      "score": null,
      "mine": false,
-     "search30": 3190,
-     "search7": 847,
-     "prev7": 716,
+     "search30": 3110,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "충남서산집",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "맛을담은강된장 강화도본점",
      "id": "1023302482",
      "category": "한식",
      "area": "인천 강화군 화도면",
-     "visitor": 11339,
+     "visitor": 11343,
      "blog": 8163,
      "score": "4.46",
      "mine": false,
-     "search30": 3620,
-     "search7": 703,
-     "prev7": 647,
+     "search30": 3600,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "맛을담은강된장",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "벼꽃",
@@ -490,12 +490,12 @@
      "blog": 330,
      "score": "4.82",
      "mine": false,
-     "search30": 1260,
-     "search7": 333,
-     "prev7": 290,
+     "search30": 1250,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "벼꽃",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -514,11 +514,11 @@
      "score": null,
      "mine": false,
      "search30": 420,
-     "search7": 97,
-     "prev7": 79,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "소반정",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "용흥궁식당",
@@ -526,15 +526,15 @@
      "category": "한식",
      "area": "인천 강화군 강화읍",
      "visitor": 556,
-     "blog": 281,
+     "blog": 282,
      "score": "4.24",
      "mine": false,
-     "search30": 550,
-     "search7": 170,
-     "prev7": 117,
+     "search30": 540,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "용흥궁식당",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "왕자정묵밥",
@@ -545,12 +545,12 @@
      "blog": 507,
      "score": null,
      "mine": false,
-     "search30": 450,
-     "search7": 115,
-     "prev7": 109,
+     "search30": 460,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "왕자정묵밥",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "일억조식당",
@@ -562,11 +562,11 @@
      "score": "4.03",
      "mine": false,
      "search30": 580,
-     "search7": 148,
-     "prev7": 113,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "일억조식당",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "빼애골 용흥궁식당",
@@ -582,7 +582,7 @@
      "prev7": null,
      "amb": false,
      "base": "빼애골 용흥궁식당",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "서내농원",
@@ -593,12 +593,12 @@
      "blog": 53,
      "score": null,
      "mine": false,
-     "search30": 480,
-     "search7": 133,
-     "prev7": 118,
+     "search30": 470,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "서내농원",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "찬우정",
@@ -609,12 +609,12 @@
      "blog": 194,
      "score": "4.52",
      "mine": false,
-     "search30": 440,
-     "search7": 133,
-     "prev7": 127,
+     "search30": 430,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "찬우정",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "하가돈",
@@ -622,15 +622,15 @@
      "category": "한식",
      "area": "인천 강화군 강화읍",
      "visitor": 348,
-     "blog": 1287,
+     "blog": 1285,
      "score": null,
      "mine": false,
-     "search30": 500,
-     "search7": 107,
-     "prev7": 134,
+     "search30": 490,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "하가돈",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "마니산단골식당",
@@ -641,12 +641,12 @@
      "blog": 864,
      "score": "4.84",
      "mine": false,
-     "search30": 1190,
-     "search7": 251,
-     "prev7": 272,
+     "search30": 1180,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "마니산단골식당",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "만선꽃게랑낙지",
@@ -658,11 +658,11 @@
      "score": "4.62",
      "mine": true,
      "search30": 590,
-     "search7": 107,
-     "prev7": 120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "만선꽃게랑낙지",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -676,16 +676,16 @@
      "id": "37475143",
      "category": "생선회",
      "area": "인천 강화군 화도면",
-     "visitor": 3113,
+     "visitor": 3117,
      "blog": 1481,
      "score": null,
      "mine": false,
      "search30": 600,
-     "search7": 139,
-     "prev7": 96,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "서해촌",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "한글호",
@@ -696,12 +696,12 @@
      "blog": 98,
      "score": "4.29",
      "mine": false,
-     "search30": 140,
-     "search7": 70,
-     "prev7": 41,
+     "search30": 130,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "한글호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "대선정",
@@ -712,12 +712,28 @@
      "blog": 61,
      "score": null,
      "mine": false,
-     "search30": 280,
-     "search7": 86,
-     "prev7": 89,
+     "search30": 290,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "대선정",
-     "to": "2026-12-28"
+     "to": null
+    },
+    {
+     "name": "반선",
+     "id": "1179755729",
+     "category": "한식",
+     "area": "인천 강화군 길상면",
+     "visitor": 45,
+     "blog": 28,
+     "score": null,
+     "mine": false,
+     "search30": 310,
+     "search7": null,
+     "prev7": null,
+     "amb": true,
+     "base": "반선",
+     "to": null
     },
     {
      "name": "신흥호",
@@ -729,27 +745,11 @@
      "score": null,
      "mine": false,
      "search30": 110,
-     "search7": 55,
-     "prev7": 0,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "신흥호",
-     "to": "2026-12-28"
-    },
-    {
-     "name": "반선",
-     "id": "1179755729",
-     "category": "한식",
-     "area": "인천 강화군 길상면",
-     "visitor": 45,
-     "blog": 28,
-     "score": null,
-     "mine": false,
-     "search30": 300,
-     "search7": 77,
-     "prev7": 93,
-     "amb": true,
-     "base": "반선",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "쭈꾸미짱",
@@ -761,11 +761,11 @@
      "score": "5",
      "mine": false,
      "search30": 190,
-     "search7": 38,
-     "prev7": 35,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "쭈꾸미짱",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "대흥호",
@@ -781,7 +781,7 @@
      "prev7": null,
      "amb": true,
      "base": "대흥호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "보광호",
@@ -789,15 +789,15 @@
      "category": "해물,생선요리",
      "area": "인천 강화군 길상면",
      "visitor": 4120,
-     "blog": 2793,
+     "blog": 2794,
      "score": "4.57",
      "mine": false,
      "search30": 2070,
-     "search7": 634,
-     "prev7": 529,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "보광호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "굴사냥조개사냥",
@@ -808,12 +808,12 @@
      "blog": 58,
      "score": "4.76",
      "mine": false,
-     "search30": 1140,
-     "search7": 250,
-     "prev7": 266,
+     "search30": 1120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "굴사냥조개사냥",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "만선꽃게랑낙지",
@@ -825,11 +825,11 @@
      "score": "4.62",
      "mine": true,
      "search30": 590,
-     "search7": 107,
-     "prev7": 120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "만선꽃게랑낙지",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -848,27 +848,27 @@
      "score": "4.62",
      "mine": true,
      "search30": 590,
-     "search7": 107,
-     "prev7": 120,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "만선꽃게랑낙지",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "미리내바지락칼국수",
      "id": "37187226",
      "category": "칼국수,만두",
      "area": "인천 강화군 길상면",
-     "visitor": 643,
+     "visitor": 644,
      "blog": 265,
-     "score": "4.33",
+     "score": "4.34",
      "mine": false,
      "search30": 90,
-     "search7": 90,
-     "prev7": 0,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "미리내바지락칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "꽃게와낙지",
@@ -880,11 +880,11 @@
      "score": "4.77",
      "mine": false,
      "search30": 110,
-     "search7": 110,
-     "prev7": 0,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "꽃게와낙지",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "대흥호",
@@ -900,7 +900,7 @@
      "prev7": null,
      "amb": true,
      "base": "대흥호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "강화해신탕",
@@ -912,11 +912,11 @@
      "score": "4.47",
      "mine": false,
      "search30": 350,
-     "search7": 82,
-     "prev7": 102,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "강화해신탕",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "동광호",
@@ -927,12 +927,12 @@
      "blog": 1,
      "score": null,
      "mine": false,
-     "search30": 200,
-     "search7": 55,
-     "prev7": 46,
+     "search30": 220,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "동광호",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "원조 강화고구마묵밥 &칼국수",
@@ -948,7 +948,7 @@
      "prev7": null,
      "amb": false,
      "base": "원조 강화고구마묵밥 &칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "소담칼국수",
@@ -959,12 +959,12 @@
      "blog": 39,
      "score": "4.44",
      "mine": false,
-     "search30": 2010,
-     "search7": 516,
-     "prev7": 471,
+     "search30": 2000,
+     "search7": null,
+     "prev7": null,
      "amb": false,
      "base": "소담칼국수",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "이우젓갈",
@@ -975,12 +975,12 @@
      "blog": 1,
      "score": null,
      "mine": false,
-     "search30": 2080,
-     "search7": 439,
-     "prev7": 568,
+     "search30": 2110,
+     "search7": null,
+     "prev7": null,
      "amb": true,
      "base": "이우젓갈",
-     "to": "2026-12-28"
+     "to": null
     },
     {
      "name": "어객",
@@ -996,7 +996,7 @@
      "prev7": null,
      "amb": true,
      "base": "어객",
-     "to": "2026-12-28"
+     "to": null
     }
    ],
    "api": [],
@@ -3980,12 +3980,74 @@
      "강화해신탕"
     ]
    }
+  },
+  "2026-12-30": {
+   "강화도 칼국수": {
+    "my_rank": null,
+    "top": [
+     "배터지는집 동막손칼국수명가",
+     "강화손칼국수 본점",
+     "일년내내칼국수맛있는집 강화도본점",
+     "도토리 바지락손칼국수",
+     "해남회조개구이 강화도 동막해수욕장점"
+    ]
+   },
+   "강화도 꽃게탕": {
+    "my_rank": 5,
+    "top": [
+     "꽃새담 강화도점",
+     "일오삼간장게장 본점",
+     "나룻터꽃게집",
+     "진복호",
+     "만선꽃게랑낙지"
+    ]
+   },
+   "강화도 간장게장": {
+    "my_rank": 4,
+    "top": [
+     "일오삼간장게장 본점",
+     "꽃새담 강화도점",
+     "나룻터꽃게집",
+     "만선꽃게랑낙지",
+     "강화 한정식 수라정"
+    ]
+   },
+   "강화도 젓국갈비": {
+    "my_rank": 10,
+    "top": [
+     "소반정",
+     "용흥궁식당",
+     "왕자정묵밥",
+     "일억조식당",
+     "빼애골 용흥궁식당"
+    ]
+   },
+   "강화도 연포탕": {
+    "my_rank": 10,
+    "top": [
+     "서해촌",
+     "한글호",
+     "대선정",
+     "반선",
+     "신흥호"
+    ]
+   },
+   "강화도 낙지": {
+    "my_rank": 1,
+    "top": [
+     "만선꽃게랑낙지",
+     "미리내바지락칼국수",
+     "꽃게와낙지",
+     "대흥호",
+     "강화해신탕"
+    ]
+   }
   }
  },
  "note": "네이버 지도(플레이스)에서 강화 중심 좌표로 검색했을 때의 순서, 광고 제외, 상위 10곳.",
  "debug": {
   "probe": {
-   "len": 465693,
+   "len": 465687,
    "apollo": true,
    "parsed": true,
    "root": [

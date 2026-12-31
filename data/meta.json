@@ -1,10 +1,10 @@
 {
  "project": "강화 시그널",
  "version": "1.1",
- "updated_at": "2026-12-30 12:02 KST",
+ "updated_at": "2026-12-31 12:05 KST",
  "range": [
-  "2025-09-01",
-  "2026-12-29"
+  "2025-09-02",
+  "2026-12-30"
  ],
  "sources": {
   "keyword_tool": "live",
@@ -32,8 +32,18 @@
  },
  "errors": {
   "datalab": "HTTPError: HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+  "discovery_chunks": [
+   "묶음1 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음1 시도2: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음3 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음4 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음4 시도2: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음5 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음6 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}",
+   "묶음7 시도1: HTTPError HTTP Error 400: Bad Request {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}"
+  ],
   "tour_api_chunks": [
-   "2026-12-16~2026-12-29: 접속 실패 URLError: <urlopen error timed out>",
+   "2026-12-16~2026-12-30: 접속 실패 URLError: <urlopen error timed out>",
    "2026-11-16~2026-12-15: 접속 실패 URLError: <urlopen error timed out>"
   ],
   "tour_api_calls": 2

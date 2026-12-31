@@ -318,6 +318,14 @@
  ],
  "upcoming": [
   {
+   "air": "2026-12-30",
+   "pub": "2026-12-30",
+   "program": "오늘N",
+   "title": "'오늘N' 맛집 어디? 용인 20종 반찬 무한리필 보리밥",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313837",
+   "ours": false
+  },
+  {
    "air": null,
    "pub": "2026-12-28",
    "program": "생생정보",
@@ -326,5 +334,5 @@
    "ours": false
   }
  ],
- "upcoming_checked": "2026-12-30 12:02"
+ "upcoming_checked": "2026-12-31 12:05"
 }

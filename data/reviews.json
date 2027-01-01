@@ -1,10 +1,23 @@
 {
  "items": [
   {
-   "date": "2026-12-30",
-   "title": "가족들과 함께 알차고 재미있게 다녀온 당일치기 강화도 여행",
-   "link": "https://blog.naver.com/pmbusinessownerkyh/224536680286",
-   "blogger": "독일PM사업가 곽용훈",
+   "date": "2026-12-31",
+   "title": "강화도 맛집 만선꽃게랑낙지｜강화도 향토음식 젓국갈비 2인 후기",
+   "link": "https://blog.naver.com/onzzzzy/224538111002",
+   "blogger": "happ ie",
+   "tone": "긍정",
+   "pos": 45,
+   "neg": 1,
+   "ad": false,
+   "len": 4473,
+   "store": 30,
+   "cues": [
+    "1인분 시키기 부담스러우시면"
+   ],
+   "tone_v": 2,
+   "tone_by": "auto"
+  },
+  {
    "tone": "긍정",
    "pos": 6,
    "neg": 1,
@@ -15,7 +28,11 @@
     "그러나, 비싼 만큼 값어치를 충분히 하는"
    ],
    "tone_v": 2,
-   "tone_by": "auto"
+   "tone_by": "auto",
+   "date": "2026-12-30",
+   "title": "가족들과 함께 알차고 재미있게 다녀온 당일치기 강화도 여행",
+   "link": "https://blog.naver.com/pmbusinessownerkyh/224536680286",
+   "blogger": "독일PM사업가 곽용훈"
   },
   {
    "tone": "중립",
@@ -382,7 +399,7 @@
    "blogger": "다혜네 집"
   }
  ],
- "total_hint": 15671,
- "checked": "2026-12-31 12:05",
+ "total_hint": 15673,
+ "checked": "2027-01-01 12:09",
  "note": "네이버 블로그 검색에서 제목·요약에 가게 이름이 들어간 글(누적)."
 }
